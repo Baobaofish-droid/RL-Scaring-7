@@ -1,0 +1,25 @@
+{
+    "compileOnSave": true,
+    "compilerOptions": {
+        "target": "es2015",
+        "module": "ES2020",
+		"lib": ["es2020","dom"],
+        "outDir": "",
+        "rootDir": "./",
+        "emitDecoratorMetadata": false,
+        "experimentalDecorators": true,
+      "useDefineForClassFields": false,
+        "removeComments": false,
+        "moduleResolution": "node",
+        "noImplicitAny": false,
+        "sourceMap": true
+    },
+    "include" : [
+        "**/js/**/*.ts",
+        "**/js/**/*.tsx",
+        "**/*.d.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}

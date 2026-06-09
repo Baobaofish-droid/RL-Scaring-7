@@ -1,0 +1,587 @@
+%1 %2 rights for %3 on %4 to %5	admin	sv	%1 %2 rättigheter för %3 på %4 till %5
+%1 access to other data	admin	sv	%1 tillgång till andra uppgifter
+%1 accounts being activated	admin	sv	%1 konton som aktiveras
+%1 acl entries deleted.	admin	sv	%1 ACL-poster raderade.
+%1 acl records of not (longer) existing accounts deleted.	admin	sv	%1 ACL poster med inte längre existernade konton raderade.
+%1 categories of not (longer) existing accounts deleted.	admin	sv	%1 kategorier av ej (längre) existerande konton raderade.
+%1 category '%2' %3	admin	sv	%1 kategori '%2' %3
+%1 category(s) %2	admin	sv	%1 kategori(er) %2
+%1 category(s) %2, %3 failed because of insufficent rights !!!	admin	sv	%1 kategori(er) %2, %3 misslyckades på grund av otillräckliga rättigheter!
+%1 class not instanciated	admin	sv	%1 klass inte instansierad
+%1 entries deleted	admin	sv	%1 poster raderade
+%1 group %2	admin	sv	%1 grupp %2
+%1 is no command!	admin	sv	%1 är inget kommando!
+%1 log entries deleted.	admin	sv	%1 loggposter raderade.
+%1 mail credentials deleted	admin	sv	%1 autentiseringsuppgifter för e-post borttagna
+%1 not found or not executable !!!	admin	sv	Kunde inte hitta %1 eller så är den inte körbar!
+%1 phrases saved.	admin	sv	%1 fraser sparade.
+%1 rights for %2 and applications %3	admin	sv	%1 rättigheter för %2 och applikation(er) %3 .
+%1 run rights for applications	admin	sv	%1 kör rättigheter för applikationer
+%1 sessions killed	admin	sv	%1 sessioner dödade.
+%1 successful	admin	sv	%1 framgångsrik
+%1 token %2.	admin	sv	%1 token %2.
+%1 user %2	admin	sv	%1 användare %2
+(de)activate mail accounts	admin	sv	(de)Aktivera e-postkonton
+(no subject)	admin	sv	(ingen rubrik)
+-  type	admin	sv	- typ
+1 year	admin	sv	1 år
+2 month	admin	sv	2 månader
+2 weeks	admin	sv	2 veckor
+2-factor-authentication for interactive login	admin	sv	2-faktorsautentisering för interaktiv inloggning
+3 month	admin	sv	3 månader
+6 month	admin	sv	6 månader
+access token revoked.	admin	sv	Åtkomsttoken återkallad.
+account	admin	sv	Konto
+account active	admin	sv	Kontot är aktivt
+account has been created	common	sv	Kontot har skapats
+account has been deleted	common	sv	Kontot har raderats
+account has been updated	common	sv	Kontot har uppdaterats
+account list	admin	sv	Kontolista
+account permissions	admin	sv	Kontobehörigheter
+account preferences	admin	sv	Konto alternativ
+acl csv export	admin	sv	CSV-export av ACL
+acl manager	admin	sv	ACL hantering
+acl rights	common	sv	ACL behörigheter
+activate	admin	sv	Aktivera
+active this token again	admin	sv	Aktivera denna token igen
+add a category	admin	sv	Lägg till kategori
+add a group	admin	sv	Lägg till grupp
+add a new account.	admin	sv	Lägg till nytt konto.
+add a subcategory	admin	sv	Lägg till underkategori
+add a user	admin	sv	Lägg till användare
+add account	admin	sv	Lägg till konto
+add application	admin	sv	Lägg till applikation
+add auto-created users to this group ('default' will be attempted if this is empty.)	admin	sv	Lägg till auto-skapde användare till denna grupp. (Försöker med Standard om inget anges).
+add global category	admin	sv	Lägg till global kategori
+add global category for %1	admin	sv	Lägg till global kategori för %1
+add group	admin	sv	Lägg till grupp
+add new account	admin	sv	Lägg till nytt konto
+add new application	admin	sv	Lägg till ny application
+add peer server	admin	sv	Lägg till Peer Server
+add profile	admin	sv	Skapa profil
+add sub-category	admin	sv	Lägg till underkategori
+add to group	admin	sv	Lägg till i grupp
+add user	admin	sv	Lägg till användare
+add user or group	admin	sv	Lägg till användare eller grupp
+admin dn	admin	sv	Admin DN
+admin email	admin	sv	Admin e-postadress
+admin email addresses (comma-separated) to be notified about the blocking (empty for no notify)	admin	sv	Administrativa e-postadresser (komma-separerad) som skall notifieras om blockeringen. (lämna tom om ingen notifiering skall ske)
+admin name	admin	sv	Admin namn
+admin password	admin	sv	Admin lösenord
+admin queue and history	admin	sv	Administratörskö och historik
+admins	admin	sv	Administratörer
+advanced options	admin	sv	Avanserade alternativ
+after how many unsuccessful attempts to login, an account should be blocked (default 3) ?	admin	sv	Efter hur många misslyckade inloggningsförsök ska ett konto blockeras. Standard = 3
+after how many unsuccessful attempts to login, an ip should be blocked (default 15) ?	admin	sv	Efter hur många misslyckade försök att logga in skall en IP adress blockeras (standard 3)?
+aliases	admin	sv	Alias
+all applications	admin	sv	Samtliga applikationer
+all records and account information will be lost!	admin	sv	Alla förteckningar och användarinformation kommer att försvinna!
+all users	admin	sv	Alla användare
+allow anonymous access to this app	admin	sv	Tillåt anonym åtkomst till applikationen
+allow the user to store his password under 'security & passwords' for singlesignon.	admin	sv	Tillåt användaren att lagra sitt lösenord under ”Säkerhet & lösenord” för SingleSignOn.
+allow user to set 'remember me' token	admin	sv	Tillåt användaren att ställa in ”Kom ihåg mig”-token
+alternate email address	admin	sv	Alternerande e-post adress
+anonymous user	admin	sv	Anonym användare
+anonymous user (not shown in list sessions)	admin	sv	Anonym användare (visas inte bland sessioner)
+anonymous user does not exist!	admin	sv	Anonym användare saknas
+anonymous user has no run-rights for the application!	admin	sv	Anonym användare saknar åtkomst till applikationen
+anonymous user. not shown in list sessions.	admin	sv	Anonym användare. Visas inte i listans sessioner
+appearance	admin	sv	Utseende
+application	admin	sv	Applikation
+application name	admin	sv	Applikationens namn
+application title	admin	sv	Applikationens titel
+applications	admin	sv	Applikationer
+applications list	admin	sv	Applikationslista
+applies the changes	admin	sv	Sparar ändringar
+apply the changes	admin	sv	Spara ändringar
+are you sure you want to delete the application %1 ?	admin	sv	Vill du verkligen radera applikationen %1 ?
+are you sure you want to delete this account ?	admin	sv	Vill du verkligen radera kontot?
+are you sure you want to delete this application ?	admin	sv	Vill du verkligen radera applikationen?
+are you sure you want to delete this category ?	common	sv	Vill du verkligen radera kategorin?
+are you sure you want to delete this global category ?	admin	sv	Vill du verkligen radera denna globala kategori?
+are you sure you want to delete this group ?	admin	sv	Vill du verkligen radera gruppen?
+are you sure you want to delete this server?	admin	sv	Vill du verkligen radera servern?
+are you sure you want to kill this session ?	admin	sv	Vill du verkligen avsluta sessionen?
+async services last executed	admin	sv	Asynkrona tjänster senast körda
+asynchronous timed services	admin	sv	Asynkrona tidsbundna tjänster
+asyncservices not yet installed or other error (%1) !!!	admin	sv	Asynkrona tjänster är inte installerade ännu eller annat fel (%1)!
+attempt to use correct mimetype for ftp instead of default 'application/octet-stream'	admin	sv	Försök att använda korrekt mime-typ istället för standard 'application/octet-stream'
+authentication / accounts	admin	sv	Autentisering / Konton
+auto create account records for authenticated users	admin	sv	Skapa kontoposter automatiskt för autentiserade användare
+bad login name or password.	admin	sv	Ogiltigt användarna eller lösenord
+bad or malformed request. server responded: %s	admin	sv	Ogiltig eller ofullständig förfrågan. Server svarade: %s
+bad request: %s	admin	sv	Ogiltig förfrågan: %s
+bi-dir passthrough	admin	sv	dubbelriktad genomströmmning
+bi-directional	admin	sv	dubbelriktad
+blocking after wrong password	admin	sv	Blockering efter felaktigt lösenord
+bottom	admin	sv	Nederst
+bulk changes	admin	sv	Massändringar
+bulk password reset	admin	sv	Återställning av lösenord i bulk
+calculate next run	admin	sv	Beräkna nästa körtid
+can be used to show groups by container, if enabled	admin	sv	Kan användas för att visa grupper per behållare, om aktiverat
+can change password	admin	sv	Kan byta lösenord
+cancel testjob!	admin	sv	Avbryt testkörning
+categories list	admin	sv	Kategorilista
+category %1 has been saved !	admin	sv	Kategori %1 har sparats
+category list	admin	sv	Kategorilista
+certificate	admin	sv	Certifikat
+certificate details	admin	sv	Detaljer om certifikatet
+certificate validation in days	admin	sv	Certifikatsvalidering i dagar
+change access	admin	sv	Ändra åtkomsträttigheter
+change acl rights	admin	sv	Ändra ACL behörigheter
+change config settings	admin	sv	Ändra inställningar
+change domain of email address and aliases	admin	sv	Ändra domän för e-postadress och alias
+change login screen message	admin	sv	Ändra Startsidans meddelande
+check ip address of all sessions	admin	sv	Kontrollera IP adress på alla sessioner
+check items to <b>%1</b> to %2 for %3	admin	sv	Kontrollera punkterna till <b>%1</b> till %2 för %3
+clear security tokens	admin	sv	Rensa säkerhetstokens
+click to select a color	admin	sv	Klicka för att välja färg
+color	admin	sv	Färg
+comma-separated ip addresses white-listed from above blocking (:optional number of attempts)	admin	sv	Kommaseparerade IP-adresser som är vitlistade från ovanstående blockering (:valfritt antal försök)
+connection dropped by imap server.	admin	sv	Anslutningen stängd av IMAP server
+container	admin	sv	Behållare
+continue	admin	sv	Fortsätt
+could not complete request. reason given: %s	admin	sv	Kunde inte fullfölja förfrågan. Svaret: %s
+could not open secure connection to the imap server. %s : %s.	admin	sv	Kunde inte öppna en söker anslutning till IMAP servern. %s: %s
+country	admin	sv	Land
+country selection	admin	sv	Landsval
+cram-md5 or digest-md5 requires the auth_sasl package to be installed.	admin	sv	CRAM-MD5 och DIGEST-MD5 kräver att Auth_SASL paketet installerats
+create group	admin	sv	Skapa grupp
+created	admin	sv	Skapad
+creates a new field	admin	sv	Skapar nytt fält
+crontab only (recomended)	admin	sv	Enbart crontab (rekommenderas)
+current certificate	admin	sv	Aktuellt certifikat
+custom 1	admin	sv	Anpassad 1
+custom 2	admin	sv	Anpassad 2
+custom 3	admin	sv	Anpassad 3
+custom fields	admin	sv	Anpassade fält
+cyrus imap server	admin	sv	Cyrus IMAP Server
+data	admin	sv	Data
+day	admin	sv	Dag
+day of week<br>(0-6, 0=sun)	admin	sv	Veckodag\n(0-6, 0=Sön)
+db backup and restore	admin	sv	Backup och återställning av databas
+default	admin	sv	Standard
+default file system space per user	admin	sv	Standardstorlek på lagringsutrymme per användare
+default file system space per user/group ?	admin	sv	Standardstorlek på lagringsutrymme per användare/grupp
+deinstall crontab	admin	sv	Avinstallera crontab
+delete account	admin	sv	Radera konto
+delete all records	admin	sv	Radera alla poster
+delete application	admin	sv	Radera applikation
+delete category	admin	sv	Radera kategori
+delete certificate	admin	sv	Radera certifikat
+delete group	admin	sv	Radera grupp
+delete peer server	admin	sv	Radera peer server
+delete the category	admin	sv	Radera kategorin
+delete the group	admin	sv	Radera gruppen
+delete this category	admin	sv	Radera denna kategori
+delete this group	admin	sv	Radera denna grupp
+delete this user	admin	sv	Radera denna användare
+deleted	admin	sv	Raderad
+deletes this field	admin	sv	Raderar detta fält
+deliver extern	admin	sv	Leverera extern
+deny access	admin	sv	Neka åtkomst
+deny access to access log	admin	sv	Neka åtkomst till accesslogg
+deny access to application registery	admin	sv	Neka åtkomst till applikations register
+deny access to applications	admin	sv	Neka åtkomst till applikationer
+deny access to asynchronous timed services	admin	sv	Neka åtkomst till asynkrona tidsbundna tjänster
+deny access to current sessions	admin	sv	Neka åtkomst till aktiva sessioner
+deny access to db backup and restore	admin	sv	Neka åtkomst till backup och återställning av databas
+deny access to error log	admin	sv	Neka åtkomst till felloggen
+deny access to global categories	admin	sv	Neka åtkomst till globala kategorier
+deny access to groups	admin	sv	Neka åtkomst till grupper
+deny access to home screen message	admin	sv	Neka åtkomst till meddelandet på Startsidan
+deny access to peer servers	admin	sv	Neka åtkomst till peer servers
+deny access to phpinfo	admin	sv	Neka åtkomst till phpinfo
+deny access to site configuration	admin	sv	Neka åtkomst till sajt alternativ
+deny access to user accounts	admin	sv	Neka åtkomst till användarkonton
+deny all users access to grant other users access to their entries ?	admin	sv	Neka alla användare möjlighet att ge andra användare åtkomst till egna poster?
+description can not exceed 255 characters in length !	admin	sv	Beskrivning får inte vara längre än 255 tecken!
+determines the order the fields are displayed	admin	sv	Avgör sorteringen av visade fält
+disable	admin	sv	Inaktivera
+disable "auto completion" of the login form	admin	sv	Inaktivera "automatisk ifyllnad" av inloggningsformuläret
+disabled (not recomended)	admin	sv	Inaktiverad (rekommenderas ej)
+display	admin	sv	Visa
+displaying html messages is disabled	admin	sv	Cisa HTML meddelanden är inaktiverat
+do not delete the category and return back to the list	admin	sv	Ta EJ bort kategorin och gå tillbaka till listan
+domainname	admin	sv	Domän namn
+down	admin	sv	Ner
+edit account	admin	sv	Ändra konto
+edit application	admin	sv	Ändra applikation
+edit email settings	admin	sv	Redigera e-post alternativ
+edit global category	admin	sv	Ändra global kategori
+edit global category for %1	admin	sv	Ändra global kategori för %1
+edit group	admin	sv	Ändra grupp
+edit group acl's	admin	sv	Ändra gruppens ACL:er?
+edit peer server	admin	sv	Ändra peer server
+edit table format	admin	sv	Ändra tabellformat
+edit this category	admin	sv	Ändra denna kategori
+edit this group	admin	sv	Ändra denna grupp
+edit this user	admin	sv	Ändra denna användare
+edit user	admin	sv	Ändra användare
+edit user account	admin	sv	Ändra användarkonto
+email account active	admin	sv	Aktivt e-post konto
+email address	admin	sv	E-post adress
+enable	admin	sv	Aktivera
+enable debug-messages	admin	sv	Aktivera felsöknings meddelanden
+enable sieve	admin	sv	Aktivera Sieve
+encrypted connection	admin	sv	Krypterad anslutning
+enter a description for the category	admin	sv	Skriv en kategoribeskrivning
+enter some random text for app_session <br>encryption (requires mcrypt)	admin	sv	Skriv slumpmässig text för\nkryptering av app_session (kräver mcrypt)
+enter the background color for the login page	admin	sv	Ange bakgrundsfärg för loginformuläret
+enter the background color for the site title	admin	sv	Ange bakgrundsfärg för sajtens rubtik
+enter the full path for temporary files.<br>examples: /tmp, c:temp	admin	sv	Ange fullständig sökväg för temporära filer \n t ex: /tmp, C:\TEMP
+enter the full path for temporary files.<br>examples: /tmp, c:\temp	admin	sv	Ange fullständig sökväg för temporära filer \n t ex: /tmp, C:\TEMP
+enter the full path for users and group files.<br>examples: /files, e:files	admin	sv	Ange fullständig sökväg för användar- och gruppfiler \n t ex: /files, D:\FILES
+enter the full path for users and group files.<br>examples: /files, e:\files	admin	sv	Ange fullständig sökväg för användar- och gruppfiler \n t ex: /files, D:\FILES
+enter the hostname of the machine on which this server is running	admin	sv	Ange värdnamn för datorn som kör denna tjänst
+enter the location of egroupware's url.<br>example: http://www.domain.com/egroupware &nbsp; or &nbsp; /egroupware<br><b>no trailing slash</b>	admin	sv	Ange URL för EGroupware\n t ex: http://www.domain.com/egroupware eller /egroupware\n<b>ingen avslutande slash</b>
+enter the search string. to show all entries, empty this field and press the submit button again	admin	sv	Ange söksträng. För att visa alla poster, töm fältet och tryck på Skicka
+enter the site password for peer servers	admin	sv	Ange lösenord för peer servers
+enter the site username for peer servers	admin	sv	Ange användarnamn för peer servers
+enter the title for your site	admin	sv	Namnge din sajt
+enter the title of your logo	admin	sv	Namnge sajtens logotyp
+enter the url where your logo should link to	admin	sv	Ange vilken URL sajtens logotyp skall länka till
+enter your default mail domain ( from: user@domain )	admin	sv	Ange standard e-postdomän (Från: user@domän)
+enter your default mail domain (from: user@domain)	admin	sv	Standard e-post domän (från: user@domain)
+enter your http proxy server	admin	sv	Ange adress till din HTTP proxy
+enter your http proxy server port	admin	sv	Ange portnummer till din HTTP proxy
+enter your smtp server hostname or ip address	admin	sv	Ange värdnamn eller IP adress till din SMTP server
+enter your smtp server port	admin	sv	Ange portnummer till din SMTP server
+entry saved	admin	sv	Post sparad
+error canceling timer, maybe there's none set !!!	admin	sv	Fel vid avbrytande av timer, är det någon inställd?
+error connecting to imap server. %s : %s.	admin	sv	Kunde inte ansluta till IMAP server %s : %s
+error connecting to imap server: [%s] %s.	admin	sv	Kunde inte ansluta till IMAP server [%s] %s
+error revoking token!	admin	sv	Fel vid återkallande av token!
+error saving the entry!!!	admin	sv	Fel uppstod vid sparandet av posten!
+error setting timer, wrong syntax or maybe there's one already running !!!	admin	sv	Fel vid inställning av timer, fel syntax eller det kanske redan körs en?
+error storing token!	admin	sv	Fel vid lagring av token!
+error! no appname found	admin	sv	FEL: Inget appnamn kunde hittas
+error: %1 not found or other error !!!	admin	sv	FEL: %1 kunde inte hittas, eller annat fel!
+event details follow	admin	sv	Händelse detaljer följer
+expires	admin	sv	Förfaller
+export certificate as p12	admin	sv	Exportera certifikat som p12
+failed to change password.	admin	sv	Kunde inte ändra lösenordet.
+fallback (after each pageview)	admin	sv	fallback (efter varje sidvisning)
+false	admin	sv	Falskt
+field '%1' already exists !!!	admin	sv	Fält '%1' finns redan!
+file space	admin	sv	Filutrymmes storlek
+file space must be an integer	admin	sv	Filutrymmes storlek måste anges som heltal
+for the times above	admin	sv	För tider ovan
+for the times below (empty values count as '*', all empty = every minute)	admin	sv	För tider nedan (tomma värden räknas som '*', alla tomma = varje minut)
+force selectbox	admin	sv	Tvinga valruta
+forward also to	admin	sv	Vidarebefodra även till
+forward email's to	admin	sv	Vidarebefodra e-post till
+forward only	admin	sv	Vidarebefodra endast
+full name	admin	sv	Fullständigt namn
+general	admin	sv	Allmänt
+generate certificate	admin	sv	Generera certifikat
+generate new token and display it once after saving	admin	sv	Generera en ny token och visa den en gång efter att du sparat den
+global categories	common	sv	Globala kategorier
+group ?	admin	sv	Grupp?
+group has been added	common	sv	Grupp har lagts till
+group has been deleted	common	sv	Grupp har raderats
+group has been updated	common	sv	Grupp har uppdaterats
+group hidden from non-admins	admin	sv	Grupp dold för icke-admins
+group hierarchy	admin	sv	Grupphierarki
+group list	admin	sv	Grupplista
+group manager	admin	sv	Gruppansvarig
+group name	admin	sv	Gruppnamn
+hide php information	admin	sv	Dölj phpinformation
+home directory	admin	sv	Hemkatalog
+home screen message	admin	sv	Meddelande på Startsidan
+host information	admin	sv	Värdinformation
+hour<br>(0-23)	admin	sv	Timma\n(0-23)
+how many days should entries stay in the access log, before they get deleted (default 90) ?	admin	sv	Hur många dagar skall poster ligga kvar i accessloggen innan de raderas (standard 90)?
+how many entries should non-admins be able to export (empty = no limit, no = no export)	admin	sv	Hur många poster ska icke-administratörer kunna exportera? Empty = ingen begränsning, No = ingen export
+how many minutes should an account or ip be blocked (default 1) ?	admin	sv	Hur många minuter skall ett konto eller IP adress blokeras (standard 30)?
+how should email addresses for new users be constructed?	admin	sv	Hur ska e-postadresser för nya användare formateras?
+icon	admin	sv	Ikon
+idle	admin	sv	Vilande
+if different from email address	admin	sv	Om det skiljer sig från e-postadressen
+if disabled existing tokens immediatly stop working.	admin	sv	Om inaktiverad slutar befintliga tokens omedelbart att fungera.
+if no acl records for user or any group the user is a member of	admin	sv	Om inga ACL poster för användare eller grupp blir användaren medlem i
+if using ldap, do you want to manage homedirectory and loginshell attributes?	admin	sv	Om LDAP används, vill du hantera hemkatalog och skal-egenskaper?
+if using ssl or tls, you must have the php openssl extension loaded.	admin	sv	Om du vill använda SSL eller TLS måste PHP openssl stödet laddas
+imap admin password	admin	sv	IMAP admin lösenord
+imap admin user	admin	sv	IMAP admin användare
+imap server	admin	sv	IMAP Server
+imap server closed the connection.	admin	sv	IMAP server stängde anslutningen
+imap server closed the connection. server responded: %s	admin	sv	IMAP server stängde anslutningen. Serverna svarade: %s
+imap server hostname or ip address	admin	sv	IMAP server hostnamn eller IP adress
+imap server logintyp	admin	sv	IMAP server inloggnings typ
+imap server port	admin	sv	IMAP server port
+in mbyte	admin	sv	i MByte
+inbound	admin	sv	inkommande
+initial	admin	sv	Inledande
+install crontab	admin	sv	Installera crontab
+installed applications	common	sv	Installerade applikationer
+installed crontab	admin	sv	Installerade crontab
+interface	admin	sv	Gränssnitt
+ip	admin	sv	IP
+jobs	admin	sv	Jobb
+kill	admin	sv	Avsluta
+kill session	admin	sv	Avsluta session
+last %1 logins	admin	sv	Senaste %1 inloggningar
+last %1 logins for %2	admin	sv	Senaste %1 inloggningar av %2
+last login	admin	sv	Senaste inloggning
+last login from	admin	sv	Senaste inloggning från
+last time read	admin	sv	Senast läst
+last updated	admin	sv	Senast uppdaterad
+ldap accounts context	admin	sv	Kontext för LDAP konton
+ldap basedn	admin	sv	LDAP base DN
+ldap default homedirectory prefix (e.g. /home for /home/username)	admin	sv	Hemkatalogsprefix för LDAP (t ex: /home för /home/användarnamn
+ldap default shell (e.g. /bin/bash)	admin	sv	LDAP standardskal (t ex: /bin/bash)
+ldap encryption type	admin	sv	LDAP krypteringstyp
+ldap groups context	admin	sv	Gruppkontext för LDAP
+ldap host	admin	sv	LDAP värd
+ldap root password	admin	sv	LDAP root lösenord
+ldap rootdn	admin	sv	LDAP root DN
+ldap server	admin	sv	LDAP server
+ldap server accounts dn	admin	sv	LDAP server konton DN
+ldap server admin dn	admin	sv	LDAP server admin DN
+ldap server admin password	admin	sv	LDAP server admin lösenord
+ldap server hostname or ip address	admin	sv	LDAP server hostnamn eller IP adress
+ldap settings	admin	sv	LDAP alternativ
+leave empty for no quota	admin	sv	Lämna tomt för ingen kvot
+leave empty to use oauth, if supported	admin	sv	Lämna tomt för att använda OAuth, om det stöds
+leave the category untouched and return back to the list	admin	sv	Lämna kategorin orörd och återgå till listan
+leave the group untouched and return back to the list	admin	sv	Lämna gruppen orörd och återgår till listan
+leave without saveing the entry	admin	sv	Lämna utan att spara post
+leaves without saveing	admin	sv	lämnas utan att sparas
+length<br>rows	admin	sv	Längd\nRader
+lifetime of 'remember me' token	admin	sv	Livstid för ”Kom ihåg mig”-token
+list config settings	admin	sv	Lista konfigurations inställningar
+list current sessions	admin	sv	Lista aktiva sessioner
+list of current users	admin	sv	Lista över aktiva användare
+log user-agent and action of changes in history-log of entries	admin	sv	Logga användaragent och åtgärder i historikloggen för poster
+login history	admin	sv	Inloggningshistorik
+login message	admin	sv	Inloggningsmeddelande
+login screen	admin	sv	Inloggningssida
+login shell	admin	sv	Inloggningsskal
+login time	admin	sv	Inloggningstid
+loginid	admin	sv	Inloggnings ID
+mail settings	admin	sv	E-post alternativ
+main email-address	admin	sv	Standard e-postadress
+manager	admin	sv	Hanterare
+maximum account id (e.g. 65535 or 1000000)	admin	sv	Högsta konto ID (ex. 65535 eller 1000000)
+members	admin	sv	Medlemmar
+message has been updated	admin	sv	Meddelandet har uppdaterats
+method	admin	sv	Metod
+minimum account id (e.g. 500 or 100, etc.)	admin	sv	Minsta konto ID (ex. 500 eller 100)
+minute	admin	sv	Minut
+mode	admin	sv	Läge
+modified	admin	sv	Ändrad
+month	admin	sv	Månad
+name must not be empty !!!	admin	sv	Namnet får inte vara tomt!
+name of organisation	admin	sv	Organisations namn
+new group name	admin	sv	Nytt gruppnamn
+new name	admin	sv	Nytt namn
+new password [ leave blank for no change ]	admin	sv	Nytt lösenord (Låt fältet vara tomt för att inte ändra)
+next run	admin	sv	Nästa körning
+no algorithms available	admin	sv	Inga algoritmer tillgängliga
+no alternate email address	admin	sv	Ingen alternerande e-post adress
+no encryption	admin	sv	Ingen kryptering
+no forwarding email address	admin	sv	Ingen e-post vidarebefodrings adress
+no jobs in the database !!!	admin	sv	Inga jobb i databasen!
+no limit	admin	sv	Ingen gräns
+no matches found	admin	sv	Inga träffar
+no message returned.	admin	sv	Inget svar meddelandes
+no modes available	admin	sv	Inga lägen tillgängliga
+no permission to add groups	admin	sv	Behörighet saknas för att lägga till grupper
+no permission to add users	admin	sv	Behörighet saknas för att lägga till användare
+no permission to create groups	admin	sv	Behörighet saknas för att skapa grupper
+no plain text part found	admin	sv	Hittade inget textfält
+no supported imap authentication method could be found.	admin	sv	Kunde inte hitta supporterad IMAP autentiserings metod
+note: ssl available only if php is compiled with curl support	admin	sv	Not: SSL är bara tillgängligt om PHP kompilerats med stöd för Curl
+number of row for a multiline inputfield or line of a multi-select-box	admin	sv	Antal rader för flerraders indatafält eller flervalsruta
+offer to installing egroupware as mail-handler	admin	sv	Erbjudande om att installera EGroupware som e-posthanterare
+one day	admin	sv	En dag
+one hour	admin	sv	En timme
+one month	admin	sv	En månad
+one week	admin	sv	En vecka
+order	admin	sv	Sortering
+organisation	admin	sv	Organisation
+other security configuration	admin	sv	Annan säkerhetskonfiguration
+outbound	admin	sv	Utgående
+own categories	admin	sv	Egna kategorier
+own install id	admin	sv	Eget installations-ID
+own install id:	admin	sv	Eget installations-ID:
+passthrough	admin	sv	Passerande
+password for smtp-authentication	admin	sv	Lösenord för SMTP autentisering
+path information	admin	sv	Sökvägsinformation
+peer server list	admin	sv	Peer serverlista
+peer servers	admin	sv	Peer servrar
+percent of users that logged out	admin	sv	Procent av användare som loggat ut
+permission denied	admin	sv	Åtkomst nekad
+permission denied !!!	admin	sv	Åtkomst nekas
+permission denied!!!	admin	sv	Åtkomst nekad!
+permissions	admin	sv	Behörigheter
+permissions this group has	admin	sv	Tillåtna applikationer för gruppen
+phpinfo	admin	sv	PHP information
+please enter a name	admin	sv	Ange ett namn
+please enter a name for that server !	admin	sv	Ange ett namn för servern
+please run setup to become current	admin	sv	Kör installationen för att uppdatera
+please select	admin	sv	Vänligen välj
+port	admin	sv	Port
+postfix with ldap	admin	sv	Postfix med LDAP
+preferences	admin	sv	Alternativ
+primary group	admin	sv	Primär grupp
+profile list	admin	sv	Profil lista
+profile name	admin	sv	Profil namn
+qmaildotmode	admin	sv	qmaildotmode
+quota settings	admin	sv	Kvot alternativ
+quota size in mbyte	admin	sv	Kvotstorlek i Mb
+re-enter password	admin	sv	Skriv in lösenord igen
+read this list of methods.	admin	sv	Läst denna lista över metoder
+register application hooks	admin	sv	Registera applikationskopplingar
+regular expression to find part to use as container	admin	sv	Reguljärt uttryck för att hitta en del som ska användas som behållare
+remove	admin	sv	Radera
+requested	admin	sv	Begärt
+retention period for history-log (in years)	admin	sv	Lagringstid för historikloggen (i år)
+revoke this token	admin	sv	Återkalla denna token
+rows	admin	sv	Rader
+run asynchronous services	admin	sv	Kör asynkrona tjänster
+save the category	admin	sv	Spara kategorin
+save the category and return back to the list	admin	sv	Spara kategorin och återgå till listan
+saves the changes made and leaves	admin	sv	Sparar ändringar och avslutar
+saves this entry	admin	sv	Spara post
+search categories	admin	sv	Sök kategorier
+search groups	admin	sv	Sök grupper
+search peer servers	admin	sv	Sök peer servers
+security	admin	sv	Säkerhet
+select group managers	admin	sv	Välj gruppansvariga
+select permissions this group will have	admin	sv	Välj behörigheter denna grupp skall ha
+select the applications you want the token to be limited to, or leave the default of all applications.	admin	sv	Välj de applikationer som du vill att token ska begränsas till, eller lämna standardvärdet för alla applikationer.
+select the parent category. if this is a main category select no category	admin	sv	Välj kategoriförälder. Om detta är en huvudkategori, välj INGEN KATEGORI
+select type of smtp server	admin	sv	Välj typ av SMTP Server
+select users for inclusion	admin	sv	Välj gruppmedlemmar
+select where you want to store/retrieve filesystem information	admin	sv	Välj var vill du lagra/återfinna filsystemsinformation
+select where you want to store/retrieve user accounts	admin	sv	Välj var du vill lagra/återfinna användarkonton
+select which location this app should appear on the navbar, lowest (left) to highest (right)	admin	sv	Välj vilken plats du vill att denna applikation skall ha i navigationslisten, lägst (vänster) till högst (höger)
+selectbox	admin	sv	Valruta
+server %1 has been updated	admin	sv	Server %1 har uppdaterats
+server list	admin	sv	Serverlista
+server password	admin	sv	Serverlösenord
+server type(mode)	admin	sv	Servertyp (läge)
+server url	admin	sv	URL för servern
+server username	admin	sv	Användarnamn för servern
+set a random password	admin	sv	Ange ett slumpmässigt lösenord
+set preference values.	admin	sv	Gör inställningar
+should the login page include a language selectbox (useful for demo-sites) ?	admin	sv	Skall inloginsidan ha en valruta för språk (praktisk vid demosajter)?
+show access log	admin	sv	Åtkomstlogg
+show current action	admin	sv	Visa nuvarande aktivitet
+show error log	admin	sv	Visa fellogg
+show groups in container based on	admin	sv	Visa grupper i behållaren baserat på
+show phpinfo()	admin	sv	Visa phpinfo()
+show session ip address	admin	sv	Visa IP adress för sessionen
+sieve server hostname or ip address	admin	sv	Sieve server hostnamn eller IP adress
+sieve server port	admin	sv	Sieve server port
+sieve settings	admin	sv	Sieve alternativ
+site	admin	sv	Sajt
+smtp only: to create only an smtp account	admin	sv	Skapa konto för endast SMTP utan IMAP
+smtp server name	admin	sv	SMTP server namn
+smtp settings	admin	sv	SMTP alternativ
+smtp-server hostname or ip address	admin	sv	SMTP server hostnamn eller IP adress
+smtp-server port	admin	sv	SMTP server port
+soap	admin	sv	SOAP
+sorry, that group name has already been taken.	admin	sv	Beklagar, gruppnamnet är redan upptaget
+sorry, the above users are still a member of the group %1	admin	sv	Beklagar, användarna ovan är fortfarande medlemmar i gruppen %1
+sorry, the follow users are still a member of the group %1	admin	sv	Beklagar, följande användare är fortfarande medlem av gruppen %1
+sort the entries	admin	sv	Sortera posterna
+ssl	admin	sv	SSL
+standard	admin	sv	Standard
+standard imap server	admin	sv	Standard IMAP server
+standard smtp-server	admin	sv	Standard SMTP server
+start	admin	sv	Start
+start testjob!	admin	sv	Starta testjobb!
+submit changes	admin	sv	Verkställ förändring
+submit the search string	admin	sv	Verkställ sökning
+subtype	admin	sv	Undertyp
+that loginid has already been taken	admin	sv	Detta inloggnings ID är redan upptaget
+the api is current	admin	sv	API är aktuellt
+the api requires an upgrade	admin	sv	API behöver uppgraderas
+the groups must include the primary group	admin	sv	Grupperna måste inkludera en primärgrupp
+the imap server does not appear to support the authentication method selected. please contact your system administrator.	admin	sv	IMAP servern verkar inte stödja den autentiserings metod du valt. Var god och kontakta administratör.
+the login and password can not be the same	admin	sv	Användarnamn och lösenord kan inte vara lika
+the loginid can not be more then 8 characters	admin	sv	Inloggnings ID kan inte vara längre än 8 tecken
+the mimeparser can not parse this message.	admin	sv	MIME-tolken kunde inte tolka meddelandet
+the testjob sends you a mail everytime it is called.	admin	sv	Testjobbet skickar ett e-post varje gång det anropas
+the text displayed to the user	admin	sv	Texten som visas för användaren
+the two passwords are not the same	admin	sv	Lösenorden är inte identiska
+the users bellow are still members of group %1	admin	sv	Användarna nedan är fortfarande medlem av gruppen %1
+there already is a group with this name. userid's can not have the same name as a groupid	admin	sv	Det finns redan en grupp med det namnet. Ett användarnamn kan inte heta likadant som ett grupp
+they must be removed before you can continue	admin	sv	De måste tas bort innan du kan fortsätta
+this application is current	admin	sv	Applikationen är aktuell
+this application requires an upgrade	admin	sv	Applikationen måste uppgraderas!
+this category is currently being used by applications as a parent category	admin	sv	Denna kategori används för närvarande av applikationer som topp kategori.
+this php has no imap support compiled in!!	admin	sv	Denna installation har inte IMAP stöd kompilerat i PHP.
+timeout for application session data in seconds (default 86400 = 1 day)	admin	sv	Paus för applikationens sessionsdata i sekunder (standard 86400 = 1 dygn))
+timeout for sessions in seconds (default 14400 = 4 hours)	admin	sv	Paus för sessioner i sekunder (standard 14400 = 4 timmar)
+times	admin	sv	Tider
+token created.	admin	sv	Token skapad.
+token not found!	admin	sv	Token hittades inte!
+token revoked.	admin	sv	Token återkallad.
+token saved.	admin	sv	Token sparad.
+top	admin	sv	Överst
+total records	admin	sv	Fullständig förteckning
+translation	admin	sv	Översättning
+true	admin	sv	Sant
+trust level	admin	sv	Förtroendenivå
+trust relationship	admin	sv	Förtroendeförhållande
+two weeks	admin	sv	Två veckor
+type '%1' already exists !!!	admin	sv	Typ '%1'  existerar redan!
+type of customfield	admin	sv	Typ av anpassat fält
+under windows you need to install the asyncservice %1manually%2 or use the fallback mode. fallback means the jobs get only checked after each page-view !!!	admin	sv	På Windowsplattform måste du installera asynkrontjänsten %1manuellt%2 eller använda fallbackläge. Fallbackläge betyder att jobbet kontrolleras efter varje sidvisning.
+unknown imap response from the server. server responded: %s	admin	sv	Okänt IMAP svar från server. Svarade: %s
+up	admin	sv	Upp
+updated	admin	sv	Uppdaterad
+upload your certificate .p12/.pfx file	admin	sv	Ladda upp ditt certifikat .p12/.pfx-fil
+use cookies to pass sessionid	admin	sv	Använd cookies för att lagra sessionid
+use default	admin	sv	Använd standard
+use ldap defaults	admin	sv	Använd LDAP standarder
+use pure html compliant code (not fully working yet)	admin	sv	Använd fullständigt HTML kompatibel kod (fungerar inte fullständigt ännu).
+use save or apply to store the received oauth token!	admin	sv	Använd save eller apply för att lagra den mottagna OAuth-token!
+use smtp auth	admin	sv	Använd SMTP autentisering
+use theme	admin	sv	Använd tema
+use tls authentication	admin	sv	Använd TLS autentisering
+use tls encryption	admin	sv	Använd TLS kryptering
+user accounts	admin	sv	Användarkonton
+user choice	admin	sv	Выбор пользователя
+user csv export	admin	sv	Экспорт CSV данных пользователя
+user csv import	admin	sv	Импорт CSV пользователя
+user data	common	sv	Användardata
+user for smtp-authentication (leave it empty if no auth required)	admin	sv	Användare för SMTP autentisering (lämna tomt om autentisering ej krävs)
+user groups	admin	sv	Användargrupper
+user hidden from non-admins.	admin	sv	Пользователь скрыт для неадминистраторов
+user-agent	admin	sv	User-Agent
+userdata	admin	sv	Användaradata
+users can define their own emailaccounts	admin	sv	Användare kan definiera egna epost konton?
+users can define their own identities	admin	sv	Användare kan definiera sina egna identiteter
+users can define their own signatures	admin	sv	Användare kan definiera sina egna signaturer
+users choice	admin	sv	Användares val
+vacation messages with start- and end-date require an admin account to be set	admin	sv	Semestermeddelanden med start- och slutdatum kräver ett adminkonto för att kunna ställas in!
+vacation notice	admin	sv	Meddelande om semester
+view access log	admin	sv	Åtkomstlogg
+view account	admin	sv	Visa konto
+view category	admin	sv	Visa kategori
+view error log	admin	sv	Visa fellogg
+view sessions	admin	sv	Sessioner
+view this user	admin	sv	Visa användaren
+view user account	admin	sv	Visa användarkontot
+who would you like to transfer all records owned by the deleted user to?	admin	sv	Till vem vill du föra över SAMTLIGA poster som ägs av den raderade användaren?
+who would you like to transfer records owned by the deleted user to?	admin	sv	Кому вы хотите передать записи, принадлежащие удаленному пользователю?
+xml-rpc	admin	sv	XML-RPC
+you can only change the hash, if you set a random password or currently use plaintext passwords!	admin	sv	Du kan bara ändra hashen om du anger ett slumpmässigt lösenord eller om du för närvarande använder lösenord i klartext!
+you can use wizard to fix account settings or delete account.	admin	sv	Du kan använda guiden för att fixa kontoinställningar eller radera konto.
+you have entered an invalid expiration date	admin	sv	Du har angivit ett ogiltigt förfallodatum
+you have to enter a name, to create a new field!!!	admin	sv	Du måste ange ett namn för att skapa nytt fält!
+you have to enter a name, to create a new type!	admin	sv	Du måste ange ett namn för att skapa ny typ!
+you must add at least 1 permission or group to this account	admin	sv	Du måste ange minst en behörighet eller grupp till detta konto
+you must enter a group name.	admin	sv	Du måste ange ett gruppnamn
+you must enter a lastname	admin	sv	Du måste ange ett efternamn
+you must enter a loginid	admin	sv	Du måste ange ett inloggnings ID
+you must enter an application name.	admin	sv	Du måste ange ett namn för applikationen
+you must enter an application title.	admin	sv	Du måste ange en titel för applikationen
+you need to select some users first!	admin	sv	Сначала вам нужно выбрать некоторых пользователей!
+you will need to remove the subcategories before you can delete this category	admin	sv	Du måste ta bort underkategorierna innan du kan ta bort denna kategori
+your session could not be verified.	admin	sv	Din session kunde inte verifieras

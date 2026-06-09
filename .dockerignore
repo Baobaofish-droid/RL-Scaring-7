@@ -1,0 +1,10 @@
+.git
+node_modules
+vendor
+coverage
+phpunit.xml
+*.log
+*.patch
+var
+public/var
+public/bundles

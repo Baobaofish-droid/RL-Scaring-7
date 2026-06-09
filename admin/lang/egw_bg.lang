@@ -1,0 +1,215 @@
+%1 %2 rights for %3 on %4 to %5	admin	bg	%1 %2 права за %3 на %4 до %5
+%1 access to other data	admin	bg	%1 достъп до други данни
+%1 accounts being activated	admin	bg	%1 акаунта са активирани
+%1 acl entries deleted.	admin	bg	%1 ACL записа са изтрити.
+%1 acl records of not (longer) existing accounts deleted.	admin	bg	Изтрити са %1 ACL записи на вече не съществуващи акаунти.
+%1 categories of not (longer) existing accounts deleted.	admin	bg	%1 категории на не съществуващи акаунти са изтрити.
+%1 category '%2' %3	admin	bg	%1 категория  '%2' %3
+%1 category(s) %2	admin	bg	%1 категория(и) %2
+%1 category(s) %2, %3 failed because of insufficent rights !!!	admin	bg	%1 категория(и) %2, %3 отпада поради недостатъчни права!
+%1 class not instanciated	admin	bg	%1 клас не е представен
+%1 entries deleted	admin	bg	%1 изтрити записи
+%1 group %2	admin	bg	%1 група %2
+%1 is no command!	admin	bg	%1 не е "команда"!
+%1 log entries deleted.	admin	bg	%1 записи за регистрация са изтрити.
+%1 mail credentials deleted	admin	bg	%1 изтрити пълномощни за поща
+%1 not found or not executable !!!	admin	bg	%1 не е намерен или не е изпълним!
+%1 phrases saved.	admin	bg	%1 запазени фрази.
+%1 rights for %2 and applications %3	admin	bg	%1 има права за %2 и приложение(я) %3.
+%1 run rights for applications	admin	bg	%1 има права за приложенията
+%1 sessions killed	admin	bg	%1 убити сесии.
+%1 successful	admin	bg	%1 успешно
+%1 token %2.	admin	bg	%1 токен %2.
+%1 user %2	admin	bg	%1 потребител %2
+(de)activate mail accounts	admin	bg	(де)активиране на имейл акаунти
+(no subject)	admin	bg	(без тема)
+-  type	admin	bg	- вид
+1 year	admin	bg	1 година
+2 month	admin	bg	2 месеца
+2 weeks	admin	bg	3 седмици
+2-factor-authentication for interactive login	admin	bg	2-Factor-Authentication за интерактивно влизане, чрез въвеждане на потребителско име и парола.
+3 month	admin	bg	3 месеца
+6 month	admin	bg	6 месеца
+access by	admin	bg	Достъпен от
+access control	admin	bg	Контрол на достъпа
+access to %1 data by others	admin	bg	Достъп на други лица до данни %1
+access token revoked.	admin	bg	Токенът за достъп е отнет.
+account	admin	bg	Акаунт
+account "%1" has no email address --> not notified!	admin	bg	Акаунтът "%1" няма имейл адрес -> не е уведомен!
+account "%1" has no plaintext password!	admin	bg	Акаунтът "%1" няма ясна парола!
+account %1 %2	admin	bg	Акаунтът %1 %2
+account '%1' deleted.	admin	bg	Акаунтът '%1' е изтрит.
+account active	admin	bg	Акаунтът е активен
+account deleted.	admin	bg	Акаунтът е изтрит.
+account has been created	common	bg	Акаунтът беше създаден.
+account has been deleted	common	bg	Акаунтът беше изтрит.
+account has been updated	common	bg	Акаунтът беше актуализиран.
+account id	admin	bg	ID на акаунт
+account list	admin	bg	Списък на акаунти
+account not found!	common	bg	Акаунтът не е намерен!
+account permissions	admin	bg	Разрешения за акаунти
+account preferences	admin	bg	Преференции на акаунти
+account saved.	admin	bg	Акаунтът е запазен.
+account-id's have to be integers!	admin	bg	ID-то на акаунта трябва да е с цели числа!
+acl added.	admin	bg	ACL е добавен.
+acl csv export	admin	bg	Експорт на ACL CSV
+acl deleted.	admin	bg	ACL е изтрит.
+acl entry deleted.	admin	bg	ACL записът е изтрит.
+acl manager	admin	bg	ACL мениджър
+acl rights	common	bg	ACL права
+acl updated	admin	bg	ACL е актуализиран
+acl updated.	admin	bg	ACL е актуализиран.
+activate	admin	bg	Активиране
+activated	admin	bg	Активиран
+active mail accounts	admin	bg	Активни пощенски акаунти
+active templates	admin	bg	Активни шаблони
+active this token again	admin	bg	Отново активирайте този токен
+add a category	admin	bg	Добавете категория
+add a group	admin	bg	Добавете група
+add a new account.	admin	bg	Добавете нов акаунт
+add a subcategory	admin	bg	Добавете подкатегория
+add a user	admin	bg	Добавете потребител
+add account	admin	bg	Добавяне на профил (акаунт)
+add application	admin	bg	Добавете приложение
+add auto-created users to this group ('default' will be attempted if this is empty.)	admin	bg	Добавете автоматично създадени потребители към тази група. 'По подразбиране'.
+add global category	admin	bg	Добавете глобална категория
+add global category for %1	admin	bg	Добавете глобална категория за %1
+add group	admin	bg	Добавете група
+add new account	admin	bg	Добавете нов акаунт
+add new application	admin	bg	Добавете ново приложение
+add new email address:	admin	bg	Добавяне на нов имейл адрес:
+add peer server	admin	bg	Добавете Peer Server
+add profile	admin	bg	Добавете профил
+add sub-category	admin	bg	Добавете Подкатегория
+add to group	admin	bg	Добавяне в група
+add user	admin	bg	Добавяне на потребител
+add user or group	admin	bg	Добавяне на потребител или група
+added	admin	bg	Добавено
+admin dn	admin	bg	Администраторски DN
+admin email	admin	bg	Имейл на Администратор
+admin email addresses (comma-separated) to be notified about the blocking (empty for no notify)	admin	bg	Имейл адреси на администратори, разделени на запетаи, които да бъдат уведомявани за блокираните потребителски акаунти и IP. Празен = няма известие.
+admin name	admin	bg	Име на администратора
+admin password	admin	bg	Парола на администратора
+admin queue and history	admin	bg	Административна опашка и история
+admins	admin	bg	Администратори
+advanced options	admin	bg	Разширени опции
+after how many unsuccessful attempts to login, an account should be blocked (default 3) ?	admin	bg	След колко неуспешни опита за вход акаунтът трябва да бъде блокиран. По подразбиране = 3
+after how many unsuccessful attempts to login, an ip should be blocked (default 15) ?	admin	bg	След колко неуспешни опита за вход IP адресът трябва да бъде блокиран. По подразбиране = 15
+aliases	admin	bg	Псевдоними
+allow the user to store his password under 'security & passwords' for singlesignon.	admin	bg	Разрешете на потребителя да съхранява паролата си в „Сигурност и пароли“ за SingleSignOn.
+allow user to set 'remember me' token	admin	bg	Позволете на потребителя да зададе токъна "Запомни ме
+application passwords	admin	bg	Пароли за приложения
+apply the changes	admin	bg	Прилагане на промените
+archive: zip or tar	admin	bg	Архив: ZIP или tar
+bad login name or password.	admin	bg	Лошо име за вход или парола.
+blocking after wrong password	admin	bg	Блокиране след грешна парола
+bulk changes	admin	bg	Групови промени
+bulk password reset	admin	bg	Групово възстановяване на паролата
+can be used to show groups by container, if enabled	admin	bg	Може да се използва за показване на групи по контейнер, ако е разрешено
+change access	admin	bg	Промяна на правата за достъп
+change domain of email address and aliases	admin	bg	Промяна на домейна на имейл адреса и псевдонимите
+checking push (green for success or red for failure)	admin	bg	Проверка на PUSH (зелено = ОК, червено = не е ОК)
+clear security tokens	admin	bg	Изчистване на токените за сигурност
+comma-separated ip addresses white-listed from above blocking (:optional number of attempts)	admin	bg	Разделени със запетая IP адреси, включени в белия списък от горното блокиране (:опционален брой опити)
+container	admin	bg	Контейнер
+copy of	admin	bg	Копие на
+country	admin	bg	Държава
+created	admin	bg	Създаден
+custom 1	admin	bg	Потребителски 1
+custom 2	admin	bg	Потребителски 2
+custom 3	admin	bg	Потребителски 3
+custom egroupware bold web font as woff2 file	admin	bg	Потребителски уеб шрифт EGroupware Bold като файл woff2
+custom egroupware web font as woff2 file	admin	bg	Потребителски уеб шрифт EGroupware като файл woff2
+custom fields	admin	bg	Полета по избор
+custom fields tab	admin	bg	Таб Потребителски полета
+data	admin	bg	Данни
+data from	admin	bg	Данни от
+day	admin	bg	Ден
+db backup and restore	admin	bg	Архивиране и възстановяване на БД
+deleted	admin	bg	Изтрит
+deny access to access log	admin	bg	Отказ на достъп до лога за достъп
+displayed length of input field (set rows=1 to limit length)	admin	bg	Показване на дължината на входното поле (задайте rows=1, за да ограничите дължината)
+egroupware version	admin	bg	Версия на EGroupware
+enable sieve	admin	bg	Активиране на Sieve
+enter the title for your site	admin	bg	Въведете заглавието на сайта
+enter the title of your logo	admin	bg	Въведете заглавието на логото
+error revoking token!	admin	bg	Грешка при отнемане на токена!
+error storing token!	admin	bg	Грешка при съхраняване на токена!
+event details follow	admin	bg	Следват подробности за събитието
+exists	admin	bg	Съществува
+generate new token and display it once after saving	admin	bg	Генерирайте нов токен и го покажете веднъж след запазване
+global categories	common	bg	Глобални категории
+group has been added	common	bg	Групата е добавена.
+group has been deleted	common	bg	Групата е била изтрита.
+group has been updated	common	bg	Групата е актуализирана.
+group hidden from non-admins	admin	bg	Група, скрита за неадминистратори
+group hierarchy	admin	bg	Йерархия на групите
+how many days should entries stay in the access log, before they get deleted (default 90) ?	admin	bg	Колко дни трябва да останат записите в лога за достъп, преди да бъдат изтрити. По подразбиране = 90
+how many entries should non-admins be able to export (empty = no limit, no = no export)	admin	bg	Колко записа трябва да могат да експортират неадминистраторите. Празно = няма ограничение, Не = няма експорт
+how many minutes should an account or ip be blocked (default 1) ?	admin	bg	За колко минути трябва да бъде блокиран акаунтът или IP адресът. По подразбиране = 30
+html/plaintext	admin	bg	HTML/текст
+if different from email address	admin	bg	Ако е различен от имейл адреса
+if disabled existing tokens immediatly stop working.	admin	bg	Ако се деактивират съществуващите токени, те незабавно спират да работят.
+internal name max. 64 chars	admin	bg	Вътрешно име макс. 64 символа
+invalid format, must end in a group of digits e.g. %1 or %2	admin	bg	Невалиден формат, трябва да завършва с група цифри, например %1 или %2
+last updated	admin	bg	Последна актуализация
+leave empty to use oauth, if supported	admin	bg	Оставете празно, за да използвате OAuth, ако се поддържа
+lifetime of 'remember me' token	admin	bg	Живот на токена "Запомни ме
+log user-agent and action of changes in history-log of entries	admin	bg	Записване на потребителския агент и действията по промените в историята на записите
+login history	admin	bg	История на влизанията
+manage mapping	admin	bg	Управление на съответствията
+modified	admin	bg	Редактирано
+month	admin	bg	Месец
+name of tab to create and show field in	admin	bg	Име на раздела, в който се създава и показва полето
+no limit	admin	bg	Без ограничение
+no matches found	admin	bg	Не са открити съвпадения
+offer to installing egroupware as mail-handler	admin	bg	Оферта за инсталиране на EGroupware като mail-handler
+one day	admin	bg	Един ден
+one hour	admin	bg	Един час
+one month	admin	bg	един месец
+one week	admin	bg	една седмица
+other security configuration	admin	bg	Друга конфигурация на сигурността
+own categories	admin	bg	Собствени категории
+own install id	admin	bg	Собствен идентификатор на инсталацията
+own install id:	admin	bg	Идентификатор на собствена инсталация:
+password to unlock encrypted p12	admin	bg	Парола за отключване на криптиран p12
+permission denied	admin	bg	Не е позволено
+regular expression to find part to use as container	admin	bg	Редовен израз за намиране на част, която да се използва като контейнер
+requested	admin	bg	Заявена
+retention period for history-log (in years)	admin	bg	Срок на съхранение на историята (в години)
+revoke this token	admin	bg	Отмяна на този токън
+select accounts for which the custom field should be visible	admin	bg	Изберете сметки, за които потребителското поле трябва да бъде само за четене.
+select the applications you want the token to be limited to, or leave the default of all applications.	admin	bg	Изберете приложенията, до които искате да бъде ограничен токенът, или оставете по подразбиране всички приложения.
+serial number	admin	bg	Сериен номер
+set a random password	admin	bg	Задаване на произволна парола
+show access log	admin	bg	Протокол за достъп
+show groups in container based on	admin	bg	Показване на групите в контейнера въз основа на
+smtp only: to create only an smtp account	admin	bg	Създаване на акаунт само за SMTP без IMAP
+start	admin	bg	Старт
+token created.	admin	bg	Създаден е токен.
+token not found!	admin	bg	Токенът не е намерен!
+token revoked.	admin	bg	Токенът е отнет.
+token saved.	admin	bg	Токенът е запазен.
+translation	admin	bg	Превод
+two weeks	admin	bg	две седмици
+updated	admin	bg	Актуализиран
+use save or apply to store the received oauth token!	admin	bg	Използвайте save или apply, за да съхраните получения OAuth токен!
+use the following options:\nnovfsselect=1\nmime=application/pdf or /^image\//i\naccept=pdf,docx\nmax_upload_size=2m	admin	bg	Използвайте следните опции:\nnoVfsSelect=1\nmime=application/pdf или /^image\//i\naccept=pdf,docx\nmax_upload_size=2M
+user choice	admin	bg	Избор на потребител
+user csv export	admin	bg	Експортиране на потребители в CSV
+user csv import	admin	bg	Импорт на CSV от потребителя
+user hidden from non-admins.	admin	bg	Потребителят е скрит за неадминистратори
+user-agent	admin	bg	User-Agent
+users can define their own identities	admin	bg	Потребителите могат да определят свои собствени идентичности
+users can define their own signatures	admin	bg	Потребителите могат да определят свои собствени подписи
+using fallback via regular json requests	admin	bg	Използване на резервен вариант чрез обикновени JSON заявки
+using native swoole push	admin	bg	Използване на native Swoole Push
+vacation messages with start- and end-date require an admin account to be set	admin	bg	Ваканционните съобщения с начална и крайна дата изискват задаване на администраторски акаунт!
+vacation notice	admin	bg	Известие за ваканция
+view access log	admin	bg	Протокол за достъп
+view sessions	admin	bg	Сесии
+who would you like to transfer records owned by the deleted user to?	admin	bg	На кого искате да прехвърлите записите, притежавани от изтрития потребител?
+you can only change the hash, if you set a random password or currently use plaintext passwords!	admin	bg	Можете да промените хеша само ако сте задали случайна парола или в момента използвате пароли в обикновен текст!
+you can set an initial value, which gets incremented every time a new serial get generated	admin	bg	можете да зададете първоначална стойност, която се увеличава всеки път, когато се генерира нов сериен файл
+you can use wizard to fix account settings or delete account.	admin	bg	Можете да използвате съветника, за да коригирате настройките на акаунта или да го изтриете.
+you need to select some users first!	admin	bg	Първо трябва да изберете някои потребители!

@@ -1,0 +1,135 @@
+/**
+ *
+ * INFOLOG - Mobile
+ *
+ * Please do NOT change app.css directly, instead change app.less and compile it!
+ * Pixleegg Template app.css
+ * @link http://www.egroupware.org
+ * @license http://opensource.org/licenses/gpl-license.php GPL - GNU General Public License
+ * @author Hadi Nategh <hn@stylite.de>
+ * @package infolog
+ */
+@import "../default/app";
+
+@media all {
+	#infolog-index_nm .gridCont_0_div_col_0.innerContainer {
+		min-width: auto;
+	}
+	.infoDescRow {
+		height:32px;
+		max-width: 99%;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+	div.infoLinksRow, div.infoLinksRow ul[id^='infolog-index_'][id$='filelinks]'] {
+		max-width: 99%;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap !important;
+	}
+	label[id^='infolog-index_'][id$='info_enddate]'] {
+		time {
+			float: none;
+			font-weight: normal;
+			text-align: right;
+		}
+	}
+	label[id^='infolog-index_'][id$='info_startdate]']{
+		time {
+			float: none;
+			text-align: right;
+		}
+	}
+	ul[id^='infolog-index_'][id$='info_responsible]'] {
+		overflow:hidden;
+		white-space:nowrap;
+		max-height: 15px;
+		li{
+			text-align: right;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+			overflow: hidden;
+			padding-right: 8px;
+		}
+	}
+	ul[id^='infolog-index_'][id$='filelinks]']
+	{
+		white-space: nowrap !important;
+	}
+	.infoSubRow {
+		span[id^='infolog-index_'][id$='info_subject]'] {
+			white-space: nowrap;
+		}
+	}
+	label[id^='infolog-index_'][id$='info_link]']
+	{
+		white-space: nowrap;
+		text-overflow: ellipsis;
+		overflow: hidden;
+		width: 100%;
+		font-weight: normal;
+	}
+	infolog_rowHasSubs span.arrow,
+	table.egwGridView_grid span.arrow.closed{
+		display: none !important;
+	}
+	tr.infolog_rowHasParent > td:first-child {
+		background: none !important;
+	}
+	div.et2_vbox.infolog_CompletedClmn {
+		display: table-caption;
+	}
+	select#infolog-edit_pl_id {
+		width:52%;
+		margin-left:5px;
+	}
+	/*Disable notification label in view mode*/
+	#infolog-view {
+		tr.dialogHeadbar{
+			div.et2_hbox {
+				display:none;
+			}
+		}
+		.et2_label.et2_label_empty {
+			padding-left:0px;
+			* {padding-left:0px;}
+		}
+	}
+	.infolog_CompletedClmn {
+		.infoType{
+			padding-right: 1em;
+		}
+	}
+
+	#infolog-edit_timestamp::part(base)
+	{
+		background: transparent;
+		border: none;
+	}
+
+	.egwGridView_grid{
+	  width:100%;
+	  .infolog_CompletedClmn{
+		padding-right: 1em;
+	  }
+
+	  et2-image{
+		width: 1em;
+		height: 1em;
+		img{
+		  padding:0 !important;
+		}
+	  }
+	}
+
+  #infolog-index_popupMainDiv{
+	.mobile-view-editBtn{
+
+	}
+	egwGridView_outer{
+	  width: 100%;
+	}
+  }
+
+}

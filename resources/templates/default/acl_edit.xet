@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE overlay PUBLIC "-//EGroupware GmbH//eTemplate 2.0//EN" "https://www.egroupware.org/etemplate2.0.dtd">
+<overlay>
+	<template id="resources.acl_edit" template="" lang="" group="0" version="16.1">
+		<grid width="100%">
+			<columns>
+				<column width="90"/>
+				<column width="300"/>
+			</columns>
+			<rows>
+				<row class="dialogHeader">
+					<et2-description  value="Category" for="name"></et2-description>
+					<et2-description  id="name"></et2-description>
+				</row>
+				<row valign="top">
+					<et2-description  value="Description" for="description"></et2-description>
+					<et2-textarea  id="description" rows="5" cols="50" readonly="true"></et2-textarea>
+				</row>
+				<row>
+					<et2-description  value="Category admin" for="admin"></et2-description>
+					<et2-select-account  id="admin" multiple="true" placeholder="Choose category admin" accountType="accounts"></et2-select-account>
+				</row>
+				<row class="nmr" disabled="@no_private">
+					<et2-description  value="Locations / rooms"></et2-description>
+					<et2-checkbox  id="location"></et2-checkbox>
+				</row>
+				<row>
+					<grid span="all" class="permissions">
+						<columns>
+							<column width="25%"/>
+							<column width="25%"/>
+							<column width="25%"/>
+							<column width="25%"/>
+						</columns>
+						<rows>
+							<row class="th">
+								<et2-description  label="Read permissions"></et2-description>
+								<et2-vbox>
+									<et2-description  label="Write permissions"></et2-description>
+									<et2-description  label="implies read permission"></et2-description>
+								</et2-vbox>
+								<et2-description  label="Read Calendar permissions"></et2-description>
+								<et2-vbox>
+									<et2-description  label="Direct booking permissions"></et2-description>
+									<et2-description  label="implies booking permission"></et2-description>
+								</et2-vbox>
+							</row>
+							<row valign="top">
+								<et2-select-account  id="read" multiple="true" accountType="both"></et2-select-account>
+								<et2-select-account  id="write" multiple="true" accountType="both"></et2-select-account>
+								<et2-select-account  id="calread" multiple="true" accountType="both"></et2-select-account>
+								<et2-select-account  id="calwrite" multiple="true" accountType="both"></et2-select-account>
+							</row>
+						</rows>
+					</grid>
+				</row>
+				<row  class="dialogFooterToolbar">
+					<et2-hbox  span="all">
+						<et2-button  label="Save" id="button[save]" image="save"></et2-button>
+						<et2-button  label="Apply" id="button[apply]" image="apply"></et2-button>
+						<et2-button  label="Cancel" id="button[cancel]" onclick="window.close();" image="cancel" noSubmit="true"></et2-button>
+					</et2-hbox>
+				</row>
+			</rows>
+		</grid>
+	</template>
+</overlay>

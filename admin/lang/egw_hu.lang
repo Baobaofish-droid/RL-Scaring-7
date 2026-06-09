@@ -1,0 +1,699 @@
+%1 %2 rights for %3 on %4 to %5	admin	hu	%1 %2 jogok %3-ra %4-től %5-ig %1 %2-ig
+%1 access to other data	admin	hu	%1 hozzáférés más adatokhoz
+%1 accounts being activated	admin	hu	%1 fiókok aktiválása
+%1 acl entries deleted.	admin	hu	%1 ACL bejegyzések törlése.
+%1 acl records of not (longer) existing accounts deleted.	admin	hu	%1 ACL bejegyzés törölve a már nem létező felhasználói hozzáférésekből.
+%1 categories of not (longer) existing accounts deleted.	admin	hu	%1 nem (már) létező fiókok kategóriái törlésre kerülnek.
+%1 category '%2' %3	admin	hu	%1 kategória '%2' %3
+%1 category(s) %2	admin	hu	%1 kategória(k) %2
+%1 category(s) %2, %3 failed because of insufficent rights !!!	admin	hu	%1 kategória(k) %2, %3 sikertelen volt a nem megfelelő jogok miatt!
+%1 class not instanciated	admin	hu	%1 class not instanciated
+%1 entries deleted	admin	hu	%1 bejegyzés törölve
+%1 group %2	admin	hu	%1 csoport %2
+%1 is no command!	admin	hu	%1 nem parancs!
+%1 log entries deleted.	admin	hu	%1 naplóbejegyzések törölve.
+%1 mail credentials deleted	admin	hu	%1 mail hitelesítő adatok törölve
+%1 not found or not executable !!!	admin	hu	%1 nem található, vagy nem futtatható!
+%1 phrases saved.	admin	hu	%1 mondat mentve.
+%1 rights for %2 and applications %3	admin	hu	%1 jogok %2 és %3 alkalmazás(ok) számára.
+%1 run rights for applications	admin	hu	%1 futtatási jogok az alkalmazásokhoz
+%1 sessions killed	admin	hu	%1 munkamenet meghalt.
+%1 successful	admin	hu	%1 sikeres
+%1 token %2.	admin	hu	%1 token %2.
+%1 user %2	admin	hu	%1 felhasználó %2
+(de)activate mail accounts	admin	hu	Mailfiókok (de)aktiválása
+(no subject)	admin	hu	(nincs tárgy)
+-  type	admin	hu	- típus
+1 year	admin	hu	1 év
+2 month	admin	hu	2 hónap
+2 weeks	admin	hu	2 hét
+2-factor-authentication for interactive login	admin	hu	2-faktoros hitelesítés interaktív bejelentkezéshez
+3 month	admin	hu	3 hónap
+6 month	admin	hu	6 hónap
+access token revoked.	admin	hu	Hozzáférési token visszavonva.
+account	admin	hu	Fiók
+account "%1" has no plaintext password!	admin	hu	A "%1" fióknak NINCS egyszerű szöveges jelszava!
+account %1 %2	admin	hu	Felhasználói hozzáférés %1 %2
+account '%1' deleted.	admin	hu	'%1' felhasználói hozzáférés törölve.
+account active	admin	hu	Hozzáférés aktív
+account deleted.	admin	hu	Fiók törölve.
+account has been created	common	hu	Az azonosító létrehozva.
+account has been deleted	common	hu	Az azonosító törölve.
+account has been updated	common	hu	Az azonosító frissült.
+account list	admin	hu	Azonosítók listája
+account permissions	admin	hu	Azonosító jogosultságai
+account preferences	admin	hu	Azonosító beállításai
+account saved.	admin	hu	Számla mentve.
+account-id's have to be integers!	admin	hu	Felhasználói azonosító egész szám kell legyen!
+acl added.	admin	hu	Hozzáférés engedélyezve
+acl csv export	admin	hu	ACL CSV exportálása
+acl deleted.	admin	hu	Hozzáférés törölve.
+acl manager	admin	hu	ACL kezelő
+acl rights	common	hu	ACL jogok
+activate	admin	hu	Aktivál
+active templates	admin	hu	Aktív vázlatok
+active this token again	admin	hu	Aktív ez a token újra
+add a category	admin	hu	Kategória hozzáadása
+add a group	admin	hu	Csoport hozzáadása
+add a new account.	admin	hu	Új azonosító hozzáadása
+add a subcategory	admin	hu	Alkategória hozzáadása
+add a user	admin	hu	Felhasználó hozzáadása
+add account	admin	hu	Azonosító hozzáadása
+add application	admin	hu	Alkalmazás hozzáadása
+add auto-created users to this group ('default' will be attempted if this is empty.)	admin	hu	Az automatikusan létrehozott felhasználók alapértelmezett csoportja (ha üresen hagyja, akkor a 'Default' csoportba kerülnek!).
+add global category	admin	hu	Általános kategória hozzáadása
+add global category for %1	admin	hu	Globális kategória hozzáadása ehhez %1
+add group	admin	hu	Csoport hozzáadása
+add new account	admin	hu	Hozzáférést hozzáad
+add new application	admin	hu	Alkalmazás hozzáadása
+add new email address:	admin	hu	Új email cím hozzáadása:
+add peer server	admin	hu	Add Peer Server
+add profile	admin	hu	Profil hozzáadása
+add sub-category	admin	hu	Alkategória hozzáadása
+add to group	admin	hu	Hozzáadás a csoporthoz
+add user	admin	hu	Felhasználó hozzáadása
+add user or group	admin	hu	Felhasználó vagy csoport hozzáadása
+admin dn	admin	hu	Admin DN
+admin email	admin	hu	Admin email
+admin email addresses (comma-separated) to be notified about the blocking (empty for no notify)	admin	hu	Ezek az adminisztrátori emailcímek (vesszével elválasztva) lesznek értesítve a blokkolt IP-címekről és azonosítókról (üresen hagyva nem lesz értesítés).
+admin name	admin	hu	Adminisztrátor neve
+admin password	admin	hu	Adminisztrátor jelszava
+admin queue and history	admin	hu	Adminisztrátori sor és előzmények
+admins	admin	hu	Adminisztrátorok
+advanced options	admin	hu	Haladó beállítások
+after how many unsuccessful attempts to login, an account should be blocked (default 3) ?	admin	hu	Hány sikertelen bejelentkezési kísérlet után kell blokkolni a fiókot. Alapértelmezett = 3
+after how many unsuccessful attempts to login, an ip should be blocked (default 15) ?	admin	hu	Mennyi sikertelen belépési kísérlet után legyen az IP-cím blokkolt (alapértelmezésben 15).
+aliases	admin	hu	Álnevek
+all records and account information will be lost!	admin	hu	Minden bejegyzés és információ törlésre kerül a hozzáférési joggal kapcsolatban!
+all users	admin	hu	Összes felhasználó
+allow anonymous access to this app	admin	hu	Engedélyezi az anonim hozzáféréseket ehhez az alkalmazáshoz
+allow the user to store his password under 'security & passwords' for singlesignon.	admin	hu	Engedélyezze a felhasználónak, hogy jelszavát a 'Biztonság és jelszavak' alatt tárolja a SingleSignOn-hoz.
+allow user to set 'remember me' token	admin	hu	Engedélyezi a felhasználó számára az „Emlékezz rám” token beállítását
+alternate email address	admin	hu	Alternatív emailcím
+anonymous user	admin	hu	Név nélküli felhasználó
+anonymous user (not shown in list sessions)	admin	hu	Anonim felhasználó (nem jelenik meg a listázáskor).
+anonymous user does not exist!	admin	hu	Anonymous felhasználó nem létezik!
+anonymous user has no run-rights for the application!	admin	hu	Az Anonymous felhasználónak nincs futtatási joga az alkalmazáshoz!
+anonymous user. not shown in list sessions.	admin	hu	Admin: Névtelen felhasználó. Nem jelenik meg a listában munkamenetek
+any application	admin	hu	Bármelyik modul
+any group	admin	hu	Bármelyik csoport
+any user	admin	hu	Bármely felhasználó
+appearance	admin	hu	Megjelenés
+application	admin	hu	Alkalmazás
+application '%1' not found (maybe not installed or misspelled)!	admin	hu	A(z) '%1' modul nem található (talán nincs telepítve vagy elírás történt)!
+application name	admin	hu	Alkalmazás neve
+application title	admin	hu	Alkalmazás címe
+applications	admin	hu	Alkalmazások
+applications list	admin	hu	Alkalmazások listája
+applications run rights updated.	admin	hu	Modul futási jogok modosítva.
+applies the changes	admin	hu	Változások végrehajtása
+apply the changes	admin	hu	Változások elfogadása
+archive: zip or tar	admin	hu	Archívum: ZIP vagy tar
+are you sure you want to delete the application %1 ?	admin	hu	Valóban törlésre kerüljön ez az alkalmazás: %1?
+are you sure you want to delete this account ?	admin	hu	Biztosan törölésre kerüljön ez az azonosító?
+are you sure you want to delete this application ?	admin	hu	Biztosan törölésre kerüljön ez az alkalmazás?
+are you sure you want to delete this category ?	common	hu	Biztosan törölésre kerüljön ez a kategória?
+are you sure you want to delete this global category ?	admin	hu	Biztosan törlésre kerüljön ez az általános kategória?
+are you sure you want to delete this group ?	admin	hu	Biztosan törölni akarja ezt a csoportot?
+are you sure you want to delete this server?	admin	hu	Biztosan törlésre kerüljön ez a szolgáltatás?
+are you sure you want to kill this session ?	admin	hu	Biztosan ki akarja tiltani ezt a hozzáférést?
+async services last executed	admin	hu	Feladat ütemező utolsó futása
+asynchronous timed services	admin	hu	Feladat ütemező szolgáltatás
+asyncservices not yet installed or other error (%1) !!!	admin	hu	Feladat ütemező szolgáltatás nincs még telepítve vagy egyéb hiba fordult elő (%1)!
+attempt to use correct mimetype for ftp instead of default 'application/octet-stream'	admin	hu	FTP esetén próbálja használni a megfelelő MIME típust az alapértelmezett 'application/octet-stream' helyett.
+authentication / accounts	admin	hu	Azonosítás / Azonosítók
+auto create account records for authenticated users	admin	hu	Hitelesített felhasználóknak automatikus hozzáférés generálása.
+available placeholders	admin	hu	Elérhető helytartók
+bad login name or password.	admin	hu	Hibás belépési név vagy jelszó.
+bad or malformed request. server responded: %s	admin	hu	Hibás kérés. Szerver válasza: %s
+bad request: %s	admin	hu	Hibás kérés: %s
+bi-dir passthrough	admin	hu	kétirányú átjáró
+bi-directional	admin	hu	kétirányú
+blocking after wrong password	admin	hu	Blokkolás rossz jelszó után
+bottom	admin	hu	Legalsó
+bulk changes	admin	hu	Tömeges módosítások
+bulk password reset	admin	hu	Jelszó tömeges visszaállítása
+calculate next run	admin	hu	Legközelebbi futás kiszámítása
+can be used to show groups by container, if enabled	admin	hu	Használható a csoportok konténer szerinti megjelenítésére, ha engedélyezve van.
+can change password	admin	hu	Megváltoztathatja a jelszavát
+cancel changes	admin	hu	Módosítások törlése
+cancel testjob!	admin	hu	Tesztfeladat leállítása/törlése!
+categories list	admin	hu	Kategóriák listája
+category %1 has been saved !	admin	hu	%1 kategória elmentve
+category '%1' deleted	admin	hu	'%1' kategória törölve.
+category deleted.	admin	hu	Kategória törölve.
+category list	admin	hu	Kategórialista
+category saved.	admin	hu	Kategória mentve.
+certificate	admin	hu	Tanúsítvány
+certificate details	admin	hu	A tanúsítvány részletei
+certificate validation in days	admin	hu	Tanúsítvány érvényesítés napokban
+change access	admin	hu	Hozzáférési jogok módosítása
+change acl rights	admin	hu	ACL jogok változtatása
+change config settings	admin	hu	Beállítások megváltoztatása
+change domain of email address and aliases	admin	hu	Az e-mail cím és az aliasok domainjének módosítása
+change login screen message	admin	hu	Főképernyőn megjelenő üzenet változtatása
+change password for %1	admin	hu	Jelszó módosítása %1-hez
+check ip address of all sessions	admin	hu	Összes session IP cím ellenőrzése
+check items to <b>%1</b> to %2 for %3	admin	hu	Tételek ellenőrzése <b>%1</b> to %2 for %3
+clear security tokens	admin	hu	Biztonsági tokenek törlése
+click to select a color	admin	hu	Színválasztás
+color	admin	hu	Szín
+comma-separated ip addresses white-listed from above blocking (:optional number of attempts)	admin	hu	Vesszővel elválasztott IP-címek, amelyek fel vannak véve a fenti letiltás fehér listájára (:opcionális kísérletek száma)
+configuration	admin	hu	Konfiguráció
+configuration saved.	admin	hu	Konfiguráció mentve.
+connection dropped by imap server.	admin	hu	A kapcsolatot az IMAP szerver eldobta.
+container	admin	hu	Konténer
+continue	admin	hu	Folytat
+cookie domain (default empty means use full domain name, for sitemgr eg. ".domain.com" allows to use the same cookie for egw.domain.com and www.domain.com)	admin	hu	Süti tartomány (az alapértelmezett üres jelentése a teljes domain, például a SiteManager esetében a ".domain.com" lehetővé teszi ugyanazon süti használatát az egw.domain.com és a www.domain.com számára is)
+cookie path (allows multiple egw sessions with different directories, has problemes with sitemgr!)	admin	hu	Süti útvonal (többszörös EGw munkamenetet külön könyvtárakba menti, problémákat okozhat a Sitemanager esetében).
+copy of	admin	hu	Másolat a
+could not complete request. reason given: %s	admin	hu	Kérést nem lehet teljesíteni. Az ok: %s
+could not open secure connection to the imap server. %s : %s.	admin	hu	Nem létesíthető titkos csatorna az IMAP szerverhez. %s : %s
+country	admin	hu	Ország
+country selection	admin	hu	Ország kiválasztása
+cram-md5 or digest-md5 requires the auth_sasl package to be installed.	admin	hu	CRAM-MD5 vagy DIGEST-MD5 használatához az Auth_SASL csomagot telepíteni kell.
+create group	admin	hu	Csoport létrehozása
+created	admin	hu	Létrehozva
+created with id #%1	admin	hu	Létrehozva a #%1 azonosítóval
+creates / updates user accounts from csv file	admin	hu	Felhasználói fiókok létrehozása/frissítése CSV fájlból
+creates / updates user groups from csv file	admin	hu	Felhasználói csoportok létrehozása/frissítése CSV fájlból
+creates a new field	admin	hu	Új mező létrehozása
+crontab only (recomended)	admin	hu	Csak crontab (ajánlott)
+current certificate	admin	hu	Jelenlegi tanúsítvány
+custom 1	admin	hu	Egyéni 1
+custom 2	admin	hu	Egyéni 2
+custom 3	admin	hu	Egyéni 3
+custom egroupware bold web font as woff2 file	admin	hu	Egyedi EGroupware Bold webes betűtípus woff2 fájlként
+custom egroupware web font as woff2 file	admin	hu	Egyedi EGroupware webes betűtípus mint woff2 fájl
+custom fields	admin	hu	Egyedi mezők
+custom fields tab	admin	hu	Egyéni mezők lap
+custom translation	admin	hu	Egyedi fordítások
+customfield '%1' added	admin	hu	Egyéni mező '%1' hozzáadva.
+customfield '%1' deleted	admin	hu	A '%1' egyéni mezőt törölték.
+customfield '%1' modified	admin	hu	A '%1' egyéni mezőt módosították.
+customfield deleted	admin	hu	Customfield törölve.
+customfield saved.	admin	hu	Customfield mentve.
+cyrus imap server	admin	hu	Cyrus IMAP-kiszolgáló
+data	admin	hu	Adat
+data from	admin	hu	A következő adatok
+day	admin	hu	Nap
+day of week<br>(0-6, 0=sun)	admin	hu	A hét napja\n(0-6, 0=Vasárnap)
+db backup and restore	admin	hu	Adatbázis mentés és helyreállítás
+default	admin	hu	Alapértelmezett
+default file system space per user	admin	hu	Az alapértelmezett fájlrendszerméret felhasználónként
+default file system space per user/group ?	admin	hu	Az alapértelmezett fájlrendszerméret felhasználónként?
+deinstall crontab	admin	hu	Crontab törlése
+delete account	admin	hu	Azonosító törlése
+delete account %1	admin	hu	%1 fiók törlése
+delete account %s	admin	hu	Fiók törlése %s
+delete all records	admin	hu	Összes bejegyzés törlése
+delete application	admin	hu	Alkalmazás törlése
+delete category	admin	hu	Kategória törlése
+delete certificate	admin	hu	Tanúsítvány törlése
+delete group	admin	hu	Csoport törlése
+delete peer server	admin	hu	Peer szerver törlése
+delete the category	admin	hu	Kategória törlése
+delete the group	admin	hu	Csoport törlése
+delete this category	admin	hu	Kategória törlése
+delete this group	admin	hu	Csoport törlése
+delete this user	admin	hu	Felhasználó törlése
+deleted	admin	hu	törölve
+deletes this field	admin	hu	Aktuális mező törlése
+deliver extern	admin	hu	Külső kézbesítés
+deny access	admin	hu	Hozzáférés megtagadása
+deny access to access log	admin	hu	A hozzáférési naplóhoz történő hozzáférés tiltása
+deny access to application registery	admin	hu	Alkalmazás nyilvántartáshoz történő hozzáfárás tiltása
+deny access to applications	admin	hu	Az alkalmazásokhoz történő hozzáférés tiltása
+deny access to asynchronous timed services	admin	hu	Feladat ütemezőhöz történő hozzáfárás tiltása
+deny access to current sessions	admin	hu	Aktuális session-ökhoz történő hozzáfárás tiltása
+deny access to db backup and restore	admin	hu	Adatbázis mentés/helyreállításhoz történő hozzáfárás tiltása
+deny access to error log	admin	hu	A hibanaplóhoz történő hozzáférés tiltása
+deny access to global categories	admin	hu	Az általános kategóriákhoz történő hozzáférés tiltása
+deny access to groups	admin	hu	A csoportokhoz történő hozzáférés tiltása
+deny access to home screen message	admin	hu	Kezdőképernyő üzenetéhez történő hozzáférés tiltása
+deny access to peer servers	admin	hu	Peer szerverhez történő hozzáférés tiltása
+deny access to phpinfo	admin	hu	A phpinfo()-hoz történő hozzáférés tiltása
+deny access to site configuration	admin	hu	A webhely beállításaihoz történő hozzáférés tiltása
+deny access to user accounts	admin	hu	A felhasználói azonosítókhoz történő hozzáférés tiltása
+deny all users access to grant other users access to their entries ?	admin	hu	Minden felhasználó számára megtagadhatja a bejegyzéseihez való hozzáférés engedélyezését
+deny all users access to preferences ?	admin	hu	Minden felhasználó hozzáférésének megtagadása a beállításokhoz
+description can not exceed 255 characters in length !	admin	hu	A leírás nem haladhatja meg a 255 karaktert!
+determines the order the fields are displayed	admin	hu	Megjelenített mezők rendezésének meghatározása
+disable	admin	hu	Letilt
+disable "auto completion" of the login form	admin	hu	Az automatikus kiegészítés tiltása a bejelentkezőképernyőn
+disabled	admin	hu	Mozgáskorlátozottak
+disabled (not recomended)	admin	hu	Tiltott (nem ajánlott)
+display	admin	hu	Megjelenítés
+displayed length of input field (set rows=1 to limit length)	admin	hu	A beviteli mező megjelenített hossza (a hossz korlátozásához állítsa be a sorok=1 értéket).
+displaying html messages is disabled	admin	hu	HTML levelek megjelenítése tiltva
+do not delete the category and return back to the list	admin	hu	A kategória törlése NÉLKÜL vissza a listázáshoz
+document root (default)	admin	hu	Dokumentum főkönyvtár (alapértelmezett)
+domainname	admin	hu	Tartománynév
+down	admin	hu	Le
+download csv	admin	hu	CSV letöltése
+edit account	admin	hu	Azonosító szerkesztése
+edit application	admin	hu	Alkalmazás módosítása
+edit email settings	admin	hu	Email beállítások szerkesztése
+edit global category	admin	hu	Általános kategória szerkesztése
+edit global category for %1	admin	hu	%1 általános kategória szerkesztése
+edit group	admin	hu	Csoport módosítása
+edit group acl's	admin	hu	Csoport ACL szerkesztése
+edit peer server	admin	hu	Peer szerver szerkesztése
+edit table format	admin	hu	Táblázatos formátum szerkesztése
+edit this category	admin	hu	Kategória szerkesztése
+edit this group	admin	hu	Csoport szerkesztése
+edit this user	admin	hu	Felhasználó szerkesztése
+edit user	admin	hu	Felhasználó szerkesztése
+edit user account	admin	hu	Felhasználói azonosító szerkesztése
+egroupware directory	admin	hu	EGroupware könyvtár
+email account active	admin	hu	Email azonosító aktív
+email address	admin	hu	Email cím
+email settings	common	hu	Email beállítások
+emailadmin	admin	hu	EmailAdmin
+emailadmin: group assigned profile	common	hu	eMailAdmin: csoport a profilhoz hozzárendelve
+emailadmin: user assigned profile	common	hu	eMailAdmin: felhasználó a profilhoz hozzárendelve
+enable	admin	hu	Engedélyez
+enable debug-messages	admin	hu	Hibajelentő üzenetek engedélyezése.
+enable sieve	admin	hu	Sieve engedélyezése
+encrypted connection	admin	hu	Titkosított kapcsolat
+encryption	admin	hu	Titkosítás
+encryption settings	admin	hu	Titkosítás beállításai
+enter a description for the category	admin	hu	A kategória leírásának megadása
+enter some random text for app_session <br>encryption (requires mcrypt)	admin	hu	Adjon meg néhány véletlenszerűen kiválasztott karaktert\naz app_session titkosításhoz (mcrypt szükséges)
+enter the background color for the login page	admin	hu	A bejelentkezési oldal háttérszíne
+enter the background color for the site title	admin	hu	A webhely címének háttérszíne
+enter the full path for temporary files.<br>examples: /tmp, c:temp	admin	hu	Adja meg az ideiglenes fájlok teljes elérési útvonalát.\nPéldául: /tmp, C:\TEMP
+enter the full path for temporary files.<br>examples: /tmp, c:\temp	admin	hu	Adja meg az ideiglenes fájlok teljes elérési útvonalát.\nPéldául: /tmp, C:\TEMP
+enter the full path for users and group files.<br>examples: /files, e:files	admin	hu	Adja meg a felhasználók és csoportok fájljainak teljes elérési útvonalát.\nPéldául /files, E:\FILES
+enter the full path for users and group files.<br>examples: /files, e:\files	admin	hu	Adja meg a felhasználók és csoportok fájljainak teljes elérési útvonalát.\nPéldául /files, E:\FILES
+enter the hostname of the machine on which this server is running	admin	hu	Adja meg a gazdagép nevét, ahol az EGw szerver fut
+enter the location of egroupware's url.<br>example: http://www.domain.com/egroupware &nbsp; or &nbsp; /egroupware<br><b>no trailing slash</b>	admin	hu	Adja meg az EGroupware elérhetőségének az URL-jét.\nPéldául: https://egw.domain.com/egroupware vagy /egroupware\n<b>Lezáró 'per' jel nélkül</b>
+enter the search string. to show all entries, empty this field and press the submit button again	admin	hu	Keresési szöveg megadása. Az összes bejegyzés megjelenítéséhez hagyja üreset és ismét nyomja meg az ELKÜLD gombot
+enter the site password for peer servers	admin	hu	Adja meg a site jelszót a peer szerverhez
+enter the site username for peer servers	admin	hu	Adja meg a site felhasználót a peer szerverhez
+enter the title for your site	admin	hu	A webhely megnevezése
+enter the title of your logo	admin	hu	A logó címe
+enter the url where your logo should link to	admin	hu	Adja meg az internetes hivatkozást, hogy hová mutasson a céglogó
+enter your default mail domain ( from: user@domain )	admin	hu	Adja meg az alapértelmezett email tartományt (felhasználó@tartomány alapján)
+enter your default mail domain (from: user@domain)	admin	hu	Adja meg az alapértelmezett levelezési tartományt (a felhasználó@tartomány-ból)
+enter your http proxy server	admin	hu	A HTTP-proxy kiszolgáló
+enter your http proxy server port	admin	hu	A HTTP-proxy kiszolgáló portszáma
+enter your smtp server hostname or ip address	admin	hu	Az SMTP-kiszolgáló hosztneve vagy IP-címe
+enter your smtp server port	admin	hu	Az SMTP-kiszolgáló portszáma
+entry saved	admin	hu	Bejegyzés elmentve
+error canceling timer, maybe there's none set !!!	admin	hu	Timer leállítási hiba, talán nincs még beállítva!
+error connecting to imap server. %s : %s.	admin	hu	Hiba történt az IMAP szerverhez csatlakozás közben. %s : %s.
+error connecting to imap server: [%s] %s.	admin	hu	Hiba történt az IMAP szerverhez csatlakozás közben. [%s ]: %s.
+error revoking token!	admin	hu	Hiba a token visszavonása!
+error saving account!	admin	hu	Felhasználói hozzáférés mentése sikertelen!
+error saving the entry!!!	admin	hu	Bejegyzés mentése közben hiba történt!
+error setting timer, wrong syntax or maybe there's one already running !!!	admin	hu	Timer beállítási hiba, rossz szintaxis vagy egy példány már fut!!
+error storing token!	admin	hu	Hiba a token tárolásában!
+error! no appname found	admin	hu	Hiba! Alkalmazásnév nem található!
+error: %1 not found or other error !!!	admin	hu	Hiba: %1 nem található vagy egyéb hiba!
+event details follow	admin	hu	Esemény jellemzőinek követése
+expires	admin	hu	Lejár
+export certificate as p12	admin	hu	Tanúsítvány exportálása p12 formátumban
+exports groups into a csv file.	admin	hu	Csoportok exportálása CSV-fájlba.
+exports users into a csv file.	admin	hu	Felhasználók exportálása CSV fájlba.
+failed to change password.	admin	hu	Sikertelen jelszó változtatás.
+fallback (after each pageview)	admin	hu	Visszatérés (minden oldalnézet után)
+field '%1' already exists !!!	admin	hu	'%1' mező már létezik!
+file space	admin	hu	Fájl space
+file space must be an integer	admin	hu	Fájl space egész értékű kell legyen
+filtered by account	admin	hu	Fiók szerint szűrve
+filtered by group	admin	hu	Csoport szerint szűrve
+for the times above	admin	hu	fent látható időpontokban
+for the times below (empty values count as '*', all empty = every minute)	admin	hu	Lent látható időpontokban (az üres bejegyzés '*'-ként szerepel, ha minden üres, akkor az egyenértékű a 'minden percben'-el)
+force selectbox	admin	hu	Kényszerített selectbox
+forward also to	admin	hu	Továbbítsd ide is
+forward email's to	admin	hu	Email továbbítása ide
+forward only	admin	hu	Továbbítás csak ide
+full name	admin	hu	Teljes Neve
+general	admin	hu	Általános
+generate certificate	admin	hu	Tanúsítvány generálása
+generate new token and display it once after saving	admin	hu	Új token generálása és mentés után egyszeri megjelenítése
+global categories	common	hu	Globális kategóriák
+global options	admin	hu	Globális opciók
+group ?	admin	hu	Csoport?
+group has been added	common	hu	A csoport hozzáadása megtörtént.
+group has been deleted	common	hu	A csoport törlése megtörtént.
+group has been updated	common	hu	A csoport frissítése megtörtént.
+group hidden from non-admins	admin	hu	Nem adminok számára rejtett csoport
+group hierarchy	admin	hu	Csoport-hierarchia
+group list	admin	hu	Csoportlista
+group manager	admin	hu	Csoportmenedzser
+group name	admin	hu	Csoport neve
+hide php information	admin	hu	PHP információ elrejtése
+home directory	admin	hu	Home könyvtár
+home screen message	admin	hu	Főképernyőn megjelenő szöveg
+host information	admin	hu	Host információ
+hostname or ip	admin	hu	Hostnév vagy IP
+hour<br>(0-23)	admin	hu	Óra\n(0-23)
+how many days should entries stay in the access log, before they get deleted (default 90) ?	admin	hu	A hozzáférési listában hány napig legyenek megőrizve az adatok, mielőtt törlődnének (alapértelmezett 90 nap)
+how many entries should non-admins be able to export (empty = no limit, no = no export)	admin	hu	Hány bejegyzést exportálhatnak a nem rendszergazdák. Üres = nincs korlátozás, Nem = nincs exportálás.
+how many minutes should an account or ip be blocked (default 1) ?	admin	hu	Hány percig legyenek blokkolva a hozzáférések vagy IP címek (alapértelmezett 30 perc)
+how should email addresses for new users be constructed?	admin	hu	Új felhasználók email címét hogyan készítsük el
+html/plaintext	admin	hu	HTML/Szöveg
+icon	admin	hu	Ikon
+idle	admin	hu	Inaktív
+if different from email address	admin	hu	Ha eltér az e-mail címtől
+if disabled existing tokens immediatly stop working.	admin	hu	Ha letiltja a meglévő tokeneket, azonnal megszűnik a működés.
+if no acl records for user or any group the user is a member of	admin	hu	Ha a felhasználónak vagy összes csoportjának nincs ACL meghatározva
+if using ldap, do you want to manage homedirectory and loginshell attributes?	admin	hu	Ha LDAP-ot használ, kívánja kezelni a Saját könyvtárat és a bejelentkezési héj tulajdonságait?
+if using ssl or tls, you must have the php openssl extension loaded.	admin	hu	SSL vagy TLS használatához a PHP openssl kiterjesztését telepíteni kell.
+imap admin password	admin	hu	IMAP adminisztrátor jelszava
+imap admin user	admin	hu	IMAP adminisztrátor felhasználóneve
+imap server	admin	hu	IMAP szerver
+imap server closed the connection.	admin	hu	Az IMAP szerver lezárta a kapcsolatot.
+imap server closed the connection. server responded: %s	admin	hu	Az IMAP szerver lezárta a kapcsolatot: %s
+imap server hostname or ip address	admin	hu	IMAP szerver hosztneve vagy IP címe
+imap server logintyp	admin	hu	IMAP szerver bejelentkezési típusa
+imap server name	admin	hu	IMAP szerver neve
+imap server port	admin	hu	IMAP szerver portja
+importance	admin	hu	Fontosság
+in mbyte	admin	hu	MBájtban
+inactive	admin	hu	Inaktív
+inbound	admin	hu	beérkező
+initial	admin	hu	Kezdeti
+install crontab	admin	hu	Crontab telepítése
+installed applications	common	hu	Telepített alkalmazások
+installed crontab	admin	hu	Telepített crontab
+interface	admin	hu	Felület
+internal name max. 64 chars	admin	hu	Belső név max. 64 karakter
+invalid format, must end in a group of digits e.g. %1 or %2	admin	hu	Érvénytelen formátum, számjegycsoportra kell végződnie, pl. %1 vagy %2.
+ip	admin	hu	IP
+jobs	admin	hu	Munkák
+kill	admin	hu	Kitiltás
+kill session	admin	hu	Munkamenet kilövése
+languages	admin	hu	Nyelvek
+last %1 logins	admin	hu	Utolsó %1 bejelentkezés
+last %1 logins for %2	admin	hu	%2 utolsó %1 bejelentkezése
+last ip	admin	hu	Utolsó IP
+last login	admin	hu	Utolsó bejelentkezés
+last login from	admin	hu	Utolsó bejelentkezés címe
+last password change	admin	hu	Utolsó jelszóváltoztatás
+last time read	admin	hu	Utolsó olvasás időpontja
+last updated	admin	hu	Utolsó frissítés
+ldap accounts context	admin	hu	LDAP fiók környezet
+ldap basedn	admin	hu	LDAP base DN
+ldap default homedirectory prefix (e.g. /home for /home/username)	admin	hu	LDAP Alapértelmezett Saját könyvtár előtagja (pl. /home a /home/felhasználó formához)
+ldap default shell (e.g. /bin/bash)	admin	hu	LDAP Alapértelmezett héj (pl. /bin/bash)
+ldap encryption type	admin	hu	LDAP titkosítás típusa
+ldap groups context	admin	hu	LDAP csoport környezet
+ldap host	admin	hu	LDAP hoszt
+ldap root password	admin	hu	LDAP root jelszava
+ldap rootdn	admin	hu	LDAP root DN
+ldap server	admin	hu	LDAP szerver
+ldap server accounts dn	admin	hu	LDAP szerver accounts DN
+ldap server admin dn	admin	hu	LDAP szerver admin DN
+ldap server admin password	admin	hu	LDAP szerver adminisztrátorának jelszava
+ldap server hostname or ip address	admin	hu	LDAP szerver hosztneve vagy IP címe
+ldap settings	admin	hu	LDAP beállítások
+leave empty for no quota	admin	hu	Hagyja üresen a kvóta figyelmen kívül hagyásához
+leave empty to use oauth, if supported	admin	hu	Üresen hagyva OAuth használata, ha támogatott
+leave the category untouched and return back to the list	admin	hu	Hagyja érintetlenül a kategóriát és térjen vissza a listához.
+leave the group untouched and return back to the list	admin	hu	Hagyja érintetlenül a csoportot és térjen vissza a listához.
+leave without saveing the entry	admin	hu	Kilépés mentés nélkül
+leaves without saveing	admin	hu	Kilépés mentés nélkül
+length<br>rows	admin	hu	Sorok\nHossza
+lifetime of 'remember me' token	admin	hu	Az „Emlékezz rám” token élettartama
+list config settings	admin	hu	Konfigurációs beállítások listája
+list current sessions	admin	hu	Jelenlegi session-ök listája
+list of current users	admin	hu	Jelenlegi felhasználók listája
+log user-agent and action of changes in history-log of entries	admin	hu	A felhasználói ügynök és a változások naplózása a bejegyzések történeti naplójában
+login history	admin	hu	Bejelentkezések története
+login message	admin	hu	Bejelentkezési üzenet
+login screen	admin	hu	Bejelentkezési képernyő
+login shell	admin	hu	Bejelentkezési héj
+login time	admin	hu	Belépés ideje
+loginid	admin	hu	LoginID
+mail settings	admin	hu	Levelezési beállítások
+main email-address	admin	hu	Fő emailcím
+manager	admin	hu	Manager
+maximum account id (e.g. 65535 or 1000000)	admin	hu	Legnagyobb felhasználói azonosító (pl. 65535 vagy 1000000)
+members	admin	hu	Résztvevők
+message has been updated	admin	hu	Az üzenet frissítve
+method	admin	hu	Metódus
+minimum account id (e.g. 500 or 100, etc.)	admin	hu	Legkisebb felhasználói azonosító (pl. 500 vagy 1000)
+minute	admin	hu	Perc
+mode	admin	hu	Mód
+modified	admin	hu	Módosított
+month	admin	hu	Hónap
+more secure	admin	hu	Biztonságosabb
+name must not be empty !!!	admin	hu	Név nem lehet üres!
+name of organisation	admin	hu	Szervezet neve
+name of tab to create and show field in	admin	hu	A mező létrehozására és megjelenítésére szolgáló lap neve
+new group name	admin	hu	Új csoport neve
+new name	admin	hu	Új név
+new password	admin	hu	Új jelszó
+new password [ leave blank for no change ]	admin	hu	Új jelszó (üresen hagyva nem lesz változás)
+next run	admin	hu	Következő futtatás
+no algorithms available	admin	hu	Nincsenek elérhető algoritmusok!
+no alternate email address	admin	hu	Nincs alternatív email cím
+no encryption	admin	hu	Titkosítás nélkül
+no forwarding email address	admin	hu	Nincs továbbküldési email cím
+no jobs in the database !!!	admin	hu	Nem található feladat az adatbázisban!
+no limit	admin	hu	Nincs korlátozás
+no matches found	admin	hu	Nincs egyezés!
+no message returned.	admin	hu	Nincs visszaadott üzenet
+no modes available	admin	hu	Nincs elérhetó mód!
+no permission to add groups	admin	hu	Nincs jogosultság csoportok hozzáadására!
+no permission to add users	admin	hu	Nincs jogosultság felhasználók hozzáadására!
+no permission to create groups	admin	hu	Nincs jogosultság csoportok létrehozására!
+no plain text part found	admin	hu	Nem található egyszerű szöveges tartalom
+no supported imap authentication method could be found.	admin	hu	Nem található támogatott IMAP hitelesítés.
+note: ssl available only if php is compiled with curl support	admin	hu	Megjegyzés: SSL csak akkor érhető el, ha a PHP Curl támogatással lett lefordítva.
+number of row for a multiline inputfield or line of a multi-select-box	admin	hu	Sorok száma a többsoros beviteli mező, vagy egy kiválasztó lista esetén (ilyen 'magas' lesz a doboz/szerkesztő mező)
+offer to installing egroupware as mail-handler	admin	hu	Ajánlat az EGroupware telepítésére levélkezelőként
+one day	admin	hu	Egy nap
+one hour	admin	hu	Egy óra
+one month	admin	hu	Egy hónap
+one week	admin	hu	Egy hét
+order	admin	hu	Rendezés
+organisation	admin	hu	Szervezet
+other security configuration	admin	hu	Egyéb biztonsági konfiguráció
+outbound	admin	hu	Kimenő
+own categories	admin	hu	Saját kategóriák
+own install id	admin	hu	Saját telepítési azonosító
+own install id:	admin	hu	Saját telepítési azonosító:
+passthrough	admin	hu	Átmenő
+password for smtp-authentication	admin	hu	Jelszó az SMTP-azonosításhoz
+password to unlock encrypted p12	admin	hu	Jelszó a titkosított p12 feloldásához
+password updated	admin	hu	Jelszó frissítve.
+passwords	admin	hu	Jelszavak
+passwords require a minimum number of characters	admin	hu	A jelszavak minimális karakterszámot igényelnek
+path information	admin	hu	Útvonal-információ
+peer server list	admin	hu	Peer szerver lista
+peer servers	admin	hu	Peer szerverek
+percent of users that logged out	admin	hu	Rendesen kijelentkezett felhasználók %-ban
+permission denied	admin	hu	Hozzáférés megtagadva!
+permission denied !!!	admin	hu	Hozzáférés megtagadva!
+permission denied!!!	admin	hu	Hozzáférés megtagadva!
+permissions	admin	hu	Jogok
+permissions this group has	admin	hu	A csoport jogosultságai
+php version	admin	hu	PHP verzió
+phpinfo	admin	hu	PHP információk
+please enter a name	admin	hu	Kérem adjon meg egy nevet
+please enter a name for that server !	admin	hu	Kérem adjon meg egy szerver nevet!
+please run setup to become current	admin	hu	Kérem futtassa a setup-ot hogy a változás érvényre jusson
+please select	admin	hu	Kérem válasszon
+plesk can't rename users --> request ignored	admin	hu	A Plesk nem tudja átnevezni a felhasználókat -> kérés figyelmen kívül hagyva
+plesk imap server (courier)	admin	hu	Plesk IMAP Szerver (Courier)
+plesk mail script '%1' not found !!!	admin	hu	Plesk levél szkript '%1' nem található!
+plesk requires passwords to have at least 5 characters and not contain the account-name --> password not set!!!	admin	hu	Plesk megköveteli, hogy a jelszó legalább 5 karakter legyen és ne tartalmazza a felhasználói nevet --> jelszó beállítása NEM történt meg!
+plesk smtp-server (qmail)	admin	hu	Plesk SMTP-Szerver (Qmail)
+port	admin	hu	Portcím
+postfix with ldap	admin	hu	Postfix LDAP-vel
+preferences	admin	hu	Tulajdonságok
+primary group	admin	hu	Elsődleges csoport
+profile access rights	admin	hu	Profil elérési jogosultságok
+profile is active	admin	hu	A profil inaktív
+profile list	admin	hu	Profil lista
+profile name	admin	hu	Profilnév
+qmaildotmode	admin	hu	qmaildotmode
+quota settings	admin	hu	Kvóta beállításai
+quota size in mbyte	admin	hu	Kvóta Mbájtokban
+re-enter password	admin	hu	Jelszó újra
+read this list of methods.	admin	hu	Eljárás lista olvasása.
+register application hooks	admin	hu	Regisztrálja az alkalmazás visszacsatolást
+regular expression to find part to use as container	admin	hu	Szabályos kifejezés a konténerként használandó rész kereséséhez
+remove	admin	hu	Eltávolítás
+reset filter	admin	hu	Szűrö törlése
+retention period for history-log (in years)	admin	hu	A történeti napló megőrzési ideje (években)
+revoke this token	admin	hu	A token visszavonása
+rights	admin	hu	Hozzáférés
+rows	admin	hu	Sorok
+rpm or debian package	admin	hu	RPM vagy deb csomag
+run asynchronous services	admin	hu	Feladat ütemező futtatása
+run rights for applications	admin	hu	Az alkalmazások futtatási jogai
+save changes	admin	hu	Változások mentése
+save the category	admin	hu	Kategória mentése.
+save the category and return back to the list	admin	hu	Kategória mentése és visszatérés a listához.
+saves the changes made and leaves	admin	hu	Változások mentése és kilépés.
+saves this entry	admin	hu	Bejegyzés mentése
+search categories	admin	hu	Kategóriák keresése
+search groups	admin	hu	Csoportok keresése
+search peer servers	admin	hu	Peer szerverek keresése
+security	admin	hu	Biztonság
+select accounts for which the custom field should be readonly	admin	hu	Olyan számlák kiválasztása, amelyeknél az egyéni mező csak olvasható legyen
+select accounts for which the custom field should be visible	admin	hu	Válassza ki azokat a számlákat, amelyek számára az egyéni mező látható legyen
+select group managers	admin	hu	Csoport menedzser kiválasztása
+select permissions this group will have	admin	hu	Válassza ki milyen jogosultságokkal rendelkezzen a csoport
+select the applications you want the token to be limited to, or leave the default of all applications.	admin	hu	Válassza ki azokat az alkalmazásokat, amelyekre a tokent korlátozni kívánja, vagy hagyja az alapértelmezett összes alkalmazást.
+select the parent category. if this is a main category select no category	admin	hu	Szülő kategória kiválasztása. Ha ez a főkategória, akkor nincs kategória kiválasztva
+select type of imap server	admin	hu	IMAP szerver típusának kiválasztása
+select type of smtp server	admin	hu	Válassza ki az SMTP szerver típusát
+select users for inclusion	admin	hu	Felhasználók kiválasztása a befoglaláshoz
+select where you want to store/retrieve filesystem information	admin	hu	Válassza ki, hol kívánja tárolni a fájlrendszer információkat.
+select where you want to store/retrieve user accounts	admin	hu	Válassza ki, hol kívánja tárolni a felhasználói hozzáféréseket.
+select which location this app should appear on the navbar, lowest (left) to highest (right)	admin	hu	Válassza ki, hogy ez az alkalmazás hol jelenjen meg a tálcán, legkisebbtől (bal oldalon) a legnagyobbig (jobb oldal).
+selectbox	admin	hu	Kiválasztó doboz
+send using this email-address	admin	hu	Küldés erről az e-mail címről
+serial number	admin	hu	Sorozatszám
+server %1 has been updated	admin	hu	%1 szerver frissítve
+server list	admin	hu	Szerver lista
+server password	admin	hu	Szerver jelszó
+server settings	admin	hu	Szerver beállítások
+server type(mode)	admin	hu	Szerver típus (mód)
+server url	admin	hu	Szerver URL
+server username	admin	hu	Szerver felhasználónév
+set a random password	admin	hu	Véletlenszerű jelszó beállítása
+set preference values.	admin	hu	Set preference values.
+should the login page include a language selectbox (useful for demo-sites) ?	admin	hu	A Bejelentkező képernyő tartalmazzon Nyelv választási lehetőséget (hasznos pl. a demo oldal esetén)?
+show access log	admin	hu	Hozzáférési napló
+show current action	admin	hu	Jelenlegi művelet megjelenítése
+show error log	admin	hu	Hibanapló megjelenítése
+show groups in container based on	admin	hu	Csoportok megjelenítése a konténerben a következők alapján
+show phpinfo()	admin	hu	phpinfo() megjelenítése
+show session ip address	admin	hu	Session IP cím megjelenítése
+sieve server hostname or ip address	admin	hu	Sieve szerver hosztneve vagy IP címe
+sieve server port	admin	hu	Sieve szerver port
+sieve settings	admin	hu	SIEVE beállítások
+site	admin	hu	Oldal
+smtp authentication	admin	hu	SMTP azonosítás
+smtp only: to create only an smtp account	admin	hu	Csak SMTP-fiók létrehozása IMAP nélkül
+smtp options	admin	hu	SMTP opciók
+smtp server	admin	hu	SMTP szerver
+smtp server name	admin	hu	SMTP szerver neve
+smtp settings	admin	hu	SMTP beállítások
+smtp-server hostname or ip address	admin	hu	SMTP szerver hosztneve vagy IP címe
+smtp-server port	admin	hu	SMTP szerver portja
+soap	admin	hu	SOAP
+sorry, that group name has already been taken.	admin	hu	Már létezik csoport ezen a néven
+sorry, the above users are still a member of the group %1	admin	hu	A fenti felhasználók már tagjai az alábbi csoportnak: %1.
+sorry, the follow users are still a member of the group %1	admin	hu	A következő felhasználók már a(z) %1 csoport tagjai.
+sort the entries	admin	hu	Elemek rendezése
+ssl	admin	hu	SSL
+standard	admin	hu	Szabványos
+standard imap server	admin	hu	Szabványos IMAP-kiszolgáló
+standard smtp-server	admin	hu	Szabványos SMTP-kiszolgáló
+start	admin	hu	Indít
+start testjob!	admin	hu	TesztFeladat indítása!
+submit changes	admin	hu	Változások elküldése
+submit the search string	admin	hu	Keresési szöveg elküldése
+subtype	admin	hu	Altípus
+switch it off, if users are randomly thrown out	admin	hu	Kapcsolja ki, a felhasználókat véletlenszerűen kidobja a rendszer
+that loginid has already been taken	admin	hu	Ez a felhasználónév már foglalt.
+the api is current	admin	hu	Az API nem igényel frissítést
+the api requires an upgrade	admin	hu	Az API frissítést igényel
+the groups must include the primary group	admin	hu	A csoportoknak az elsődleges csoportot tartalmaznia kell.
+the imap server does not appear to support the authentication method selected. please contact your system administrator.	admin	hu	Az IMAP szerver úgy tűnik nem támogatja a kiválasztott hitelesítést. Lépjen kapcsolatba az adminisztrátorral.
+the login and password can not be the same	admin	hu	A felhasználónév és a jelszó nem egyezhet meg.
+the loginid can not be more then 8 characters	admin	hu	A bejelentkezési név nem lehet több, mint 8 karakter.
+the mimeparser can not parse this message.	admin	hu	A MIME feldolgozó nem tudta feldolgozni ezt az üzenetet.
+the testjob sends you a mail everytime it is called.	admin	hu	A TesztFeladat levelet küld önnek, minden egyes lefutása alkalmával.
+the text displayed to the user	admin	hu	A szöveg megjelenítve a felhasználónak
+the two passwords are not the same	admin	hu	A két jelszó nem egyezik
+the users bellow are still members of group %1	admin	hu	Az alábbi felhasználók még mindig tagjai a(z) %1 csoportnak
+there already is a group with this name. userid's can not have the same name as a groupid	admin	hu	Ezen a néven már egy csoport létezik. Felhasználói azonosító nem lehet ugyanolyan nevű, mint a csoport azonosító.
+they must be removed before you can continue	admin	hu	El kell távolítani őket a folytatáshoz.
+this application is current	admin	hu	Az alkalmazás nem igényel frissítést.
+this application requires an upgrade	admin	hu	Az alkalmazás frissítést igényel.
+this category is currently being used by applications as a parent category	admin	hu	Ez a kategória jelenleg valamelyik/összes alkalmazás használatában van mint szülő kategória.
+this php has no imap support compiled in!!	admin	hu	A használt PHP verzió nem tartalmaz IMAP támogatást! (telepíteni kell)
+timeout for application session data in seconds (default 86400 = 1 day)	admin	hu	Alkalmazás session-ök időtúllépése másodpercben (alapértelmezett 86400 = 1 nap)
+timeout for sessions in seconds (default 14400 = 4 hours)	admin	hu	Session-ök időtúllépése másodpercben (alapértelmezett = 4 óra)
+times	admin	hu	Időigény
+token created.	admin	hu	Token létrehozva.
+token not found!	admin	hu	Token nem található!
+token revoked.	admin	hu	Token visszavonva.
+token saved.	admin	hu	Token mentve.
+top	admin	hu	Felül
+total of %1 id's changed.	admin	hu	Összesen %1 azonosító megváltoztatva.
+total records	admin	hu	Összes rekord
+translation	admin	hu	Fordítás
+trust level	admin	hu	Bizalmi szint
+trust relationship	admin	hu	Bizalmi viszony
+two weeks	admin	hu	Két hét
+type '%1' already exists !!!	admin	hu	'%1' típus már létezik!
+type of customfield	admin	hu	Egyedi mező típusa
+under windows you need to install the asyncservice %1manually%2 or use the fallback mode. fallback means the jobs get only checked after each page-view !!!	admin	hu	Windows alatt a feladatütemezőt %1kézzel%2 kell telepíteni, vagy használni a Fallback módot. A Fallback azt jelenti, hogy minden egyes oldal letöltésnél/megjelenítésnél történik a feladatok végrehajtása, ha szükséges!
+unknown account: %1 !!!	admin	hu	Ismeretlen felhasználói hozzáférés: %1!
+unknown imap response from the server. server responded: %s	admin	hu	Váratlan válasz a szervertől: %s
+unsupported action '%1' !!!	admin	hu	Nem támogatott művelet '%1'!
+up	admin	hu	Fel
+update current email address:	admin	hu	Jelenlegi email cím frissítése:
+updated	admin	hu	Frissítve
+upload your certificate .p12/.pfx file	admin	hu	A tanúsítvány .p12/.pfx fájl feltöltése
+upload your logo or enter the url	admin	hu	Töltse fel logóját vagy adja meg az URL-t
+use cookies to pass sessionid	admin	hu	Használjon sütiket a session azonosító átadásához
+use default	admin	hu	Használja az alapértelmezettet
+use ldap defaults	admin	hu	használja az LDAP alapbeállításokat
+use predefined username and password defined below	admin	hu	Használd a lent megadott felhasználónevet és jelszót
+use pure html compliant code (not fully working yet)	admin	hu	Használjon tiszta HTML kódot (nem teljesen működik egyelőre)
+use save or apply to store the received oauth token!	admin	hu	A kapott OAuth token tárolásához használja a mentést vagy az alkalmazást!
+use smtp auth	admin	hu	SMTP hitelesítés használata
+use the following options:\nnovfsselect=1\nmime=application/pdf or /^image\//i\naccept=pdf,docx\nmax_upload_size=2m	admin	hu	használja a következő beállításokat:\nnoVfsSelect=1\nmime=application/pdf vagy /^image\//i\naccept=pdf,docx\nmax_upload_size=2M
+use theme	admin	hu	Téma használata
+use tls authentication	admin	hu	TLS hitelesítés használata
+use tls encryption	admin	hu	TLS kódolás használata
+user accounts	admin	hu	Felhasználói hozzáférések
+user can edit forwarding address	admin	hu	Felhasználó szerkesztheti a továbbításkor a címeket
+user choice	admin	hu	Felhasználó választása
+user csv export	admin	hu	Felhasználói CSV export
+user csv import	admin	hu	Felhasználói CSV import
+user data	common	hu	Felhasználó adatai
+user for smtp-authentication (leave it empty if no auth required)	admin	hu	Felhasználó az SMTP hitelesítéshez (hagyja üresen, ha nem szükséges hitelesíteni).
+user groups	admin	hu	Felhasználói csoportok
+user hidden from non-admins.	admin	hu	Felhasználó elrejtve a nem adminok számára
+user-agent	admin	hu	User-Agent
+userdata	admin	hu	Felhasználó adatai
+username (standard)	admin	hu	Felhasználó név (standard)
+username/password defined by admin	admin	hu	Az adminisztrátok által meghatározott felhasználó és jelszó
+username@domainname (virtual mail manager)	admin	hu	felhasználónév@tartománynév (Virtual MAIL ManaGeR)
+users can define their own emailaccounts	admin	hu	A felhasználók saját maguk állíthatják be az email postafiókjaikat
+users can define their own identities	admin	hu	A felhasználók beállíthatják a saját azonosítójukat
+users can define their own signatures	admin	hu	A felhasználók meghatározhatják saját aláírásukat
+users choice	admin	hu	Felhasználói választás
+vacation messages with start- and end-date require an admin account to be set	admin	hu	A kezdő és befejező dátummal ellátott vakációs üzenetek beállításához admin fiók szükséges!
+vacation notice	admin	hu	Ünnepnapi értesítés
+view access log	admin	hu	Hozzáférési napló
+view account	admin	hu	Azonosító megtekintése
+view category	admin	hu	Kategória megtekintése
+view error log	admin	hu	Hibanapló megtekintése
+view sessions	admin	hu	Munkamenetek
+view this user	admin	hu	Felhasználó megtekintése
+view user account	admin	hu	Felhasználói hozzáférés megjelenítése
+who would you like to transfer all records owned by the deleted user to?	admin	hu	Melyik felhasználónak másoljam át az Összes bejegyzést, ami a törölt felhasználóhoz tartozott?
+who would you like to transfer records owned by the deleted user to?	admin	hu	Kinek szeretné átadni a törölt felhasználó tulajdonában lévő rekordokat?
+wrong admin-account or -password !!!	admin	hu	Érvénytelen adminisztrátor felhasználó vagy jelszó!
+xml-rpc	admin	hu	XML-RPC
+you can only change the hash, if you set a random password or currently use plaintext passwords!	admin	hu	A hash-t csak akkor tudja megváltoztatni, ha véletlenszerű jelszót állított be, vagy jelenleg egyszerű szöveges jelszavakat használ!
+you can set an initial value, which gets incremented every time a new serial get generated	admin	hu	beállíthat egy kezdeti értéket, amely minden egyes alkalommal növekszik, amikor egy új sorozatot generálnak
+you can use wizard to fix account settings or delete account.	admin	hu	A varázsló segítségével javíthatja a fiókbeállításokat vagy törölheti a fiókot.
+you have entered an invalid expiration date	admin	hu	Érvénytelen lejárati időt adott meg!
+you have received a new message on the	admin	hu	Új üzenet érkezett a
+you have to enter a name, to create a new field!!!	admin	hu	Meg kell adnia egy nevet, hogy az új mezőt létre lehessen hozni!
+you have to enter a name, to create a new type!	admin	hu	Meg kell adnia egy nevet, hogy az új típust létre lehessen hozni!
+you must add at least 1 permission or group to this account	admin	hu	Legalább egy engedélyt vagy csoportot hozzá kell adni a felhasználói hozzáféréshez!
+you must enter a group name.	admin	hu	Meg kell adnia egy csoportnevet.
+you must enter a lastname	admin	hu	Meg kell adnia egy keresztnevet.
+you must enter a loginid	admin	hu	Meg kell adnia egy bejelentkezési azonosítót.
+you must enter an application name.	admin	hu	Meg kell adnia egy alkalmazás nevét.
+you must enter an application title.	admin	hu	Meg kell adnia egy alkalmazás címet.
+you must select at least one group member.	admin	hu	Legalább egy csoport tagot ki kell jelölnie.
+you need to select some users first!	admin	hu	Először ki kell választania néhány felhasználót!
+you will need to remove the subcategories before you can delete this category	admin	hu	Mielőtt ezt a kategóriát törölné, el kell távolítania az összes alkategóriáját!
+your name	admin	hu	Az ön neve
+your session could not be verified.	admin	hu	Az ön munkamenete nem ellenőrizhető.

@@ -1,0 +1,108 @@
+actions	setup	tr	Eylemler
+add auto-created users to this group ('default' will be attempted if this is empty.)	setup	tr	Otomatik oluşturulmuş kullanıcıları bu gruba ekle (Burası boş olursa 'Varsayılan' seçeneği kullanılacaktır.)
+admins	setup	tr	Yöneticiler
+all users	setup	tr	Tüm Kullanıcılar
+application title	setup	tr	Uygulama Başlığı
+attempt to use correct mimetype for ftp instead of default 'application/octet-stream'	setup	tr	FTP için 'application/octet-stream' yerine doğru MIME type kullanınız.
+authentication / accounts	setup	tr	Doğrulama / Hesaplar
+auto create account records for authenticated users	setup	tr	Giriş yapan kullanıcılar için kayıt tut.
+backup '%1' deleted	setup	tr	Yedekleme ‘%1’ silindi.
+backup '%1' renamed to '%2'	setup	tr	Yedekleme ‘%1’ '%2' olarak yeniden adlandırıldı.
+backup '%1' restored	setup	tr	Yedekleme ‘%1’ geri yüklendi.
+backup directory %1 mounted as %2	setup	tr	Yedekleme dizini %1, %2 olarak bağlandı.
+backup failed	setup	tr	Yedekleme başarısız oldu.
+backup files (needs ziparchive)	setup	tr	EGroupware dosyalarının veri yedeklemesi (dosyalar dizini) \n(PHP ZipArchive gerektirir)
+backup finished	setup	tr	Yedekleme tamamlandı.
+backup housekeeping	setup	tr	Standart ada sahip yedeklemeler otomatik olarak temizlenebilir. Yedekleme dosyalarını temizlemeden hariç tutmak için yeniden adlandırın.
+backup min count	setup	tr	Minimum yedekleme sayısı
+backup started, this might take a few minutes ...	setup	tr	Yedekleme başladı, bu işlem birkaç dakika sürebilir ...
+bottom	setup	tr	Taban
+cancel	setup	tr	Iptal
+check ip address of all sessions	setup	tr	Bütün oturumların IP'leri kontrol et
+check to backup and restore the files directory (may use a lot of space, make sure to configure housekeeping accordingly)	setup	tr	Veri yedeklemesine dosyaları (dosyalar dizini) dahil edin.\n(Büyük miktarda veri oluşturabilir ve birçok dosya ile iptal edebilir, belgeler: <a href='https://help.egroupware.org/t/backup-of-egroupware/76071' target='_blank'>Backup of EGroupware</a>)
+configuration	setup	tr	Ayarlar
+country selection	setup	tr	Ülke seçimi
+day	setup	tr	Gün
+default	setup	tr	Varsayılan
+default file system space per user/group ?	setup	tr	(Varsayılan) Kullanıcı/Grup disk alanı
+deny all users access to grant other users access to their entries ?	setup	tr	Bütün kullanıcıların diğer kullanıcıların girdilerine erişimini engelle?
+disable only if your ad has problems with vlv controls and can return all users in a single query!	setup	tr	Yalnızca AD'nizde VLV denetimleriyle ilgili sorunlar varsa VE tüm kullanıcıları tek bir sorguda döndürebiliyorsa devre dışı bırakın!
+disable vlv controls	setup	tr	VLV denetimlerini devre dışı bırakın
+download	setup	tr	İndir
+enter the hostname of the machine on which this server is running	setup	tr	Bu sunucunun çalıştığı makinanın hostadı'nı giriniz.
+enter the site password for peer servers	setup	tr	Peer sunucular için site şifresi giriniz.
+enter the site username for peer servers	setup	tr	Peer sunucular için site kullanıcı adı giriniz.
+enter the title for your site	setup	tr	Site başlığını giriniz.
+enter your default ftp server	setup	tr	Varsayılan FTP sunucusunu giriniz
+enter your http proxy server	setup	tr	HTTP Proxy sunucunuzu giriniz.
+enter your http proxy server port	setup	tr	HTTP Proxy sunucu portunuzu giriniz.
+error searching "dn=%1" for "%2"!	setup	tr	%2 için "DN=%1" ararken hata oluştu!
+error uploading your backup!	setup	tr	Yedeğiniz yüklenirken hata oluştu!
+every	setup	tr	Her
+export has been completed!	setup	tr	Dışa aktarma işlemi tamamlandı!
+failed to mount backup directory!	setup	tr	Yedekleme dizini bağlanamadı!
+failed updating user "%1" dn="%2"!	setup	tr	%1 DN="%2" kullanıcısı güncellenemedi!
+failed writing configuration file header.inc.php, check the permissions !!!	setup	tr	header.inc.php yapılandırma dosyası yazılamadı, izinleri kontrol edin!
+fallback authentication	setup	tr	Yedek Kimlik Doğrulama
+folders: sent,trash,drafts,templates,junk	setup	tr	Klasörler: Gönderilenler, Çöp Kutusu, Taslaklar, Şablonlar, Gereksiz
+force selectbox	setup	tr	Seçimn kurusunu mecburi tut
+host information	setup	tr	Host bilgisi
+if no acl records for user or any group the user is a member of	setup	tr	ACL kaydı olmayan herhangi bir kullanıcı/grup bu grup üyesi sayılacaktır
+if using ldap, do you want to manage homedirectory and loginshell attributes?	setup	tr	LDAP kullanıyorsanız, ev dizini ve erişim ayarlarını yönetmek ister misiniz?
+ldap accounts context	setup	tr	LDAP hesap içeriği
+ldap default homedirectory prefix (e.g. /home for /home/username)	setup	tr	LDAP varsayılan ev dizini öneki ( ör: /home/username için /home )
+ldap default shell (e.g. /bin/bash)	setup	tr	LDAP varsayılan kabul (ör: /bin/bash)
+ldap encryption type	setup	tr	LDAP şifreleme tipi
+ldap groups context	setup	tr	LDAP grup içeriği
+ldap host	setup	tr	LDAP hostları
+ldap root password	setup	tr	LDAP yönetici şifresi
+ldap rootdn	setup	tr	LDAP root DN
+mail account of %1 migrated	setup	tr	%1'in posta hesabı taşındı.
+maximum account id (e.g. 65535 or 1000000)	setup	tr	Meksimum hesap ID'si (ör: 65535 ya da 1000000)
+min backup count	setup	tr	Saklanan maksimum yedekleme sayısı (sıfır: tümü)
+minimum account id (e.g. 500 or 100, etc.)	setup	tr	Minimum hesap ID'si (ör 500 ya da 100)
+minute	setup	tr	Dakika
+modified	setup	tr	Değiştirilmiş
+month	setup	tr	Ay
+mount backup directory to %1	setup	tr	Yedekleme dizini %1'e bağlan
+new	setup	tr	Yeni
+next run	setup	tr	Sıradaki çalıştırma
+no algorithms available	setup	tr	Mevcut hiç algoritma yok
+no modes available	setup	tr	Mevcut hiç mod yok
+ok	setup	tr	Tamam
+openidconnect login	setup	tr	OpenIDConnect Girişi
+optional, if only authentication and anonymous search is enabled	setup	tr	yalnızca kimlik doğrulama VE anonim arama etkinleştirilmişse isteğe bağlı
+or	setup	tr	ya da
+or leave empty and select openidconnect as authentication type above for single sign on	setup	tr	veya boş bırakın ve çoklu oturum açma için yukarıda kimlik doğrulama türü olarak OpenID Connect'i seçin
+or leave empty and select saml as authentication type above for single sign on	setup	tr	veya boş bırakın ve çoklu oturum açma için yukarıda kimlik doğrulama türü olarak SAML'i seçin
+password	setup	tr	Şifre
+password for smtp-authentication	setup	tr	SMTP doğrulaması için şifre
+passwords --> sql	setup	tr	Şifreler --> SQL
+path information	setup	tr	Yol bilgisi
+post request with size %1 detected, larger than post_max_size=%2, and therefore not processed by php!	setup	tr	%1 boyutunda POST isteği algılandı, post_max_size=%2'den büyük ve bu nedenle PHP tarafından işlenmiyor!
+preferences	setup	tr	Ayarlar
+re-enter password	setup	tr	Şifreyi yeniden giriniz
+regular expression to filter by dn	setup	tr	DN'ye göre filtrelemek için düzenli ifade
+rejected lines	setup	tr	Reddedilen hatlar
+remove	setup	tr	Kaldır
+remove all	setup	tr	Tümünü kaldırın
+rename	setup	tr	Yeniden Adlandır
+replace username and email	setup	tr	Kullanıcı adı ve e-postayı değiştirin
+replace username and keep email	setup	tr	Kullanıcı adını değiştirin ve e-postayı saklayın
+required to change passwords	setup	tr	Şifreleri değiştirmek için gerekli
+requires "reset password" privilege, to change passwords!	setup	tr	Şifreleri değiştirmek için "Şifreyi Sıfırla" ayrıcalığı gerekir!
+select where you want to store/retrieve user accounts	setup	tr	Kullanıcı hesaplarını saklamak istediğiniz yeri seçiniz
+selectbox	setup	tr	Seçim kutusu
+show 'powered by' logo on	setup	tr	'Powered by' logosunun gösterileceği yer
+top	setup	tr	Maks
+use cookies to pass sessionid	setup	tr	Oturum id'sini taşımak için çerez kullan (cookie)
+use pure html compliant code (not fully working yet)	setup	tr	Saf HTML uyumlu kod kullan (henüz tam olarak çalışmamaktadır)
+user for smtp-authentication (leave it empty if no auth required)	setup	tr	SMTP doğrulaması için kullanılacak kullanıcı (Doğrulama gerekmiyorsa boş bırakınız)
+usernames (comma-separated) which can get vfs root access (beside setup user)	setup	tr	EGroupware dosya sistemine süper kullanıcı erişimi verilebilecek kullanıcı adları (virgülle ayrılmış)
+users choice	setup	tr	Kullanıcı Seçimleri
+version	setup	tr	Sürüm
+we strongly recommend to run a db backup before running the import!	setup	tr	İçe aktarmayı çalıştırmadan ÖNCE bir veritabanı yedeklemesi yapmanızı şiddetle tavsiye ederiz!
+would you like to show each application's upgrade status ?	setup	tr	Her uygulamanın güncelleme durumunu görüntülemek ister misiniz?
+write	setup	tr	Yaz
+you can work around that limit, by mounting the backup directory into egroupware filemanager and upload from there.	setup	tr	Yedekleme dizinini EGroupware dosya yöneticisine bağlayarak ve oradan yükleyerek bu sınırı aşabilirsiniz.
+you need to select your current charset!	setup	tr	Geçerli karakter setinizi seçmeniz gerekir!

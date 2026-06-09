@@ -1,0 +1,371 @@
+%1 access to other data	admin	et	%1 juurdepääs muudele andmetele
+%1 accounts being activated	admin	et	%1 aktiveeritavad kontod
+%1 acl entries deleted.	admin	et	%1 ACL-kirjed kustutatud.
+%1 categories of not (longer) existing accounts deleted.	admin	et	%1 mitte(enam) olemasolevate kontode kategooriad kustutatud.
+%1 category '%2' %3	admin	et	%1 kategooria '%2' %3
+%1 category(s) %2	admin	et	%1 kategooria(d) %2
+%1 category(s) %2, %3 failed because of insufficent rights !!!	admin	et	%1 kategooria(d) %2, %3 ebaõnnestus ebapiisavate õiguste tõttu!
+%1 entries deleted	admin	et	%1 kirjed kustutatud
+%1 mail credentials deleted	admin	et	%1 maili mandaat kustutatud
+%1 phrases saved.	admin	et	%1 fraasid salvestatud.
+%1 run rights for applications	admin	et	%1 rakenduste käivitamise õigused
+%1 sessions killed	admin	et	%1 sessioonid tapetud.
+%1 successful	admin	et	%1 edukas
+%1 token %2.	admin	et	%1 sümbol %2.
+(de)activate mail accounts	admin	et	(de)Aktiveerige postikontod
+1 year	admin	et	1 aasta
+2 month	admin	et	2 kuud
+2 weeks	admin	et	2 nädalat
+2-factor-authentication for interactive login	admin	et	2-faktoriline autentimine interaktiivseks sisselogimiseks
+3 month	admin	et	3 kuu
+6 month	admin	et	6 kuud
+access token revoked.	admin	et	Juurdepääsutunnistus tühistatud.
+account	admin	et	Konto
+account active	admin	et	Konto aktiivne
+account deleted.	admin	et	Konto kustutatakse.
+account has been created	common	et	Konto on tehtud
+account has been deleted	common	et	Konto on kustutatud
+account has been updated	common	et	Konto on uuendatud
+account list	admin	et	Konto nimekiri
+account permissions	admin	et	Konto õigused
+account preferences	admin	et	Konto eelistused
+acl csv export	admin	et	ACL CSV eksport
+acl manager	admin	et	ACL Manageerija
+acl rights	common	et	ACL Õigused
+activate	admin	et	Aktiveeri
+activated again	admin	et	uuesti aktiveeritud
+active this token again	admin	et	Aktiveerige see sümbol uuesti
+add a category	admin	et	Lisa kategooria
+add a group	admin	et	Lisa grupp
+add a new account.	admin	et	Lisa uus konto
+add a subcategory	admin	et	Lisa alam kategooria
+add a user	admin	et	Lisa kasutaja
+add account	admin	et	Lisa konto
+add application	admin	et	Lisa rakendus
+add auto-created users to this group ('default' will be attempted if this is empty.)	admin	et	Lisa automaatselt tehtud kasutajad sellesse gruppi (selleks on 'Default' kui väli on tühi.)
+add global category	admin	et	Lisa globaalne kategooria
+add group	admin	et	Lisa grupp
+add new account	admin	et	Lisa uus konto
+add new application	admin	et	Lisa uus rakendus
+add new email address:	admin	et	Lisa uus email aadress:
+add profile	admin	et	Lisa Profiil
+add sub-category	admin	et	Lisa alam kategooria
+add to group	admin	et	Lisa gruppi
+admin email	admin	et	Admin Email
+admin email addresses (comma-separated) to be notified about the blocking (empty for no notify)	admin	et	Admin e-posti aadressid, komadega eraldatud, et saada teavet blokeeritud kasutajakontode ja IP-aadresside kohta. Tühi = teavitust ei saadeta.
+admin name	admin	et	Admin Nimi
+admin password	admin	et	Admin parool
+admin queue and history	admin	et	Haldaja järjekord ja ajalugu
+after how many unsuccessful attempts to login, an account should be blocked (default 3) ?	admin	et	Pärast mitut ebaõnnestunud sisselogimiskatset tuleks konto blokeerida. Vaikimisi = 3
+after how many unsuccessful attempts to login, an ip should be blocked (default 15) ?	admin	et	Pärast mitut ebaõnnestunud sisselogimiskatset tuleks IP-aadress blokeerida. Vaikimisi = 15
+all applications	admin	et	Kõik rakendused
+all users	admin	et	Kõik kasutajad
+allow anonymous access to this app	admin	et	Luba anonüümne ligipääs sellele rakendusele
+allow the user to store his password under 'security & passwords' for singlesignon.	admin	et	Lubage kasutajal salvestada oma parool SingleSignOn'i jaoks jaotises „Turvalisus ja paroolid“.
+allow user to set 'remember me' token	admin	et	Luba kasutajal määrata „Mäleta mind“ märgis
+alternate email address	admin	et	Alternatiivne email aadress
+anonymous user	admin	et	Anonymous kasutaja
+anonymous user (not shown in list sessions)	admin	et	Anonüümne Kasutaja (pole nähtav protsesside listis).
+anonymous user does not exist!	admin	et	Anonymous kasutaja EI eksisteeri!
+anonymous user. not shown in list sessions.	admin	et	Admin: Anonüümne kasutaja. Ei näidata nimekirjas seansse
+application	admin	et	Rakendus
+application name	admin	et	Rakenduse nimi
+application title	admin	et	Rakenduse pealkiri
+applications	admin	et	Rakendused
+applications list	admin	et	Rakenduste nimekiri
+apply the changes	admin	et	Rakenda uuendused
+are you sure you want to delete the application %1 ?	admin	et	Oled kindel, et soovid kustutada seda rakendust %1?
+are you sure you want to delete this account ?	admin	et	Oled kindel, et tahad kustutada seda kontot?
+are you sure you want to delete this application ?	admin	et	Oled kindel, et soovid kustutada seda rakendust?
+are you sure you want to delete this category ?	common	et	Oled kindel, et tahad kustutada kategooriat?
+are you sure you want to delete this global category ?	admin	et	Oled kindel, et tahad kustutada globaalset kategooriat?
+are you sure you want to delete this group ?	admin	et	Oled kindel, et tahad kustutada seda gruppi?
+are you sure you want to delete this server?	admin	et	Oled kindel, et tahad kustutada seda serverit?
+are you sure you want to kill this session ?	admin	et	Oled kindel, et tahad tappa seda sessiooni?
+authentication / accounts	admin	et	Autentimine / Kontod
+bad login name or password.	admin	et	Vale kasutajanimi või parool.
+blocking after wrong password	admin	et	Blokeerimine vale parooli sisestamise järel
+bulk changes	admin	et	Massilised muudatused
+bulk password reset	admin	et	Paroolide massiline lähtestamine
+can be used to show groups by container, if enabled	admin	et	Saab kasutada gruppide kuvamiseks konteineri järgi, kui see on lubatud
+can change password	admin	et	Võib muuta parooli
+categories list	admin	et	Kategooriate nimekiri
+category list	admin	et	Kategooria nimekiri
+certificate	admin	et	Sertifikaat
+certificate details	admin	et	Sertifikaadi andmed
+certificate validation in days	admin	et	Sertifikaadi valideerimine päevade jooksul
+change access	admin	et	Juurdepääsuõiguste muutmine
+change acl rights	admin	et	Muuda ACL Õigusi
+change domain of email address and aliases	admin	et	E-posti aadressi domeeni ja varjunimede muutmine
+change login screen message	admin	et	Muuda pealehe sõnumit
+clear security tokens	admin	et	Turvatunnuste tühjendamine
+click to select a color	admin	et	Kliki valimaks värvi
+color	admin	et	Värv
+comma-separated ip addresses white-listed from above blocking (:optional number of attempts)	admin	et	Komadega eraldatud IP-aadressid, mis on lisatud eespool nimetatud blokeerimisest vabastatud valge nimekirja (:valikuline katsete arv)
+container	admin	et	Konteiner
+continue	admin	et	Jätka
+copy of	admin	et	Koopia
+country	admin	et	Riik
+country selection	admin	et	Riigi Valik
+create group	admin	et	Tee Grupp
+created	admin	et	Tehtud
+creates a new field	admin	et	Teeb uue välja
+current certificate	admin	et	Praegune sertifikaat
+custom 1	admin	et	Kohandatud 1
+custom 2	admin	et	Kohandatud 2
+custom 3	admin	et	Kohandatud 3
+custom egroupware bold web font as woff2 file	admin	et	Kohandatud EGroupware Bold veebifont woff2 failina
+custom egroupware web font as woff2 file	admin	et	Kohandatud EGroupware veebifont woff2 failina
+custom fields tab	admin	et	Kohandatud väljade vahekaart
+cyrus imap server	admin	et	Cyrus IMAP Server
+day	admin	et	Päev
+db backup and restore	admin	et	DB tagavara ja taastamine
+default	admin	et	Vaikimisi
+delete account	admin	et	Kustuta konto
+delete application	admin	et	Kustuta rakendus
+delete category	admin	et	Kustuta kategooria
+delete certificate	admin	et	Sertifikaadi kustutamine
+delete group	admin	et	Kustuta grupp
+delete this category	admin	et	Kustuta see kategooria
+delete this group	admin	et	Kustuta see grupp
+delete this user	admin	et	Kustuta see kasutaja
+deleted	admin	et	Kustutatud
+deletes this field	admin	et	Kustutab selle välja
+deny access	admin	et	Keela Ligipääs
+deny access to access log	admin	et	Keela ligipääs külastus logile
+deny access to application registery	admin	et	Keela ligipääs rakenduse registrile
+deny access to applications	admin	et	Keela ligipääs rakendustele
+deny access to current sessions	admin	et	Keela ligipääs kehtivatele sessioonidele
+deny access to db backup and restore	admin	et	Keela ligipääs DB tagavara ja taaste-le
+deny access to error log	admin	et	Keela ligipääs vea logile
+deny access to global categories	admin	et	Keela ligipääs globaalsetele gategooriatele
+deny access to groups	admin	et	Keela ligipääs gruppidele
+deny access to home screen message	admin	et	Keela ligipääs pealehe sõnumile
+deny access to phpinfo	admin	et	Keela ligipääs phpinfo-le
+deny access to user accounts	admin	et	Keela ligipääs kasutaja kontodele
+disable	admin	et	Keela
+disabled (not recomended)	admin	et	Väljalülitatud (pole soovitav)
+displayed length of input field (set rows=1 to limit length)	admin	et	Sisendvälja kuvatud pikkus (pikkuse piiramiseks seadke read=1)
+displaying html messages is disabled	admin	et	HTML kirjade näitamine on välja lülitatud
+document root (default)	admin	et	Dokument root (vaikimisi)
+domainname	admin	et	Doomeninimi
+down	admin	et	Alla
+edit account	admin	et	Muuda kontot
+edit application	admin	et	Muuda rakendust
+edit email settings	admin	et	Muuda emaili setinguid
+edit global category	admin	et	Muuda globaalset kategooriat
+edit group	admin	et	Muuda Gruppi
+edit group acl's	admin	et	Muuda grupi ACL'e
+edit table format	admin	et	Muuda Tabeli formaati
+edit this category	admin	et	Muuda seda kategooriat
+edit this group	admin	et	Muuda seda gruppi
+edit this user	admin	et	Muuda seda kasutajat
+edit user	admin	et	Muuda kasutajat
+edit user account	admin	et	Muuda kasutaja kontot
+egroupware directory	admin	et	EGroupware kaust
+email account active	admin	et	Email konto aktiivne
+email address	admin	et	Email aadress
+email settings	common	et	Email setingud
+enable	admin	et	Luba
+encrypted connection	admin	et	Krüpteeritud ühendus
+encryption settings	admin	et	Krüpteerimise setingud
+enter the hostname of the machine on which this server is running	admin	et	Sisesta hostinimi kus see server töötab
+enter your default mail domain (from: user@domain)	admin	et	Sisesta oma vaikimisi mail doomen (kasutaja@doomen)
+enter your http proxy server	admin	et	Sisesta oma HTTP proksi server
+enter your http proxy server port	admin	et	Sisesta oma HTTP proksi serveri port
+enter your smtp server hostname or ip address	admin	et	Sisesta oma SMTP serveri nimi või IP aadress
+enter your smtp server port	admin	et	Sisesta oma SMTP serveri port
+entry saved	admin	et	Kirje salvestatud
+error canceling timer, maybe there's none set !!!	admin	et	Viga taimleri tühistamisel, võibolla pole seda seatud!
+error revoking token!	admin	et	Viga tokeni tühistamisel!
+error saving the entry!!!	admin	et	Viga kirje salvestamisel!
+error setting timer, wrong syntax or maybe there's one already running !!!	admin	et	Viga taimleri seadmisel, vale süntaks või võibolla üks juba töötab!
+error storing token!	admin	et	Viga sümboli salvestamisel!
+error: %1 not found or other error !!!	admin	et	Viga: %1 ei leitud või muu viga!
+expires	admin	et	Aegub
+export certificate as p12	admin	et	Sertifikaadi eksportimine p12 kujul
+field '%1' already exists !!!	admin	et	Väli '%1' eksisteerib juba!
+full name	admin	et	Täis nimi
+general	admin	et	Üldine
+generate certificate	admin	et	Sertifikaadi genereerimine
+generate new token and display it once after saving	admin	et	Loo uus sümbol ja näita seda üks kord pärast salvestamist
+global categories	common	et	Globaalsed Kategooriad
+global options	admin	et	Globaalsed omadused
+group ?	admin	et	Grupp?
+group hidden from non-admins	admin	et	Mitte-administraatorite eest varjatud grupp
+group hierarchy	admin	et	Grupi hierarhia
+group list	admin	et	Gruppi nimekiri
+group name	admin	et	Grupi Nimi
+hide php information	admin	et	Peida PHP informatsioon
+home directory	admin	et	Kodu kataloog
+host information	admin	et	Hosti informatsioon
+how many days should entries stay in the access log, before they get deleted (default 90) ?	admin	et	Kui mitu päeva peaksid kanded juurdepääsuloendis säilima, enne kui need kustutatakse. Vaikimisi = 90
+how many entries should non-admins be able to export (empty = no limit, no = no export)	admin	et	Kui palju kirjeid peaksid mitte-adminid saama eksportida. Tühi = piirangut ei ole, Ei = ei saa eksportida.
+how many minutes should an account or ip be blocked (default 1) ?	admin	et	Mitu minutit konto või IP blokeeritakse (vaikimisi 30)?
+how should email addresses for new users be constructed?	admin	et	Kuidas EMail aadress uute kasutajatejaoks konstrueeritakse?
+icon	admin	et	Ikoon
+if different from email address	admin	et	Kui erineb e-posti aadressist
+if disabled existing tokens immediatly stop working.	admin	et	Kui olemasolevad märgid on keelatud, lakkavad need kohe töötamast.
+imap admin password	admin	et	IMAP admin parool
+imap admin user	admin	et	IMAP admin kasutaja
+imap server	admin	et	IMAP Server
+imap server closed the connection.	admin	et	IMAP server sulges ühenduse.
+imap server closed the connection. server responded: %s	admin	et	IMAP Server sulges ühenduse. Server Vastas: %s
+imap server name	admin	et	IMAP serveri nimi
+imap server port	admin	et	IMAP serveri port
+installed applications	common	et	Installeeritud rakendused
+internal name max. 64 chars	admin	et	Sisemine nimi max. 64 tähemärki
+invalid format, must end in a group of digits e.g. %1 or %2	admin	et	Invaliidne vorming, peab lõppema numbrite grupiga, nt %1 või %2.
+ip	admin	et	IP
+kill	admin	et	Tapa
+kill session	admin	et	Tapa sessioon
+last %1 logins	admin	et	Viimased %1 logimised
+last %1 logins for %2	admin	et	Viimased %1 sisselogimised %2 jaoks
+last login	admin	et	Viimane login
+last time read	admin	et	Viimane lugemisaeg
+last updated	admin	et	Viimati uuendatud
+ldap encryption type	admin	et	LDAP krüpteeringu tüüp
+ldap root password	admin	et	LDAP root parool
+ldap rootdn	admin	et	LDAP root DN
+ldap settings	admin	et	LDAP setingud
+leave empty for no quota	admin	et	Jäta tühjaks, kui kvooti ei ole
+leave empty to use oauth, if supported	admin	et	Jäta tühjaks, et kasutada OAuthi, kui see on toetatud.
+leaves without saveing	admin	et	Lahkub ilma salvestamata
+lifetime of 'remember me' token	admin	et	Mäletamistähise kehtivusaeg
+list current sessions	admin	et	Nimekiri hetke sessioonidest
+list of current users	admin	et	Nimekiri hetke kasutajatest
+log user-agent and action of changes in history-log of entries	admin	et	Logi kasutajaagent ja muudatuste tegevused ajaloo-logis
+login history	admin	et	Sisselogimise ajalugu
+login message	admin	et	Sisselogimise teade
+login screen	admin	et	Sisselogimise aken
+login shell	admin	et	Sisselogimise shell
+login time	admin	et	Sisselogimise Aeg
+loginid	admin	et	Sisselogimise ID
+mail settings	admin	et	Mail setingud
+minute	admin	et	Mi
+modified	admin	et	Muudetud
+month	admin	et	Kuu
+name must not be empty !!!	admin	et	Nimi ei tohi olla tühi!
+name of tab to create and show field in	admin	et	Välja loomise ja kuvamise vahekaardi nimi
+new group name	admin	et	Uus grupi nimi
+new name	admin	et	Uus nimi
+new password [ leave blank for no change ]	admin	et	Uus parool (Jäta tühjaks kui ei soovi muuta)
+no alternate email address	admin	et	Pole alternatiivset email aadressi
+no encryption	admin	et	Ilna krüpteeringutta
+no limit	admin	et	Piirangut ei ole
+no matches found	admin	et	Sobivaid ei leitud!
+no permission to add groups	admin	et	Pole õigusi gruppide lisamiseks!
+no permission to add users	admin	et	Pole õigusi kasutajate lisamiseks!
+no permission to create groups	admin	et	Pole õigusi gruppide tegemiseks!
+offer to installing egroupware as mail-handler	admin	et	Pakkumine EGroupware'i paigaldamiseks posti käitlejana
+one day	admin	et	Üks päev
+one hour	admin	et	Üks tund
+one month	admin	et	Üks kuu
+one week	admin	et	Üks kuu
+organisation	admin	et	Organisatsioon
+other security configuration	admin	et	Muud turvakonfiguratsioonid
+own install id	admin	et	Oma paigaldus ID
+own install id:	admin	et	Oma paigaldus ID:
+password for smtp-authentication	admin	et	Parool SMTP-audentimiseks
+password to unlock encrypted p12	admin	et	Parool krüpteeritud p12 avamiseks
+path information	admin	et	Teekonna informatsioon
+permission denied	admin	et	Õigused puuduvad
+permission denied !!!	admin	et	Õigused puuduvad!
+permission denied!!!	admin	et	Ligipääs keelatud!
+permissions	admin	et	Õigused
+phpinfo	admin	et	PHP informatsioon
+please enter a name	admin	et	Palun sisesta nimi
+please select	admin	et	Palun Vali
+port	admin	et	Port
+primary group	admin	et	Primaarne Grupp
+re-enter password	admin	et	Sisesta parool uuesti
+regular expression to find part to use as container	admin	et	Regulaarväljend konteinerina kasutatava osa leidmiseks
+remove	admin	et	Eemalda
+retention period for history-log (in years)	admin	et	Ajaloo-logi säilitamise periood (aastates)
+revoke this token	admin	et	Selle sümboli tühistamine
+search categories	admin	et	Otsi kategooriaid
+search groups	admin	et	Otsi gruppe
+security	admin	et	Turvalisus
+select accounts for which the custom field should be readonly	admin	et	Valige kontod, mille jaoks kohandatud väli peaks olema ainult lugemiseks mõeldud
+select the applications you want the token to be limited to, or leave the default of all applications.	admin	et	Valige rakendused, millega soovite, et token oleks piiratud, või jätke vaikimisi kõik rakendused.
+select type of imap server	admin	et	Vali IMAP serveri tüüp
+select type of smtp server	admin	et	Vali SMTP serveri tüüp
+select where you want to store/retrieve filesystem information	admin	et	Vali kuhu sa tahad salvestada failisüsteemi informatsiooni.
+select where you want to store/retrieve user accounts	admin	et	Vali kuhu sa tahad salvestada kasutaja kontosid.
+serial number	admin	et	Seerianumber
+server list	admin	et	Serveri Nimekiri
+server password	admin	et	Serveri Parool
+server settings	admin	et	Serveri setingud
+server username	admin	et	Serveri Kasutajanimi
+set a random password	admin	et	Määra juhuslik parool
+show access log	admin	et	Juurdepääsu logi
+show error log	admin	et	Näita vigade logi
+show groups in container based on	admin	et	Konteineri gruppide kuvamine konteineri alusel
+show phpinfo()	admin	et	Näita phpinfo()
+show session ip address	admin	et	Näita sessiooni IP aadressi
+sieve server port	admin	et	Sieve serveri port
+sieve settings	admin	et	Sieve setingud
+site	admin	et	Sait
+smtp only: to create only an smtp account	admin	et	Ainult SMTP-konto loomine ilma IMAPita
+smtp server name	admin	et	SMTP serveri nimi
+smtp settings	admin	et	SMTP setingud
+smtp-server port	admin	et	SMTP serveri port
+sorry, that group name has already been taken.	admin	et	Vabandust, see grupinimi on juba võetud.
+ssl	admin	et	SSL
+start	admin	et	Start
+submit changes	admin	et	Salvesta Muudatused
+that loginid has already been taken	admin	et	See logimis-ID on juba võetud.
+the api is current	admin	et	API on kaasaegne
+the api requires an upgrade	admin	et	API vajab uuendamist
+the login and password can not be the same	admin	et	Kasutajanimi ja parool ei tohi olla samad.
+the loginid can not be more then 8 characters	admin	et	Kasutajanimi ei või olla pikem kui 8 tähte.
+the two passwords are not the same	admin	et	Kaks parooli pole identsed
+this application is current	admin	et	See rakendus on kaasaegne.
+this application requires an upgrade	admin	et	See rakendus vajab uuendust.
+token created.	admin	et	Token on loodud.
+token not found!	admin	et	Tokenit ei leitud!
+token revoked.	admin	et	Token tühistatud.
+token saved.	admin	et	Token salvestatud.
+translation	admin	et	Tõlkimine
+two weeks	admin	et	Kaks nädalat
+unknown account: %1 !!!	admin	et	Tundmatu konto: %1!
+up	admin	et	Üles
+updated	admin	et	Uuendatud
+upload your certificate .p12/.pfx file	admin	et	Laadige oma sertifikaadi .p12/.pfx fail üles.
+use default	admin	et	Kasuta vaikimisi
+use save or apply to store the received oauth token!	admin	et	Kasutage saadud OAuth-tokeni salvestamiseks save või apply!
+use the following options:\nnovfsselect=1\nmime=application/pdf or /^image\//i\naccept=pdf,docx\nmax_upload_size=2m	admin	et	kasutage järgmisi valikuid:\nnoVfsSelect=1\nmime=application/pdf või /^image\//i\naccept=pdf,docx\nmax_upload_size=2M
+use theme	admin	et	Kasuta nahka
+user accounts	admin	et	Kasutaja kontod
+user choice	admin	et	Kasutaja valik
+user csv export	admin	et	Kasutaja CSV eksport
+user csv import	admin	et	Kasutaja CSV import
+user for smtp-authentication (leave it empty if no auth required)	admin	et	Kasutajanimi SMTP-autentimiseks (jäta see tühjaks kui pole nõutav).
+user groups	admin	et	Kasutajate grupid
+user hidden from non-admins.	admin	et	Kasutaja peidetud mitte-adminide jaoks
+user-agent	admin	et	User-Agent
+users can define their own identities	admin	et	Kasutajad saavad määrata oma identiteedid
+users can define their own signatures	admin	et	Kasutajad saavad määratleda oma allkirjad
+users choice	admin	et	Kasutajate Valik
+vacation messages with start- and end-date require an admin account to be set	admin	et	Puhkuseteated algus- ja lõppkuupäevaga nõuavad admini konto seadistamist!
+vacation notice	admin	et	Puhkuse teatis
+view access log	admin	et	Juurdepääsu logi
+view account	admin	et	Vaata kontot
+view category	admin	et	Vaata kategooriat
+view error log	admin	et	Vaata vigade logi
+view sessions	admin	et	Sessioonid
+view this user	admin	et	Vaata seda kasutajat
+view user account	admin	et	Vaata kasutaja kontot
+who would you like to transfer records owned by the deleted user to?	admin	et	Kellele soovite kustutatud kasutajale kuuluvaid kirjeid üle kanda?
+you can only change the hash, if you set a random password or currently use plaintext passwords!	admin	et	Saate muuta hashi ainult siis, kui olete määranud juhusliku parooli või kasutate praegu lihtkirjas paroole!
+you can set an initial value, which gets incremented every time a new serial get generated	admin	et	saab määrata algväärtuse, mida suurendatakse iga kord, kui luuakse uus seeriaviis
+you can use wizard to fix account settings or delete account.	admin	et	Konto seadete fikseerimiseks või konto kustutamiseks saate kasutada viisardit.
+you have to enter a name, to create a new field!!!	admin	et	Pead sisestama mime uuele väljale!
+you must enter a group name.	admin	et	Pead sisestama grupi nime.
+you must enter a lastname	admin	et	Pead sisestama perekonnanime.
+you must enter a loginid	admin	et	Pead sisestama sisselogimise nime.
+you must enter an application name.	admin	et	Pead sisestama rakenduse nime.
+you must enter an application title.	admin	et	Pead sisesestama rakenduse pealkirja.
+you must select at least one group member.	admin	et	Pead valima vähemalt ühe grupiliikme.
+you need to select some users first!	admin	et	Te peate kõigepealt valima mõned kasutajad!
+you will need to remove the subcategories before you can delete this category	admin	et	Pead eemaldama kõigepealt alamkategoorjad kustutamaks seda kategooriat!

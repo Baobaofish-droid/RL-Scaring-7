@@ -1,0 +1,150 @@
+%1 accessories now resources	resources	fi	%1 tarvikkeet nyt resursseja
+%1 accessories restored	resources	fi	%1 tarvikkeet palautettu
+%1 resource(s) %2	resources	fi	%1 resurssi(t) %2
+%1 resource(s) %2, %3 failed	resources	fi	%1 resurssi(t) %2, %3 epäonnistui (%1)
+%1 resource(s) %2, %3 failed because of insufficent rights !!!	resources	fi	%1 resurssi(t) %2, %3 epäonnistui riittämättömien oikeuksien vuoksi!
+%1 resource(s) booked	resources	fi	%1 resurssi(t) varattu
+%1 resource(s) view calendar	resources	fi	%1 resurssi(t) Näytä kalenteri
+accessories	resources	fi	Tarvikkeet
+accessories of	resources	fi	Tarvikkeet alkaen
+accessory of	resources	fi	Tarvikkeet alkaen
+add group to event participants	resources	fi	Lisää ryhmä tapahtuman osallistujiin
+add resource	resources	fi	Lisää resurssi
+administrator	resources	fi	Ylläpitäjä
+allow booking requests from any user when creating events?	resources	fi	Salli varauspyynnöt miltä tahansa käyttäjältä tapahtumia luotaessa?
+allow ignore conflicts	admin	fi	Salli ristiriitojen huomiotta jättäminen
+book	resources	fi	Varaus
+book resource	resources	fi	Kirjan resurssi
+book this resource	resources	fi	Varaa tämä resurssi
+bookable	resources	fi	Varattavissa
+booking requests	resources	fi	Varauspyynnöt
+buy this article	resources	fi	Osta tämä tuote
+buyable	resources	fi	Ostettavissa
+category admin	resources	fi	Kategorian ylläpitäjä
+category saved.	resources	fi	Luokka tallennettu.
+category:	resources	fi	Kategoria:
+choose category admin	resources	fi	Valitse kategorian ylläpitäjä
+clear selection	resources	fi	Poista valinnat
+configure access permissions	admin	fi	Myönnä ACL-oikeuksia
+conflict	resources	fi	Konflikti
+create new accessory for this resource	resources	fi	Luo uusi lisätarvike tälle resurssille
+create new links	resources	fi	Luo uusi linkki
+custom etemplate for the contactform	resources	fi	Muokkaa eMallipohja yhteystietokaavakkeelle
+custom fields	resources	fi	Lisätiedot
+days	resources	fi	Päivää
+delete accessories of selected resources too?	resources	fi	Poistaa myös valittujen resurssien lisävarusteet?
+delete selected resources	resources	fi	Poista valitut resurssit
+delete this entry	resources	fi	Poista tämä merkintä
+deleted	resources	fi	Poistettu
+description (short)	resources	fi	Kuvaus (lyhyt)
+direct booking permissions	resources	fi	Suora varausoikeus
+do you really want to delete this resource?	resources	fi	Haluatko todella poistaa tämän resurssin?
+edit this entry	resources	fi	Muokkaa tätä merkintää
+existing links	resources	fi	Olemassa olevat linkit
+exists	resources	fi	Olemassaoleva
+export definition to use for nextmatch export	resources	fi	Vienti asetukset 'nextmatch' vientiin
+export definitition to use for nextmatch export	resources	fi	Vienti asetukset 'nextmatch' vientiin
+exports a list of resources to a csv file.	resources	fi	Vie merkintöjä Resursseista CSV tiedostoon
+general	resources	fi	Yleinen
+general informations about resource	resources	fi	Yleistä tietoa resurssista
+gernal resource	resources	fi	Yleinen resurssi
+global categories	resources	fi	Yleiset kategoriat
+history logging	admin	fi	Historialoki
+hours	resources	fi	Tuntia
+how many of the resources are useable?	resources	fi	Kuinka moni resurssi on käytettävissä?
+how many of them are useable?	resources	fi	Kuinka moni niistä on käytettävissä?
+how many of this resource are usable	resources	fi	Kuinka moni näistä resursseista on käytettävissä?
+how many of this resource exists	resources	fi	Kuinka monta näistä resursseista on olemassa?
+icon	resources	fi	Kuvake
+if you specify an export definition, it will be used when you export	resources	fi	Valitse viennin oletusasetus
+implies booking permission	resources	fi	Vaikuttaa varausoikeuksiin
+implies read permission	resources	fi	Vaikuttaa lukuoikeuksiin
+imports a list of resources from a csv file.	resources	fi	Tuo merkintöjä CSV tiedostosta Resursseihin
+information about storage	resources	fi	Varaston tiedot
+informations about the location of resource	resources	fi	Resurssin sijainnin tiedot
+insert	resources	fi	Syötä
+inventory number	resources	fi	Varastonumero
+inventory number:	resources	fi	Varastonumero:
+is resource bookable?	resources	fi	Onko resurssi varattavissa?
+is resource buyable?	resources	fi	Onko resurssi ostettavissa?
+is the ressource bookable?	resources	fi	Onko resurssi varattavissa?
+is this resource bookable?	resources	fi	Onko tämä resurssi varattavissa?
+is this resource buyable?	resources	fi	Onko tämä resurssi ostettavissa?
+links	resources	fi	Linkit
+location	resources	fi	Sijainti
+location of resource	resources	fi	Resurssin sijainti
+location:	resources	fi	Sijainti:
+long description	resources	fi	Kuvaus
+manage mapping	resources	fi	Valitse kentät
+name of resource	resources	fi	Resurssin nimi
+name:	resources	fi	Nimi:
+no - leave them	resources	fi	Ei - jätä ne
+no - make them resources	resources	fi	Ei - Tee niistä resursseja
+no description available	resources	fi	Kuvausta ei ole saatavilla
+no resources selected	resources	fi	Resursseja ei ole valittu
+no, users will need to contact users with direct booking permission	resources	fi	Ei, käyttäjien on otettava yhteyttä käyttäjiin, joilla on suora varausoikeus.
+notify your administrator to correct this situation	resources	fi	Ilmoita tästä ylläpitäjälle, jotta tilanne korjataan.
+picture	resources	fi	Kuva
+picture source	resources	fi	Kuvan lähde
+picture type is not supported, sorry!	resources	fi	Kuvan tyyppiä ei tueta.
+pictures or resource	resources	fi	Resurssin kuva
+planer	resources	fi	Suunnitelma
+prize	resources	fi	Hinta
+prizeing information for booking or buying	resources	fi	Hinnasto varausta tai ostamista varten
+quantity	resources	fi	Määrä
+quantity of resource	resources	fi	Resurssien määrä
+quantity:	resources	fi	Määrä:
+read calendar permissions	resources	fi	Kalenterin lukuoikeudet
+read permissions	resources	fi	Lukuoikeudet
+related links	resources	fi	Liittyvät linkit
+resource	resources	fi	Resurssi
+resource %1 deleted!	resources	fi	Resurssi %1 poistettu!
+resource %1 saved!	resources	fi	Resurssi %1 tallennettu!
+resource / accessories	resources	fi	Resurssi/tarvikkeet
+resource id	resources	fi	Resurssin ID
+resources	common	fi	Resurssit
+resources and accessories	resources	fi	Resurssit ja lisävarusteet
+resources csv export	resources	fi	CSV vienti
+resources csv import	resources	fi	CSV vienti
+resources list	resources	fi	Resurssiluettelo
+responsible:	resources	fi	Vastuussa:
+saves entry and exits	resources	fi	Tallenna merkintä ja poistu
+select a category	resources	fi	Valitse kategoria
+select resource	resources	fi	Valitse resurssi
+select resources	common	fi	Valitse resurssit
+select/deselect all	resources	fi	Valitse / poista valinta kaikista
+short description	resources	fi	Lyhyt kuvaus
+short description of resource	resources	fi	Resurssin lyhyt kuvaus
+show calendar of resource	resources	fi	Näytä resurssin kalenteri
+show in title (beside name)	resources	fi	Näytä otsikossa (nimen vieressä)
+something went wrong by deleting resource	resources	fi	Virhe poistettaessa resurssia
+something went wrong by saving resource	resources	fi	Virhe tallentaessa resurssia
+storage	resources	fi	Varasto
+storage information	resources	fi	Varasto
+storage information:	resources	fi	Varaston tiedot:
+the anonymous user needs add rights for it!	resources	fi	Tuntematon käyttäjä tarvitsee lisäämiseen tarvittavat ACL-oikeudet!
+the calendar of this resource	resources	fi	Tämän resurssin kalenteri
+this module displays the resources app	resources	fi	Tämä moduli näyttää resurssi-sovelluksen
+un-delete accessories of selected resources too?	resources	fi	Palauta valittujen resurssien lisävarusteet?
+use general resources icon	resources	fi	Käytä yleistä resurssin kuvaketta
+use own picture	resources	fi	Käytä omaa kuvaa
+use the category's icon	resources	fi	Käytä tämän kategorian kuvaketta
+useable	resources	fi	Käytettävissä
+view accessories	resources	fi	Näytä tarvikkeet
+view calendar	resources	fi	Näytä kalenteri
+view this entry	resources	fi	Näytä tämä merkintä
+web-page of resource	resources	fi	Resurssien web-sivu
+web-site for this resource	resources	fi	Resurssin web-sivu
+where to find this resource?	resources	fi	Resurssin sijaintitiedot
+which category does this resource belong to?	resources	fi	Resurssin kategoria
+write permissions	resources	fi	Kirjoitusoikeudet
+yes - delete accessories too	resources	fi	Kyllä - Poistaa myös lisävarusteet
+yes - un-delete accessories too	resources	fi	Kyllä - Palauta myös lisävarusteet
+yes, all users can ignore conflicts	resources	fi	Kyllä, kaikki käyttäjät voivat sivuuttaa ristiriidat
+yes, only admins can purge deleted items	admin	fi	Kyllä, ainoastaan ylläpitäjät voivat (lopullisesti) poistaa tapahtumia
+yes, only users with direct booking permission	resources	fi	Kyllä, vain käyttäjät, joilla on suora varausoikeus
+yes, users can purge their deleted items	admin	fi	Kyllä, käyttäjät voivat (lopullisesti) poistaa tapahtumia
+you are not permitted to delete this resource!	resources	fi	Sinulla ei ole riittäviä oikeuksia poistaa tätä resurssia!
+you are not permitted to edit this resource!	resources	fi	Sinulla ei ole riittäviä oikeuksia muokata tätä resurssia!
+you are not permitted to get information about this resource!	resources	fi	Sinulla ei ole oikeutta nähdä tämän resurssin tietoja!
+you chose more resources than available	resources	fi	Valitsit useamman resurssin kuin mitä oli vapaana

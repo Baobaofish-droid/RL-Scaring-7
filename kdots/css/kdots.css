@@ -1,0 +1,2934 @@
+/**
+ * kDots main styles
+ *
+ * Note that light / dark colors (& other theme customisations) should go in themes/light.less & themes/dark.less
+ * and override as needed
+ */
+@import "../../node_modules/bootstrap-icons/font/bootstrap-icons.min.css";
+@import "../../node_modules/blueimp-gallery/css/blueimp-gallery.css";
+@import "../../node_modules/blueimp-gallery/css/blueimp-gallery-indicator.css";
+@import "../../node_modules/blueimp-gallery/css/blueimp-gallery-video.css";
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: clip;
+  padding: 0px;
+  margin: 0px;
+  /** Messages **/
+  /** end messages **/
+}
+html .sl-toast-stack,
+body .sl-toast-stack {
+  /* Never print the messages */
+}
+@media print {
+  html .sl-toast-stack,
+  body .sl-toast-stack {
+    display: none;
+  }
+}
+html .sl-toast-stack:not(.isPopup),
+body .sl-toast-stack:not(.isPopup) {
+  top: auto;
+  bottom: 0px;
+  width: 50rem;
+}
+html .sl-toast-stack.isPopup,
+body .sl-toast-stack.isPopup {
+  left: 50%;
+  transform: translateX(-50%);
+}
+html .sl-toast-stack sl-alert et2-checkbox,
+body .sl-toast-stack sl-alert et2-checkbox {
+  padding-top: var(--sl-spacing-large);
+}
+html #egw_message,
+body #egw_message {
+  display: none;
+}
+@keyframes loading-prompt-spinner {
+  from {
+    transform: rotateZ(0deg);
+  }
+  to {
+    transform: rotateZ(360deg);
+  }
+}
+html .egw-loading-prompt-container::before,
+body .egw-loading-prompt-container::before {
+  opacity: 0.3;
+  content: "";
+  background-color: var(--sl-color-neutral-100);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 999;
+}
+html .egw-loading-prompt-container .egw-loading-prompt-spinner-msg,
+body .egw-loading-prompt-container .egw-loading-prompt-spinner-msg {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  left: 0;
+  top: 48%;
+  z-index: 999;
+  text-shadow: 4px 4px 7px var(--sl-color-primary-500);
+  color: var(--sl-color-primary-900);
+  margin-top: 52px;
+}
+html .egw-loading-prompt-container .egw-loading-prompt-spinner-animator,
+body .egw-loading-prompt-container .egw-loading-prompt-spinner-animator {
+  width: 38px;
+  height: 38px;
+  position: absolute;
+  margin-left: 50%;
+  left: -17px;
+  top: 48%;
+  z-index: 999;
+  background-position: 3px 3px;
+  opacity: 1;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+  border: 5px solid;
+  border: 6px var(--sl-color-primary-500) solid;
+  border-top: 6px var(--sl-color-primary-900) solid;
+  border-radius: 50%;
+  -webkit-animation: loading-prompt-spinner 1.2s infinite linear;
+  animation: loading-prompt-spinner 1.2s infinite linear;
+}
+@keyframes loading-prompt-horizental {
+  0% {
+    transform: translate(-52.5px, -7.5px);
+  }
+  100% {
+    transform: translate(38.5px, -7.5px);
+  }
+}
+html .egw-loading-prompt-container .egw-loading-prompt-horizental-animator::after,
+body .egw-loading-prompt-container .egw-loading-prompt-horizental-animator::after {
+  content: '';
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  width: 15px;
+  height: 15px;
+  z-index: 999;
+  border-radius: 30%;
+  background: #FBC200;
+  animation-name: loading-prompt-horizental;
+  animation-duration: 1.5s;
+  animation-direction: alternate;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+html .egw-loading-prompt-container .egw-loading-prompt-horizental-msg,
+body .egw-loading-prompt-container .egw-loading-prompt-horizental-msg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 999;
+  text-shadow: 4px 4px 7px var(--sl-color-primary-500);
+  color: var(--sl-color-primary-900);
+  margin-left: -35px;
+}
+html .egw-loading-prompt-container .egw-loading-prompt-horizental-animator::before,
+body .egw-loading-prompt-container .egw-loading-prompt-horizental-animator::before {
+  content: '';
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  z-index: 999;
+  width: 100px;
+  border-radius: 5px;
+  border: solid 10px var(--sl-color-primary-500);
+  transform: translate(-50%, -50%);
+}
+/* BI icons - Path is relative to destination directory */
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  vertical-align: middle;
+}
+.egw_menu::part(popup) {
+  z-index: var(--sl-z-index-dropdown);
+}
+egw-framework#egw_fw_basecontainer {
+  --icon-size: 40px;
+  --sl-tooltip-arrow-size: 0;
+  /* Internals */
+  /* Content slotted inside */
+}
+egw-framework#egw_fw_basecontainer::part(status-split) {
+  /* This limits the max size of the status panel */
+  --max: 15em;
+}
+egw-framework#egw_fw_basecontainer::part(header) {
+  --icon-size: 40px;
+  --tab-icon-size: var(--icon-size);
+  --tab-icon-size-active: 46px;
+  color: var(--primary-background-color);
+  gap: 0;
+  font-size: var(--icon-size);
+  padding: 0.4rem;
+  padding-right: 3px;
+}
+egw-framework#egw_fw_basecontainer.egw_fw__app_list-style-icons::part(app-list-panel) {
+  padding: var(--sl-spacing-medium);
+  gap: var(--sl-spacing-medium);
+}
+egw-framework#egw_fw_basecontainer [slot="logo"] {
+  flex-grow: 1;
+}
+egw-framework#egw_fw_basecontainer [slot="logo"] img {
+  max-width: calc(var(--left-side-width, 220px) - var(--icon-size));
+  max-height: var(--icon-size);
+  min-width: var(--icon-size);
+  display: block;
+  text-align: center;
+}
+egw-framework#egw_fw_basecontainer sl-icon-button[slot="header"],
+egw-framework#egw_fw_basecontainer et2-image[slot="header"] {
+  font-size: var(--icon-size);
+  color: inherit;
+}
+egw-framework#egw_fw_basecontainer div#egw_fw_toggler {
+  position: initial;
+  display: none;
+}
+egw-framework#egw_fw_basecontainer #egw_fw_topmenu_info_items {
+  position: relative;
+  order: 99;
+  margin-left: auto;
+  gap: var(--sl-spacing-large);
+}
+egw-framework#egw_fw_basecontainer #egw_fw_topmenu_info_items .topmenu_info_item {
+  min-width: 1em;
+  min-height: 1em;
+}
+egw-framework#egw_fw_basecontainer #egw_fw_topmenu_info_items #quick_add_selectbox::part(emptyLabel) {
+  display: none;
+}
+egw-framework#egw_fw_basecontainer #egw_fw_topmenu_info_items #quick_add_selectbox::part(combobox) {
+  width: 1px;
+  padding: 0;
+  box-shadow: none;
+  border: none;
+}
+egw-framework#egw_fw_basecontainer div#egw_fw_sidebar_r {
+  position: initial;
+  top: initial;
+}
+egw-framework#egw_fw_basecontainer div#egw_fw_sidebar_r et2-avatar,
+egw-framework#egw_fw_basecontainer div#egw_fw_sidebar_r et2-lavatar {
+  --size: 40px;
+}
+egw-framework#egw_fw_basecontainer .egw_fw_ui_sidemenu_entry_header {
+  display: flex;
+  gap: var(--sl-spacing-medium);
+  padding-left: 1em;
+}
+iframe pre {
+  white-space: pre-wrap;
+}
+@media print {
+  html,
+  body {
+    overflow: initial;
+    height: initial;
+  }
+}
+/*** HEADER ***/
+/** Tab notification badges **/
+/**
+	color selection for header timer
+	 */
+.timesheet_timer,
+#egw_fw_topmenu_info_items #topmenu_info_timer #topmenu_timer {
+  text-align: center;
+  white-space: nowrap;
+  color: var(--sl-color-neutral-600);
+}
+.timesheet_timer.running,
+#egw_fw_topmenu_info_items #topmenu_info_timer #topmenu_timer.running {
+  color: var(--sl-color-primary-600);
+}
+.timesheet_timer.running.overall,
+#egw_fw_topmenu_info_items #topmenu_info_timer #topmenu_timer.running.overall {
+  color: var(--sl-color-neutral-1000);
+}
+.timesheet_timer.paused,
+#egw_fw_topmenu_info_items #topmenu_info_timer #topmenu_timer.paused {
+  color: var(--sl-color-orange-500);
+}
+/** end color for timer*/
+#egw_fw_topmenu_info_items {
+  /*these are the icons on the right
+  timer, darkmode, quickadd, notifications, account
+  */
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  color: var(--sl-color-neutral-600);
+  font-size: var(--header-icon-size);
+}
+#egw_fw_topmenu_info_items button {
+  font-size: var(--header-icon-size);
+}
+#egw_fw_topmenu_info_items button > a > img {
+  width: 1em;
+  height: 1em;
+}
+#egw_fw_topmenu_info_items > * {
+  border: none;
+  background-color: transparent;
+}
+#egw_fw_topmenu_info_items #topmenu_info_user_avatar {
+  width: calc(calc(2 * var(--tab-icon-spacing, 2px)) + var(--icon-size));
+  height: calc(calc(2 * var(--tab-icon-spacing, 2px)) + var(--icon-size));
+}
+#egw_fw_topmenu_info_items #topmenu_info_user_avatar sl-button::part(label) {
+  padding: 0;
+}
+#egw_fw_topmenu_info_items #topmenu_info_user_avatar sl-button::part(base) {
+  border: none;
+}
+#egw_fw_topmenu_info_items #topmenu_info_user_avatar et2-avatar {
+  --size: calc(calc(2 * var(--tab-icon-spacing, 2px)) + var(--icon-size));
+}
+#egw_fw_topmenu_info_items #topmenu_info_user_avatar::part(base) {
+  vertical-align: initial;
+}
+#egw_fw_topmenu_info_items .topmenu_info_item {
+  height: var(--icon-size);
+  width: var(--icon-size);
+  display: inline-block;
+}
+#egw_fw_topmenu_info_items .topmenu_info_item:hover {
+  background-color: var(--sl-input-background-color-hover);
+}
+#egw_fw_topmenu_info_items et2-button-icon::part(base) {
+  padding: 0;
+}
+#egw_fw_topmenu_info_items #topmenu_info_timer {
+  order: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0px;
+  width: calc(calc(3 * var(--header-icon-size)) + 0.5rem);
+  height: var(--header-icon-size);
+  left: var(--sl-spacing-large);
+  border: 1px solid var(--sl-color-neutral-600);
+  border-radius: var(--sl-border-radius-pill);
+}
+#egw_fw_topmenu_info_items #topmenu_info_timer #timerIconRunning,
+#egw_fw_topmenu_info_items #topmenu_info_timer #timerIconPaused {
+  padding-left: calc(1.6rem / 7);
+  font-size: var(--header-icon-size);
+}
+#egw_fw_topmenu_info_items #topmenu_info_timer #timerIconRunning:has(~ div.paused) {
+  display: none;
+}
+#egw_fw_topmenu_info_items #topmenu_info_timer #timerIconPaused:has( ~ div:not(.paused)) {
+  display: none;
+}
+#egw_fw_topmenu_info_items #topmenu_info_timer #topmenu_timer {
+  display: block;
+  width: 100%;
+  z-index: 2;
+}
+#egw_fw_topmenu_info_items #topmenu_info_timer:hover {
+  cursor: pointer;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add {
+  position: relative;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add span#quick_add {
+  display: block;
+  background-image: url(../../node_modules/bootstrap-icons/icons/plus-circle.svg);
+  background-repeat: no-repeat;
+  background-size: 24px;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  padding-right: 3px;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add span#quick_add:before {
+  content: " ";
+  font-size: 2em;
+  line-height: 0.6em;
+  background-color: white;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox {
+  height: 0px;
+  display: inline-block;
+  text-align: initial;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox sl-option {
+  white-space: nowrap;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox::part(emptyLabel) {
+  /* do NOT show empty label, required for clearing value */
+  display: none;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox::part(form-control-input),
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #timer_selectbox::part(form-control-input) {
+  border: none !important;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox::part(form-control),
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #timer_selectbox::part(form-control) {
+  margin-left: -3em;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox::part(listbox),
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #timer_selectbox::part(menu) {
+  max-height: 60vh;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox {
+  height: 0px;
+  overflow: hidden;
+}
+#egw_fw_topmenu_info_items #topmenu_info_quick_add #quick_add_selectbox::part(combobox) {
+  visibility: hidden;
+}
+#egw_fw_topmenu_info_items #topmenu_info_user_avatar sl-menu-item et2-image {
+  width: 1em;
+}
+#egw_fw_topmenu_info_items button#topmenu_info_search {
+  background-image: url(../../api/templates/default/images/topmenu_items/search.svg);
+}
+#topmenu_info_print_title {
+  background-image: url(../../../api/templates/default/images/print.svg);
+}
+#topmenu_info_print_title span {
+  width: 45px;
+  height: 45px;
+  display: inline-block;
+}
+/* popup copied from pixelegg */
+#egwpopup {
+  top: 46px;
+  right: 0 !important;
+  left: auto !important;
+  height: calc(100% - 69px);
+  width: 277px !important;
+  position: absolute;
+  background: var(--sl-color-neutral-50);
+  border: 1px solid var(--sl-color-neutral-300);
+  border-top: none;
+  border-bottom: none;
+  padding: 1em;
+  /*Button*/
+}
+#egwpopup input#egwpopup_ok_button,
+#egwpopup button#desktop_perms {
+  padding: 0 5px;
+}
+#egwpopup #egwpopup_list::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  background-color: var(--sl-color-neutral-100);
+}
+#egwpopup #egwpopup_list::-webkit-scrollbar {
+  width: 4px;
+  background-color: var(--sl-color-neutral-100);
+}
+#egwpopup #egwpopup_list::-webkit-scrollbar-thumb {
+  background-color: var(--sl-color-neutral-500);
+}
+#egwpopup #egwpopup_list {
+  overflow-y: auto;
+  height: calc(100% - 52px);
+}
+#egwpopup #egwpopup_list .egwpopup_time_label {
+  width: 100%;
+  color: var(--sl-color-neutral-50);
+  text-align: center;
+  font-style: italic;
+  opacity: 0.5;
+  font-size: 10pt;
+  background: var(--sl-color-primary-800);
+  font-weight: bold;
+}
+#egwpopup #egwpopup_list span.egwpopup_delete {
+  display: inline-block;
+  float: right;
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  margin: 6px;
+  cursor: pointer;
+  color: var(--sl-color-neutral-950);
+}
+#egwpopup #egwpopup_list span.egwpopup_delete:before {
+  font-family: bootstrap-icons !important;
+  content: "\f78b";
+}
+#egwpopup #egwpopup_list .egwpopup_mark {
+  display: inline-block;
+  float: right;
+  width: 10px;
+  height: 10px;
+  border: 1px solid #b9436c;
+  border-radius: 50%;
+  margin: 7px;
+  background: #b9436c;
+  cursor: pointer;
+}
+#egwpopup #egwpopup_list .egwpopup_message {
+  height: auto;
+  overflow: hidden;
+  padding: 10px;
+  background-color: var(--sl-color-neutral-50);
+  margin-bottom: 5px;
+}
+#egwpopup #egwpopup_list .egwpopup_message:not(.egwpopup_expanded):hover {
+  background-color: rgba(103, 159, 210, 0.2);
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_inner_container {
+  height: 63px;
+  overflow: hidden;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_inner_container a {
+  max-width: 60em;
+  display: inline-block;
+  overflow-wrap: break-word;
+  vertical-align: text-top;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_top_toolbar {
+  display: inline-block;
+  width: 100%;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_top_toolbar .egwpopup_message_date {
+  float: left;
+  color: var(--sl-color-neutral-500);
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_top_toolbar .egwpopup_message_open {
+  display: inline-block;
+  float: right;
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  margin: 6px;
+  cursor: pointer;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_top_toolbar .egwpopup_collapse {
+  display: none;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_actions_container {
+  text-align: center;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_actions_container > button {
+  height: 24px;
+  width: 80px;
+  border: none;
+  background: var(--sl-color-neutral-200);
+  cursor: pointer;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_actions_container > button::before {
+  vertical-align: text-top;
+  padding-right: 4px;
+}
+#egwpopup #egwpopup_list .egwpopup_message .egwpopup_message_more_info {
+  color: var(--sl-color-neutral-400);
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+#egwpopup #egwpopup_list .egwpopup_message span.egwpopup_nav_prev,
+#egwpopup #egwpopup_list .egwpopup_message span.egwpopup_nav_next {
+  display: none;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded {
+  position: fixed;
+  top: 85px;
+  height: calc(100% - 130px);
+  left: 20vw;
+  width: 60vw;
+  box-shadow: 0 0 40px var(--sl-color-neutral-500);
+  overflow: auto;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded .egwpopup_message_inner_container {
+  height: calc(100% - 62px);
+  overflow: auto;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded .egwpopup_collapse {
+  float: right;
+  width: 24px;
+  height: 24px;
+  background-image: url(../../node_modules/bootstrap-icons/icons/x-lg.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 12px;
+  cursor: pointer;
+  display: inline-block;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded .egwpopup_message_more_info {
+  display: none;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded span.egwpopup_nav_prev {
+  display: inline-block;
+  float: right;
+  width: 24px;
+  height: 24px;
+  background-image: url(../../node_modules/bootstrap-icons/icons/arrow-bar-left.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 16px;
+  cursor: pointer;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded .egwpopup_nav_disable {
+  opacity: 0.5;
+  pointer-events: none;
+}
+#egwpopup #egwpopup_list .egwpopup_message.egwpopup_expanded span.egwpopup_nav_next {
+  display: inline-block;
+  float: right;
+  width: 24px;
+  height: 24px;
+  background-image: url(../../node_modules/bootstrap-icons/icons/arrow-bar-right.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 16px;
+  cursor: pointer;
+}
+#egwpopup #egwpopup_list .egwpopup_message_seen .egwpopup_mark {
+  cursor: auto;
+  background: none;
+  border-color: var(--sl-color-neutral-300);
+}
+#egwpopup #egwpopup_list .egwpopup_message_clone {
+  border: 2px dashed silver;
+  opacity: 0.3;
+  height: 125px;
+}
+#egwpopup div#egwpopup_header {
+  font-size: 16px;
+  color: silver;
+  text-align: center;
+  padding: 15px;
+}
+#egwpopup div#egwpopup_header .egwpopup_seenall {
+  float: right;
+  width: 1em;
+  height: 1em;
+  border: 1px solid var(--sl-color-neutral-500);
+  border-radius: 50%;
+  cursor: pointer;
+}
+#egwpopup div#egwpopup_header .egwpopup_seenall:hover {
+  border-color: gray;
+  background: rgba(103, 159, 210, 0.2);
+}
+#egwpopup div#egwpopup_header .egwpopup_deleteall {
+  color: var(--sl-color-neutral-950);
+  width: 1em;
+  height: 1em;
+  font-size: 1em;
+  float: right;
+  margin-right: 15px;
+  cursor: pointer;
+  display: inline-block;
+}
+#egwpopup div#egwpopup_header .egwpopup_deleteall:before {
+  font-family: bootstrap-icons !important;
+  content: "\f78b";
+}
+/*** END HEADER ***/
+/*** APPLICATION ***/
+egw-app {
+  --application-header-text-color: var(--sl-color-neutral-200);
+  /* Lock size of left menu section for small screens */
+  /* Nice formatting for templates slotted into header (no need to wrap contents in et2-hbox) */
+  /* Nice formatting for custom templates slotted into filter */
+  /* Application template gets full height */
+  /*sidebox styling
+  * same styling should apply to sl-details.favorites inside the EgwFrameworkApp.styles.ts
+  */
+  /** Clean nextmatch headers **/
+  /* Hide nextmatch header, it's in the framework now */
+  /** filter drawer styling**/
+}
+egw-app div[id$='index'] {
+  overflow: auto;
+}
+@media (max-width: 800px) {
+  egw-app {
+    --left-max: 50%;
+  }
+}
+@media (max-width: 600px) {
+  egw-app {
+    --left-max: 100%;
+    --left-min: 100%;
+  }
+}
+@media (max-width: 600px) {
+  egw-app::part(app-header) et2-image {
+    min-width: 1em;
+    flex-shrink: 0;
+  }
+}
+egw-app::part(name) {
+  display: flex;
+  align-items: center;
+  text-wrap: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  --image-filter: brightness(0) invert(1);
+}
+egw-app::part(header) {
+  display: flex;
+  background-color: transparent;
+  overflow: hidden;
+}
+@media (max-width: 600px) {
+  egw-app::part(header) {
+    /* Don't need to show name if things are small */
+    min-width: initial;
+  }
+}
+egw-app et2-template[slot="main-header"]::part(base) {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+egw-app [slot="filter"]::part(base),
+egw-app [slot="filter"] > et2-template::part(base),
+egw-app [slot="filter"]::part(base),
+egw-app [slot="filter"]::part(content),
+egw-app [slot="filter"] > et2-template::part(content),
+egw-app [slot="filter"]::part(content) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-width);
+}
+egw-app et2-details::part(content) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-width);
+}
+egw-app::part(content) {
+  position: relative;
+  flex-direction: column;
+  overflow-y: hidden;
+}
+egw-app::part(filter) {
+  --size: 40em;
+  --label-width: max(15em, 30%);
+}
+@media (max-width: 800px) {
+  egw-app::part(filter) {
+    --size: 100%;
+  }
+}
+egw-app::part(filter__panel) {
+  z-index: var(--sl-z-index-drawer);
+}
+egw-app > div[id] > div,
+egw-app > div[id] > et2-template {
+  height: 100%;
+}
+egw-app et2-favorites-menu::part(menu) {
+  border: none;
+  border-radius: initial;
+}
+egw-app::part(details-header) {
+  background-color: var(--template-custom-color, var(--application-color, var(--sl-color-primary-800, lightblue)));
+  padding-block: var(--sl-spacing-3x-small);
+  margin: var(--sl-spacing-medium);
+  margin-bottom: 0;
+  color: var(--application-header-text-color);
+}
+egw-app::part(details-base) {
+  border: none;
+  border-radius: 0;
+}
+egw-app::part(content) {
+  padding: 0;
+}
+egw-app .et2_nextmatch.et2-filterbox--loaded:not(.et2-filterbox--none):not(.et2-filterbox--has-header):not(.et2-filterbox--has-lettersearch) .nextmatch_header {
+  height: 0px;
+  overflow: hidden;
+}
+egw-app .et2_nextmatch.et2-filterbox--loaded.et2-filterbox--has-lettersearch:not(.et2-filterbox--has-header) .nextmatch_header_row {
+  display: none;
+}
+egw-app .et2_nextmatch .nextmatch_header.nm_header_hide {
+  display: none !important;
+}
+egw-app .et2_nextmatch .nextmatch_header.nm_header_hide + div > table > thead {
+  display: none !important;
+}
+egw-app *[slot="filter"] et2-details:has(> .et2_customfield_list:only-child > tbody:empty) {
+  display: none;
+}
+egw-app *[slot="filter"] et2-details:has(> .et2_customfield_list:only-child:empty) {
+  display: none;
+}
+/* non-default application colors, are set server-side by Api\Framework::app_colors() in a style-tag in the header */
+body egw-app,
+:root egw-app {
+  --application-color: var(--default-color);
+}
+/*** END APPLICATION ***/
+/*** Popup styling ***/
+.popupMainDiv {
+  /* This would make things simpler for sizing, but causes problems with etemplate.resize() and dialogs with grids
+  height: 100%;
+   */
+  padding: 0 var(--sl-spacing-small);
+  /* Specific to override etemplate2 */
+}
+.popupMainDiv .dialogHeader,
+.popupMainDiv .dialogFooter,
+.popupMainDiv .dialogFooterToolbar {
+  --sl-panel-border-width: 2px;
+  --sl-panel-border-color: var(--sl-color-neutral-500);
+}
+.popupMainDiv .dialogHeader {
+  border-bottom: var(--sl-panel-border-width) solid var(--sl-panel-border-color);
+}
+.popupMainDiv table.et2_grid > tbody > tr.dialogFooterToolbar > td {
+  padding-top: var(--sl-spacing-small);
+  padding-bottom: var(--sl-spacing-small);
+}
+.popupMainDiv .dialogFooter,
+.popupMainDiv .dialogFooterToolbar {
+  border-collapse: separate;
+  border-top: var(--sl-panel-border-width) solid var(--sl-panel-border-color);
+}
+.popupMainDiv .dialogFooter td:first-child,
+.popupMainDiv .dialogFooterToolbar td:first-child {
+  padding-left: var(--sl-spacing-x-small);
+}
+.popupMainDiv .dialogFooter td:last-child,
+.popupMainDiv .dialogFooterToolbar td:last-child {
+  padding-right: var(--sl-spacing-x-small);
+}
+/*** End popup styling ***/
+/*** WIDGETS ***/
+/* This should mostly go away with webcomponents */
+/* Show something for undefined widget */
+*:not(:defined) {
+  background-size: contain;
+  background-image: url(../../node_modules/bootstrap-icons/icons/question-circle.svg);
+}
+lt-card.lt-card,
+lt-div,
+lt-card.lt-card *,
+lt-div * {
+  background-image: none !important;
+  background-size: initial !important;
+}
+#popupMainDiv lt-mirror[style*="display: none;"] {
+  display: none !important;
+}
+/* Get nextmatch sizing more nicely without messing with dynheight */
+div.et2_nextmatch {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+div.et2_nextmatch > div:not(:first-child) {
+  flex: 1 1 100%;
+  max-height: 100%;
+}
+div.et2_nextmatch th {
+  font-weight: normal;
+}
+div.et2_nextmatch .nextmatch_lettersearch {
+  background-color: var(--sl-color-neutral-100);
+  table-layout: fixed;
+  border-bottom: 1px solid var(--sl-color-neutral-400);
+}
+div.et2_nextmatch .nextmatch_lettersearch td {
+  cursor: pointer;
+  text-align: center;
+}
+div.et2_nextmatch .nextmatch_lettersearch td:last-of-type {
+  border-right: none;
+}
+div.et2_nextmatch .nextmatch_lettersearch td.lettersearch_active {
+  font-weight: bold;
+}
+div.et2_nextmatch .egwGridView_outer {
+  border-collapse: collapse;
+  width: 100%;
+}
+@media print {
+  div.et2_nextmatch .egwGridView_outer {
+    height: auto !important;
+  }
+}
+div.et2_nextmatch .egwGridView_outer thead > tr {
+  background-color: var(--sl-color-neutral-100);
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th {
+  border-right: var(--sl-panel-border-width) solid var(--sl-color-neutral-400);
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th div.innerContainer {
+  display: flex;
+  align-items: center;
+  padding-left: var(--sl-spacing-2x-small);
+  min-height: 2em;
+  max-height: 6.5em;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th div.innerContainer et2-vbox {
+  width: 100%;
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th div.innerContainer et2-vbox span:not(.no_ellipsis) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th div.innerContainer et2-vbox > span:only-child,
+div.et2_nextmatch .egwGridView_outer thead > tr th div.innerContainer et2-vbox > et2-description:only-child > span[part="content"] {
+  white-space: normal;
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th .ellipsis* {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+div.et2_nextmatch .egwGridView_outer thead > tr th.optcol span.selectcols {
+  height: 9px;
+  padding: 4px 14px 0 2px;
+  margin-top: 4px;
+  background-image: url(../../api/templates/default/images/selectcols.svg);
+  background-repeat: no-repeat;
+  background-size: 10px 10px;
+  display: inline-block;
+  background-position: top;
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+@media print {
+  div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea {
+    height: auto !important;
+    padding-bottom: 10em;
+  }
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea table {
+  border-collapse: collapse;
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea table tr.selected {
+  background-color: var(--highlight-background-color) !important;
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea table tr.selected.focused {
+  background-color: hsl(from var(--selection-color) h s l / 0.7) !important;
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea table.egwGridView_grid {
+  /* Visually hidden accessible header */
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea table.egwGridView_grid thead {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+div.et2_nextmatch .egwGridView_outer .egwGridView_scrollarea table.egwGridView_grid > tbody > tr {
+  border-bottom: var(--sl-panel-border-width) solid var(--sl-color-neutral-200);
+}
+/* Special styling for widgets in main-header, dialog header */
+[slot="main-header"],
+et2-dialog > [slot="label"] {
+  /* Only target the parts, or nested widgets will look weird */
+  /* Anything changed here needs to be reset for et2-toolbar [slot=list] below */
+  --sl-input-background-color: transparent;
+  --sl-input-background-color-hover: transparent;
+  --sl-input-background-color-focus: transparent;
+  --sl-input-color: var(--application-header-text-color);
+  --input-text-color: var(--application-header-text-color);
+  --sl-input-icon-color: var(--application-header-text-color);
+  --sl-input-color-hover: var(--application-header-text-color);
+  --sl-input-placeholder-color: var(--application-header-text-color);
+  --focus-background-color: hsla(from var(--application-header-text-color) h s l / 0.18);
+  color: var(--application-header-text-color);
+  /****
+INPUT FIELDS GET SOME BACKGROUND WHEN FOCUSED
+ ****/
+  /*HOVER effect on all clickable elements in the main-header*/
+  /*we also want to style the clickable elements in the whole header in the same way*/
+  /*END HOVER*/
+  /****
+  *
+  * Make Elements in the main-header waste less space if possible
+  *
+   ****/
+  /* Don't let search grow */
+}
+[slot="main-header"] ::part(listbox),
+et2-dialog > [slot="label"] ::part(listbox) {
+  --sl-input-background-color: var(--sl-color-neutral-0);
+}
+[slot="main-header"] input::placeholder,
+et2-dialog > [slot="label"] input::placeholder {
+  color: black;
+}
+[slot="main-header"] et2-vfs-upload .et2_label,
+et2-dialog > [slot="label"] et2-vfs-upload .et2_label,
+[slot="main-header"] et2-file .et2_label,
+et2-dialog > [slot="label"] et2-file .et2_label {
+  color: var(--application-header-text-color);
+}
+[slot="main-header"] et2-vfs-upload::part(button),
+et2-dialog > [slot="label"] et2-vfs-upload::part(button),
+[slot="main-header"] et2-file::part(button),
+et2-dialog > [slot="label"] et2-file::part(button) {
+  --sl-input-border-color-hover: transparent;
+}
+[slot="main-header"] et2-vfs-upload::part(list),
+et2-dialog > [slot="label"] et2-vfs-upload::part(list),
+[slot="main-header"] et2-file::part(list),
+et2-dialog > [slot="label"] et2-file::part(list) {
+  --sl-input-color-hover: var(--sl-color-primary-700);
+}
+[slot="main-header"] *::part(base),
+et2-dialog > [slot="label"] *::part(base),
+[slot="main-header"] *::part(button__base),
+et2-dialog > [slot="label"] *::part(button__base),
+[slot="main-header"] ::part(control),
+et2-dialog > [slot="label"] ::part(control) {
+  color: var(--application-header-text-color);
+  background-color: transparent;
+}
+[slot="main-header"] et2-switch-icon::part(control),
+et2-dialog > [slot="label"] et2-switch-icon::part(control) {
+  font-size: var(--sl-font-size-x-large, 20px);
+}
+[slot="main-header"] .et2-input-widget:focus-within,
+et2-dialog > [slot="label"] .et2-input-widget:focus-within {
+  --sl-input-background-color: var(--focus-background-color);
+  --sl-input-background-color-focus: var(--focus-background-color);
+  --sl-input-border-color: var(--sl-input-border-color-hover);
+}
+[slot="main-header"] .et2-input-widget:focus-within::part(input),
+et2-dialog > [slot="label"] .et2-input-widget:focus-within::part(input) {
+  background-color: var(--focus-background-color);
+}
+[slot="main-header"] .et2-input-widget,
+et2-dialog > [slot="label"] .et2-input-widget {
+  --sl-input-border-color-hover: var(--application-header-text-color);
+}
+[slot="main-header"] .et2-input-widget.et2-textbox-widget,
+et2-dialog > [slot="label"] .et2-input-widget.et2-textbox-widget,
+[slot="main-header"] .et2-input-widget.et2-select-widget,
+et2-dialog > [slot="label"] .et2-input-widget.et2-select-widget {
+  --sl-input-border-color: var(--sl-color-neutral-400);
+  padding-inline: var(--sl-spacing-2x-small);
+}
+[slot="main-header"] et2-tree-dropdown,
+et2-dialog > [slot="label"] et2-tree-dropdown {
+  padding-inline: var(--sl-spacing-2x-small);
+}
+[slot="main-header"] et2-tree-dropdown::part(control),
+et2-dialog > [slot="label"] et2-tree-dropdown::part(control) {
+  --sl-input-border-color: var(--sl-color-neutral-400);
+}
+[slot="main-header"] .et2_clickable,
+et2-dialog > [slot="label"] .et2_clickable,
+[slot="main-header"] et2-image,
+et2-dialog > [slot="label"] et2-image,
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add),
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add) {
+  --sl-input-border-color: transparent;
+  --indicator-color: var(--sl-color-neutral-0);
+  --sl-input-background-color: transparent;
+}
+[slot="main-header"] .et2_clickable::part(input):autofill,
+et2-dialog > [slot="label"] .et2_clickable::part(input):autofill,
+[slot="main-header"] et2-image::part(input):autofill,
+et2-dialog > [slot="label"] et2-image::part(input):autofill,
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(input):autofill,
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(input):autofill,
+[slot="main-header"] .et2_clickable::part(input):-webkit-autofill,
+et2-dialog > [slot="label"] .et2_clickable::part(input):-webkit-autofill,
+[slot="main-header"] et2-image::part(input):-webkit-autofill,
+et2-dialog > [slot="label"] et2-image::part(input):-webkit-autofill,
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(input):-webkit-autofill,
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(input):-webkit-autofill {
+  /* Chrome doesn't let us style autofill background directly */
+  transition: background-color 50000s ease-in-out 0s;
+  /* Long transition to hide the default color change */
+  -webkit-text-fill-color: var(--application-header-text-color);
+  -webkit-box-shadow: 0 0 0 50px var(--sl-input-background-color) inset;
+  /* Box shadow hides the default background color */
+}
+[slot="main-header"] .et2_clickable[label]::part(label),
+et2-dialog > [slot="label"] .et2_clickable[label]::part(label),
+[slot="main-header"] et2-image[label]::part(label),
+et2-dialog > [slot="label"] et2-image[label]::part(label),
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)[label]::part(label),
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)[label]::part(label) {
+  padding-inline: var(--sl-spacing-x-small);
+}
+[slot="main-header"] .et2_clickable::part(control),
+et2-dialog > [slot="label"] .et2_clickable::part(control),
+[slot="main-header"] et2-image::part(control),
+et2-dialog > [slot="label"] et2-image::part(control),
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(control),
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(control) {
+  --indicator-color: var(--application-header-text-color);
+  --sl-input-background-color: transparent;
+  --image-filter: brightness(0) invert(1);
+  --image-filter-off: brightness(0) invert(1) opacity(0.5);
+}
+[slot="main-header"] .et2_clickable::part(base),
+et2-dialog > [slot="label"] .et2_clickable::part(base),
+[slot="main-header"] et2-image::part(base),
+et2-dialog > [slot="label"] et2-image::part(base),
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(base),
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add)::part(base) {
+  border: solid var(--sl-input-border-width) var(--sl-input-border-color);
+}
+[slot="main-header"] .et2_clickable:hover::part(base),
+et2-dialog > [slot="label"] .et2_clickable:hover::part(base),
+[slot="main-header"] et2-image:hover::part(base),
+et2-dialog > [slot="label"] et2-image:hover::part(base),
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add):hover::part(base),
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add):hover::part(base),
+[slot="main-header"] .et2_clickable:hover::part(control),
+et2-dialog > [slot="label"] .et2_clickable:hover::part(control),
+[slot="main-header"] et2-image:hover::part(control),
+et2-dialog > [slot="label"] et2-image:hover::part(control),
+[slot="main-header"] .et2-input-widget:not(et2-toolbar):not(et2-link-add):hover::part(control),
+et2-dialog > [slot="label"] .et2-input-widget:not(et2-toolbar):not(et2-link-add):hover::part(control) {
+  border-color: var(--sl-input-border-color-hover);
+}
+[slot="main-header"] et2-link-add.et2-input-widget,
+et2-dialog > [slot="label"] et2-link-add.et2-input-widget {
+  --sl-input-border-color: var(--sl-color-neutral-400);
+}
+[slot="main-header"] et2-link-add.et2-input-widget::part(listbox),
+et2-dialog > [slot="label"] et2-link-add.et2-input-widget::part(listbox) {
+  background: var(--sl-color-neutral-0);
+}
+[slot="main-header"] et2-switch-icon,
+et2-dialog > [slot="label"] et2-switch-icon {
+  border: solid var(--sl-input-border-width) var(--sl-input-border-color);
+  border-radius: var(--sl-input-border-radius-medium);
+}
+[slot="main-header"] et2-switch-icon:hover,
+et2-dialog > [slot="label"] et2-switch-icon:hover {
+  border-color: var(--sl-input-border-color-hover) !important;
+}
+[slot="main-header"] et2-button-toggle::part(control),
+et2-dialog > [slot="label"] et2-button-toggle::part(control) {
+  border: solid var(--sl-input-border-width) var(--sl-input-border-color);
+  border-radius: var(--sl-input-border-radius-medium);
+}
+[slot="main-header"] et2-toolbar *,
+et2-dialog > [slot="label"] et2-toolbar * {
+  flex-grow: 0;
+}
+[slot="main-header"] .et2-select-widget,
+et2-dialog > [slot="label"] .et2-select-widget {
+  flex-grow: 0;
+}
+[slot="main-header"] .et2-select-widget::part(form-control),
+et2-dialog > [slot="label"] .et2-select-widget::part(form-control) {
+  width: fit-content;
+}
+[slot="main-header"] [id$="api-search-button"],
+et2-dialog > [slot="label"] [id$="api-search-button"] {
+  flex: 0 0 min-content;
+}
+et2-toolbar[slot="main-header"],
+[slot="main-header"] et2-toolbar,
+et2-dialog > et2-toolbar[slot="label"],
+et2-dialog > [slot="label"] et2-toolbar {
+  flex: 1 1 auto;
+  /* Change colors of things in list back */
+}
+et2-toolbar[slot="main-header"] sl-button-group,
+[slot="main-header"] et2-toolbar sl-button-group,
+et2-dialog > et2-toolbar[slot="label"] sl-button-group,
+et2-dialog > [slot="label"] et2-toolbar sl-button-group {
+  background: none;
+}
+et2-toolbar[slot="main-header"] et2-dropdown-button ::part(base),
+[slot="main-header"] et2-toolbar et2-dropdown-button ::part(base),
+et2-dialog > et2-toolbar[slot="label"] et2-dropdown-button ::part(base),
+et2-dialog > [slot="label"] et2-toolbar et2-dropdown-button ::part(base) {
+  background-color: transparent;
+  color: currentColor;
+}
+et2-toolbar[slot="main-header"] et2-switch-icon,
+[slot="main-header"] et2-toolbar et2-switch-icon,
+et2-dialog > et2-toolbar[slot="label"] et2-switch-icon,
+et2-dialog > [slot="label"] et2-toolbar et2-switch-icon {
+  padding-inline: var(--sl-spacing-small);
+}
+et2-toolbar[slot="main-header"] ::part(list),
+[slot="main-header"] et2-toolbar ::part(list),
+et2-dialog > et2-toolbar[slot="label"] ::part(list),
+et2-dialog > [slot="label"] et2-toolbar ::part(list),
+et2-toolbar[slot="main-header"] [slot="list"],
+[slot="main-header"] et2-toolbar [slot="list"],
+et2-dialog > et2-toolbar[slot="label"] [slot="list"],
+et2-dialog > [slot="label"] et2-toolbar [slot="list"] {
+  color: var(--sl-color-neutral-700);
+}
+et2-toolbar[slot="main-header"] ::part(list) et2-button::part(base),
+[slot="main-header"] et2-toolbar ::part(list) et2-button::part(base),
+et2-dialog > et2-toolbar[slot="label"] ::part(list) et2-button::part(base),
+et2-dialog > [slot="label"] et2-toolbar ::part(list) et2-button::part(base),
+et2-toolbar[slot="main-header"] [slot="list"] et2-button::part(base),
+[slot="main-header"] et2-toolbar [slot="list"] et2-button::part(base),
+et2-dialog > et2-toolbar[slot="label"] [slot="list"] et2-button::part(base),
+et2-dialog > [slot="label"] et2-toolbar [slot="list"] et2-button::part(base) {
+  border: solid var(--sl-input-border-width) var(--sl-input-border-color);
+  color: var(--sl-color-neutral-700);
+}
+et2-toolbar[slot="main-header"] ::part(list) et2-button:hover::part(base),
+[slot="main-header"] et2-toolbar ::part(list) et2-button:hover::part(base),
+et2-dialog > et2-toolbar[slot="label"] ::part(list) et2-button:hover::part(base),
+et2-dialog > [slot="label"] et2-toolbar ::part(list) et2-button:hover::part(base),
+et2-toolbar[slot="main-header"] [slot="list"] et2-button:hover::part(base),
+[slot="main-header"] et2-toolbar [slot="list"] et2-button:hover::part(base),
+et2-dialog > et2-toolbar[slot="label"] [slot="list"] et2-button:hover::part(base),
+et2-dialog > [slot="label"] et2-toolbar [slot="list"] et2-button:hover::part(base) {
+  color: var(--sl-color-neutral-700);
+  border-color: var(--sl-input-border-color);
+}
+et2-toolbar[slot="main-header"] [slot="list"],
+[slot="main-header"] et2-toolbar [slot="list"],
+et2-dialog > et2-toolbar[slot="label"] [slot="list"],
+et2-dialog > [slot="label"] et2-toolbar [slot="list"] {
+  color: var(--sl-color-neutral-700);
+  --indicator-color: var(--sl-color-neutral-700);
+  --sl-input-color: var(--sl-color-neutral-700);
+  --sl-input-color-hover: var(--sl-color-primary-800);
+  --sl-input-placeholder-color: var(--sl-color-neutral-700);
+}
+et2-toolbar[slot="main-header"] [slot="list"] ::part(base),
+[slot="main-header"] et2-toolbar [slot="list"] ::part(base),
+et2-dialog > et2-toolbar[slot="label"] [slot="list"] ::part(base),
+et2-dialog > [slot="label"] et2-toolbar [slot="list"] ::part(base),
+et2-toolbar[slot="main-header"] [slot="list"]::part(base),
+[slot="main-header"] et2-toolbar [slot="list"]::part(base),
+et2-dialog > et2-toolbar[slot="label"] [slot="list"]::part(base),
+et2-dialog > [slot="label"] et2-toolbar [slot="list"]::part(base),
+et2-toolbar[slot="main-header"] [slot="list"]::part(control),
+[slot="main-header"] et2-toolbar [slot="list"]::part(control),
+et2-dialog > et2-toolbar[slot="label"] [slot="list"]::part(control),
+et2-dialog > [slot="label"] et2-toolbar [slot="list"]::part(control) {
+  color: var(--sl-color-neutral-700);
+  --sl-input-color: var(--sl-color-neutral-700);
+  --indicator-color: var(--sl-color-neutral-700);
+  --image-filter: none;
+  --image-filter-off: none;
+}
+et2-toolbar[slot="main-header"] [slot="list"] :hover::part(base),
+[slot="main-header"] et2-toolbar [slot="list"] :hover::part(base),
+et2-dialog > et2-toolbar[slot="label"] [slot="list"] :hover::part(base),
+et2-dialog > [slot="label"] et2-toolbar [slot="list"] :hover::part(base) {
+  border-color: var(--sl-input-border-color);
+}
+et2-toolbar[slot="main-header"]::part(list),
+[slot="main-header"] et2-toolbar::part(list) {
+  --sl-input-color-hover: var(--sl-color-primary-700);
+}
+/*Special styling for flatpickr widget*/
+.flatpickr-calendar .flatpickr-months .flatpickr-current-month {
+  display: flex;
+  height: auto;
+}
+.flatpickr-calendar .flatpickr-months .flatpickr-current-month .flatpickr-monthDropdown-months {
+  flex: 1 1 5ch;
+  max-width: 13ch;
+}
+.flatpickr-calendar .flatpickr-months .flatpickr-current-month .numInputWrapper {
+  flex: 0 0 6ch;
+}
+.flatpickr-calendar .flatpickr-months .flatpickr-current-month .numInputWrapper .numInput {
+  padding: 0;
+}
+/* Blueimp gallery */
+.blueimp-gallery:not(.blueimp-gallery-display) {
+  display: none;
+}
+/*** END WIDGETS ***/
+html:not(.desktop) html * {
+  touch-action: auto;
+  -webkit-overflow-scrolling: touch;
+}
+html:not(.desktop) :root,
+html:not(.desktop) body {
+  /* Stop pull-to-refresh on chrome*/
+  overflow-y: hidden;
+  /* copied from previous framework */
+}
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer,
+html:not(.desktop) body egw-framework#egw_fw_basecontainer {
+  --left-side-width: 0px !important;
+  /* Hide some parts */
+}
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer::part(open-applications),
+html:not(.desktop) body egw-framework#egw_fw_basecontainer::part(open-applications),
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer::part(status),
+html:not(.desktop) body egw-framework#egw_fw_basecontainer::part(status),
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer::part(divider),
+html:not(.desktop) body egw-framework#egw_fw_basecontainer::part(divider) {
+  display: none;
+}
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer.egw_fw--left-side-collapsed::part(header),
+html:not(.desktop) body egw-framework#egw_fw_basecontainer.egw_fw--left-side-collapsed::part(header) {
+  display: none;
+}
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer::part(main),
+html:not(.desktop) body egw-framework#egw_fw_basecontainer::part(main) {
+  overflow-x: hidden;
+}
+html:not(.desktop) :root egw-framework#egw_fw_basecontainer::part(status-split),
+html:not(.desktop) body egw-framework#egw_fw_basecontainer::part(status-split) {
+  --max: 0;
+}
+html:not(.desktop) :root button[id*="save"]:hover,
+html:not(.desktop) body button[id*="save"]:hover,
+html:not(.desktop) :root button[id*="apply"]:hover,
+html:not(.desktop) body button[id*="apply"]:hover,
+html:not(.desktop) :root button[id*="copy"]:hover,
+html:not(.desktop) body button[id*="copy"]:hover,
+html:not(.desktop) :root button[id*="edit_button[edit]"]:hover,
+html:not(.desktop) body button[id*="edit_button[edit]"]:hover,
+html:not(.desktop) :root button.et2_button:hover,
+html:not(.desktop) body button.et2_button:hover {
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+}
+html:not(.desktop) :root et2-dialog,
+html:not(.desktop) body et2-dialog {
+  --width: 100%;
+  /* Old way of adding stuff.  Buttons should be slotted into header-actions, anything else into label */
+}
+html:not(.desktop) :root et2-dialog .egw-popup,
+html:not(.desktop) body et2-dialog .egw-popup {
+  display: block;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  overflow: auto;
+}
+html:not(.desktop) :root et2-dialog::part(base),
+html:not(.desktop) body et2-dialog::part(base) {
+  z-index: calc(var(--sl-z-index-dialog) - 1);
+}
+html:not(.desktop) :root et2-dialog::part(panel),
+html:not(.desktop) body et2-dialog::part(panel) {
+  /* allow dialog to be full screen */
+  max-width: 100%;
+  max-height: 100%;
+  /* require dialog to be full screen */
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 0;
+}
+html:not(.desktop) :root et2-dialog::part(header),
+html:not(.desktop) body et2-dialog::part(header) {
+  /* Set header size, color & background */
+  color: var(--application-header-text-color, var(--sl-color-neutral-100));
+  background: var(--template-custom-color, var(--application-color, var(--sl-color-primary-500)));
+  height: var(--sl-spacing-3x-large);
+  padding: 0;
+  border-radius: 0 !important;
+  flex-direction: row-reverse;
+}
+html:not(.desktop) :root et2-dialog::part(title),
+html:not(.desktop) body et2-dialog::part(title) {
+  font-size: var(--sl-font-size-x-large);
+  padding: 0;
+  display: flex;
+  align-items: center;
+  /* Needs something so flex will work right */
+  min-width: 5em;
+}
+html:not(.desktop) :root et2-dialog::part(header-actions),
+html:not(.desktop) body et2-dialog::part(header-actions) {
+  flex-direction: row-reverse;
+  font-size: var(--sl-font-size-2x-large);
+  align-content: center;
+}
+html:not(.desktop) :root et2-dialog::part(close-button),
+html:not(.desktop) body et2-dialog::part(close-button) {
+  color: var(--application-header-text-color, var(--sl-color-neutral-100));
+  font-size: var(--sl-font-size-2x-large);
+}
+html:not(.desktop) :root et2-dialog::part(footer),
+html:not(.desktop) body et2-dialog::part(footer) {
+  order: 0;
+  /*box-shadow: 0px 4px 5px 2px silver;*/
+  width: 100%;
+  margin-top: 0px;
+  background: var(--sl-color-primary-700);
+  color: var(--application-header-text-color, var(--sl-color-neutral-100));
+  /* Allow buttons to wrap */
+  flex-wrap: wrap;
+}
+html:not(.desktop) :root et2-dialog .dialogHeadbar:empty,
+html:not(.desktop) body et2-dialog .dialogHeadbar:empty {
+  display: none;
+}
+html:not(.desktop) :root et2-dialog .dialogHeadbar:not(:empty),
+html:not(.desktop) body et2-dialog .dialogHeadbar:not(:empty) {
+  color: var(--application-header-text-color, var(--sl-color-neutral-100));
+  font-size: var(--sl-font-size-x-large);
+  position: fixed;
+  height: calc(var(--sl-spacing-3x-large) - 1px);
+  top: 1px;
+  left: 5.5em;
+  right: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+html:not(.desktop) :root et2-dialog .dialogHeadbar:not(:empty) .entry_id,
+html:not(.desktop) body et2-dialog .dialogHeadbar:not(:empty) .entry_id {
+  position: absolute;
+  right: var(--sl-spacing-medium);
+  font-weight: var(--sl-font-weight-bold);
+}
+html:not(.desktop) :root et2-dialog .dialogHeadbar:not(:empty) ::part(base),
+html:not(.desktop) body et2-dialog .dialogHeadbar:not(:empty) ::part(base) {
+  box-shadow: none !important;
+  background-color: transparent;
+  --sl-input-border-color: transparent;
+}
+html:not(.desktop) :root et2-dialog et2-hbox[slot="label"],
+html:not(.desktop) body et2-dialog et2-hbox[slot="label"],
+html:not(.desktop) :root et2-dialog et2-box[slot="label"],
+html:not(.desktop) body et2-dialog et2-box[slot="label"],
+html:not(.desktop) :root et2-dialog et2-hbox[slot="header-actions"],
+html:not(.desktop) body et2-dialog et2-hbox[slot="header-actions"],
+html:not(.desktop) :root et2-dialog eg2-box[slot="header-actions"],
+html:not(.desktop) body et2-dialog eg2-box[slot="header-actions"] {
+  flex: 1 1 min-content;
+}
+html:not(.desktop) :root et2-dialog et2-hbox[slot="label"]::part(base),
+html:not(.desktop) body et2-dialog et2-hbox[slot="label"]::part(base),
+html:not(.desktop) :root et2-dialog et2-box[slot="label"]::part(base),
+html:not(.desktop) body et2-dialog et2-box[slot="label"]::part(base),
+html:not(.desktop) :root et2-dialog et2-hbox[slot="header-actions"]::part(base),
+html:not(.desktop) body et2-dialog et2-hbox[slot="header-actions"]::part(base),
+html:not(.desktop) :root et2-dialog eg2-box[slot="header-actions"]::part(base),
+html:not(.desktop) body et2-dialog eg2-box[slot="header-actions"]::part(base) {
+  align-items: center;
+}
+html:not(.desktop) :root et2-dialog span[slot="label"],
+html:not(.desktop) body et2-dialog span[slot="label"] {
+  flex-shrink: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-inline-end: var(--sl-spacing-small);
+}
+html:not(.desktop) :root et2-dialog et2-number[slot="label"],
+html:not(.desktop) body et2-dialog et2-number[slot="label"] {
+  display: inline-flex;
+}
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"]:has(et2-image),
+html:not(.desktop) body et2-dialog et2-button[slot="footer"]:has(et2-image) {
+  /* Fixed size on footer buttons */
+  width: 50px;
+  height: 50px;
+}
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"] et2-image,
+html:not(.desktop) body et2-dialog et2-button[slot="footer"] et2-image {
+  max-width: initial;
+  left: 0;
+}
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"] et2-image span,
+html:not(.desktop) body et2-dialog et2-button[slot="footer"] et2-image span {
+  padding-left: 20px;
+}
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"][id*="cancel"],
+html:not(.desktop) body et2-dialog et2-button[slot="footer"][id*="cancel"] {
+  /* Hide cancel button, it will look like a duplicated bug so close to dialog close button */
+  display: none;
+}
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"]:has(et2-image)::part(base),
+html:not(.desktop) body et2-dialog et2-button[slot="footer"]:has(et2-image)::part(base),
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"]:has(et2-image)::part(base):not(:hover),
+html:not(.desktop) body et2-dialog et2-button[slot="footer"]:has(et2-image)::part(base):not(:hover),
+html:not(.desktop) :root et2-dialog et2-button[variant=default][slot="footer"]:has(et2-image)::part(base):not(:hover),
+html:not(.desktop) body et2-dialog et2-button[variant=default][slot="footer"]:has(et2-image)::part(base):not(:hover) {
+  /* Have an icon - Hide button style, just show image */
+  border: none;
+  background: transparent;
+  justify-content: center;
+  color: var(--sl-color-neutral-100);
+}
+html:not(.desktop) :root et2-dialog et2-button[slot="footer"]:has(et2-image)::part(label),
+html:not(.desktop) body et2-dialog et2-button[slot="footer"]:has(et2-image)::part(label) {
+  /* Visually hide labels but leave them there for accessibility */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  flex: 0 1 auto;
+}
+html:not(.desktop) :root et2-dialog #delete_popup,
+html:not(.desktop) body et2-dialog #delete_popup {
+  position: absolute;
+  z-index: 1000000;
+  display: block;
+}
+html:not(.desktop) :root et2-dialog #timer_dialog::part(header),
+html:not(.desktop) body et2-dialog #timer_dialog::part(header),
+html:not(.desktop) :root et2-dialog et2-dialog#timer_dialog::part(footer),
+html:not(.desktop) body et2-dialog et2-dialog#timer_dialog::part(footer) {
+  background-color: var(--timesheet-color);
+}
+html:not(.desktop) :root .et2_nextmatch,
+html:not(.desktop) body .et2_nextmatch {
+  /* If there's a filterbox, hide the header */
+}
+html:not(.desktop) :root .et2_nextmatch .nextmatch_sortheader,
+html:not(.desktop) body .et2_nextmatch .nextmatch_sortheader {
+  padding-right: 0px;
+  margin-right: 0px;
+}
+html:not(.desktop) :root .et2_nextmatch.et2-filterbox--loaded .nextmatch_header,
+html:not(.desktop) body .et2_nextmatch.et2-filterbox--loaded .nextmatch_header,
+html:not(.desktop) :root .et2_nextmatch.et2-filterbox--loaded .nm-mob-header,
+html:not(.desktop) body .et2_nextmatch.et2-filterbox--loaded .nm-mob-header,
+html:not(.desktop) :root .et2_nextmatch.et2-filterbox--loaded .nm_favorites_div,
+html:not(.desktop) body .et2_nextmatch.et2-filterbox--loaded .nm_favorites_div {
+  display: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nextmatch_header.nm_header_hide,
+html:not(.desktop) body .et2_nextmatch .nextmatch_header.nm_header_hide {
+  display: none !important;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer {
+  width: 100%;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer thead tr,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer thead tr {
+  visibility: hidden;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer .egwGridView_grid,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer .egwGridView_grid {
+  width: 100%;
+}
+html:not(.desktop) :root .et2_nextmatch .search.searchOn input,
+html:not(.desktop) body .et2_nextmatch .search.searchOn input {
+  border: none;
+  background: white;
+  outline: none;
+  position: absolute;
+  left: 110px;
+  width: 80%;
+  height: var(--sl-font-size-large);
+}
+html:not(.desktop) :root .et2_nextmatch .search.searchOn button[id$="search_button"],
+html:not(.desktop) body .et2_nextmatch .search.searchOn button[id$="search_button"] {
+  background-image: none !important;
+}
+html:not(.desktop) :root .et2_nextmatch .search.searchOn button[id$="search_button"]:after,
+html:not(.desktop) body .et2_nextmatch .search.searchOn button[id$="search_button"]:after {
+  content: "\2613";
+  font-weight: bold;
+  font-size: 18pt;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header {
+  background: var(--primary-color);
+  margin-top: 0;
+  padding-left: 60px;
+  position: relative;
+  height: 50px;
+  z-index: 1;
+  display: flex;
+  border-bottom: 1px solid transparent;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header et2-button-icon,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header et2-button-icon {
+  font-size: 2.3em;
+  color: var(--sl-color-neutral-0);
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button {
+  height: var(--sl-font-size-large);
+  width: var(--sl-font-size-large);
+  background-repeat: no-repeat;
+  font-size: large;
+  background-color: var(--primary-color);
+  border: none;
+  margin: 0;
+  color: white;
+  background-size: 18px 18px;
+  box-shadow: none;
+  outline: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.et2_searchbox,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.et2_searchbox {
+  display: inline-block;
+  width: 50px;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button.nm_toggle_header,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button.nm_toggle_header {
+  background-image: url(../../node_modules/bootstrap-icons/icons/list-task.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 50px;
+  height: 50px;
+  display: block;
+  color: var(--sl-color-neutral-0);
+  order: 9;
+  padding: 0 1em 0 1em;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button.nm_toggle_header:focus,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button.nm_toggle_header:focus {
+  outline: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button.nm_action_header,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button.nm_action_header {
+  background-image: url(../../node_modules/bootstrap-icons/icons/three-dots-vertical.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  border-left: 1px solid silver;
+  border: 0;
+  color: white;
+  width: 50px;
+  height: 50px;
+  display: block;
+  color: var(--sl-color-neutral-0);
+  order: 10;
+  padding: 0 1em 0 1em;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button.nm_action_header:focus,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button.nm_action_header:focus {
+  outline: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button.nm_action_header.back,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button.nm_action_header.back {
+  background-image: url(../../node_modules/bootstrap-icons/icons/x-lg.svg);
+  -webkit-filter: none !important;
+  background-color: white !important;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_delete_action,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_delete_action {
+  background-image: url(../../node_modules/bootstrap-icons/icons/trash3.svg);
+  color: var(--sl-color-neutral-0);
+  background-position: center;
+  background-repeat: no-repeat;
+  border-left: 1px solid silver;
+  border: 0;
+  color: black;
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  text-align: center;
+  display: none;
+  order: 7;
+  padding: 0 1em 0 1em;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div {
+  order: 8;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-left: 1px solid silver;
+  border: 0;
+  color: white;
+  height: 50px;
+  display: none;
+  float: right;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div:focus,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div:focus {
+  outline: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"],
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] {
+  top: 0 !important;
+  outline: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] .et2_dropdown button:first-child,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] .et2_dropdown button:first-child {
+  display: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] .et2_dropdown button:nth-child(2),
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] .et2_dropdown button:nth-child(2) {
+  background-position: center;
+  background-image: url(../../node_modules/bootstrap-icons/icons/star.svg) !important;
+  background-size: 24px 24px;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] .et2_dropdown button:nth-child(2) div:first-child,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] .et2_dropdown button:nth-child(2) div:first-child {
+  display: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites {
+  height: 250px;
+  width: 100%;
+  left: 0px !important;
+  box-shadow: 0px 4px 5px 2px silver;
+  border: 1px solid silver;
+  overflow-y: auto !important;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item[data-id="blank"]:before,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item[data-id="blank"]:before {
+  content: '';
+  background-image: url(../../node_modules/bootstrap-icons/icons/trash3.svg);
+  background-size: 12px;
+  background-repeat: no-repeat;
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  margin-left: 4px;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item:not([data-id="add"]):not([data-id="blank"]):before,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item:not([data-id="add"]):not([data-id="blank"]):before {
+  content: '';
+  background-image: url(../../node_modules/bootstrap-icons/icons/star.svg);
+  background-size: 12px;
+  background-repeat: no-repeat;
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  margin-left: 4px;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  border-bottom: 1px solid silver;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item a,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item a {
+  width: 100%;
+  line-height: 30px;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item a input,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item a input {
+  display: none;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item a div.ui-icon-trash,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_favorites_div div[name="favorite"] ul.favorites li.ui-menu-item a div.ui-icon-trash {
+  display: block;
+  padding-right: 8px;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header button.nm_toggle_header_on,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header button.nm_toggle_header_on {
+  background-image: url(../../node_modules/bootstrap-icons/icons/x-lg.svg);
+  -webkit-filter: none !important;
+  background-color: white !important;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header et2-searchbox,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header et2-searchbox {
+  order: -1;
+  width: -webkit-fill-available;
+}
+html:not(.desktop) :root .et2_nextmatch .nm-mob-header div.nm_appname_header,
+html:not(.desktop) body .et2_nextmatch .nm-mob-header div.nm_appname_header {
+  width: 100%;
+  display: none;
+  position: absolute;
+  top: 0;
+  height: 50px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  color: white;
+  font-size: 14pt;
+  font-weight: bold;
+  opacity: 0.2;
+  text-align: center;
+  padding-top: 13px;
+  z-index: -1;
+}
+html:not(.desktop) :root .et2_nextmatch .header_row_right,
+html:not(.desktop) body .et2_nextmatch .header_row_right {
+  height: var(--sl-font-size-large);
+  width: 100%;
+  padding: 0;
+}
+html:not(.desktop) :root .et2_nextmatch .header_row_right div[id$=favorite_wrapper],
+html:not(.desktop) body .et2_nextmatch .header_row_right div[id$=favorite_wrapper] {
+  margin: 0;
+  top: 0 !important;
+  height: var(--sl-font-size-large);
+}
+html:not(.desktop) :root .et2_nextmatch .header_row_right *,
+html:not(.desktop) body .et2_nextmatch .header_row_right * {
+  float: left;
+  max-width: 100% !important;
+}
+html:not(.desktop) :root .et2_nextmatch .header_row_right .et2_dropdown button,
+html:not(.desktop) body .et2_nextmatch .header_row_right .et2_dropdown button {
+  height: var(--sl-font-size-large);
+  width: var(--sl-font-size-large);
+}
+html:not(.desktop) :root .et2_nextmatch .header_count,
+html:not(.desktop) body .et2_nextmatch .header_count {
+  margin: 0;
+  height: var(--sl-font-size-large);
+  font-size: var(--sl-font-size-large);
+  margin-top: -3px;
+  margin-right: 0px;
+  float: right;
+  border: none;
+  border-radius: 0;
+}
+html:not(.desktop) :root .et2_nextmatch .header_count span,
+html:not(.desktop) body .et2_nextmatch .header_count span {
+  font-size: var(--sl-font-size-large);
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid {
+  width: 100%;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tr div.h2_hbox,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tr div.h2_hbox {
+  padding-bottom: 4px;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr.focused,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr.focused {
+  background-image: none;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]),
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) {
+  background: #b0bfd8 !important;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) *,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) * {
+  color: white !important;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) td:last-child,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) td:last-child {
+  position: relative;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) td:last-child:before,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr.selected:not([class*="tile"]) td:last-child:before {
+  content: " ";
+  position: absolute;
+  background: #b0bfd8;
+  right: 0px;
+  bottom: 0px;
+  top: 0px;
+  color: white;
+  background-image: url(../../node_modules/bootstrap-icons/icons/check-lg.svg);
+  background-repeat: no-repeat;
+  height: auto;
+  background-size: 20px;
+  background-position: center;
+  height: 99%;
+  width: 99%;
+  z-index: 1;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr:hover,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr:hover {
+  background: transparent;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td {
+  padding: 10px 0px 10px 0px;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td .et2_label,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td .et2_label,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td .et2_button,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td .et2_button,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td .et2_link,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td .et2_link,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td .et2_textbox,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td .et2_textbox,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td .et2_textbox_ro,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td .et2_textbox_ro,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td .et2_email,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td .et2_email,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td img,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td img {
+  padding: 8px 0px 0px 0px;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td time.et2_label,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td time.et2_label,
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td span.mobile_cat_col,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td span.mobile_cat_col {
+  padding: 0;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr td div.et2_progress,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr td div.et2_progress {
+  margin: 0;
+}
+html:not(.desktop) :root .et2_nextmatch table.egwGridView_grid tbody tr.swipe,
+html:not(.desktop) body .et2_nextmatch table.egwGridView_grid tbody tr.swipe {
+  background-color: #ffc200;
+  border: none;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer {
+  width: 100%;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer thead,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer thead {
+  max-height: 1px;
+  display: none;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer thead tr th,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer thead tr th {
+  font-size: large;
+}
+html:not(.desktop) :root .et2_nextmatch .egwGridView_outer td img,
+html:not(.desktop) body .et2_nextmatch .egwGridView_outer td img {
+  border: none;
+}
+html:not(.desktop) :root .et2_details .et2_details_toggle:after,
+html:not(.desktop) body .et2_details .et2_details_toggle:after {
+  width: 30px;
+  height: 30px;
+  font-size: 18pt;
+  text-align: center;
+  padding: 9px;
+}
+html:not(.desktop) et2-button-icon.plus_button {
+  display: flex;
+  position: fixed !important;
+  right: 15px;
+  bottom: 15px;
+  font-size: 45px;
+  line-height: 45px;
+  border-radius: var(--sl-border-radius-circle);
+  z-index: 100;
+  background-color: var(--template-custom-color, var(--application-color, var(--primary-color, var(--sl-color-primary-500))));
+  border: none;
+  margin: 0;
+  padding: 0;
+  color: var(--sl-color-neutral-0);
+}
+html:not(.desktop) et2-button-icon.plus_button:hover,
+html:not(.desktop) et2-button-icon.plus_button:active {
+  background-color: #0c5da5;
+}
+html:not(.desktop) .kdots-glassy [slot='label']::part(base),
+html:not(.desktop) .kdots-glassy [slot='label'] *::part(base),
+html:not(.desktop) .kdots-glassy [slot='label'] *::part(input-control),
+html:not(.desktop) .kdots-glassy [slot='label'] *::part(combobox),
+html:not(.desktop) .kdots-glassy [slot='label'] *::part(button__base) {
+  box-shadow: none !important;
+}
+html:not(.desktop) .egw-popup [slot='label'] et2-dropdown-button {
+  --sl-spacing-large: 0;
+  --sl-input-border-color: transparent;
+}
+html:not(.desktop) et2-button-icon.plus_button {
+  display: flex;
+  position: fixed !important;
+  right: 15px;
+  bottom: 15px;
+  font-size: 45px;
+  line-height: 45px;
+  border-radius: var(--sl-border-radius-circle);
+  z-index: 100;
+  background-color: var(--template-custom-color, var(--application-color, var(--primary-color, var(--sl-color-primary-500))));
+  border: none;
+  margin: 0;
+  padding: 0;
+  color: var(--sl-color-neutral-0);
+}
+html:not(.desktop) et2-button-icon.plus_button:hover,
+html:not(.desktop) et2-button-icon.plus_button:active {
+  background-color: #0c5da5;
+}
+/**
+ * These are utility classes used throughout egroupware, but aren't in etemplate.css
+ * Most of this kind of thing will probably migrate from etemplate.css into here as webcomponents take over widget styles
+ */
+/*
+	Printing
+*/
+@media screen {
+  .onlyPrint {
+    display: none !important;
+  }
+}
+@media print {
+  .noPrint {
+    display: none !important;
+  }
+  body {
+    height: auto;
+  }
+}
+/**
+ * allow to use Api\Framework::bodyClass('scrollVertical'); to enable scrolling of body
+ */
+body.scrollVertical {
+  overflow-y: auto;
+}
+/** Show / hide content based on mobile / screen size **/
+.onlyMobile {
+  display: none;
+}
+@media (max-width: 799px) {
+  .noMobile {
+    display: none;
+  }
+  .onlyMobile {
+    display: initial;
+  }
+}
+/** Theme customisations **/
+/* imported here to make fast light/dark transitions */
+:root,
+:host,
+html,
+.sl-theme-light {
+  /*
+  color token generator using #4177a2
+  https://codepen.io/claviska/full/QWveRgL
+
+
+   */
+  --sl-color-primary-50: hsl(204, 33%, 98%);
+  /* rgb(248 250 251) */
+  --sl-color-primary-100: hsl(208, 28%, 93%);
+  /* rgb(230 237 243) */
+  --sl-color-primary-200: hsl(208, 31%, 87%);
+  /* rgb(211 224 234) */
+  --sl-color-primary-300: hsl(209, 33%, 81%);
+  /* rgb(191 209 224) */
+  --sl-color-primary-400: hsl(210, 36%, 73%);
+  /* rgb(163 189 210) */
+  --sl-color-primary-500: hsl(210, 35%, 63%);
+  /* rgb(128 164 193) */
+  --sl-color-primary-600: hsl(210, 33%, 52%);
+  /* rgb(90 137 174) */
+  --sl-color-primary-700: hsl(210, 43%, 42%);
+  /* rgb(61 112 153) */
+  --sl-color-primary-800: hsl(210, 43%, 35%);
+  /* rgb(51 93 126) */
+  --sl-color-primary-900: hsl(210, 43%, 25%);
+  /* rgb(36 66 90) */
+  --sl-color-primary-950: hsl(210, 43%, 15%);
+  /* rgb(22 40 55) */
+  --sl-shadow-x-small: 0 1px 2px hsla(240, 3.8%, 46.1%, 0.24);
+  --sl-shadow-small: 0 1px 2px hsla(240, 3.8%, 46.1%, 0.48);
+  --sl-shadow-medium: 0 2px 4px hsla(240, 3.8%, 46.1%, 0.48);
+  --sl-shadow-large: 0 2px 8px hsla(240, 3.8%, 46.1%, 0.48);
+  --sl-shadow-x-large: 0 4px 16px hsla(240, 3.8%, 46.1%, 0.48);
+  /*** APPLICATION ***/
+  /*** End APPLICATION ***/
+}
+:root egw-app,
+:host egw-app,
+html egw-app,
+.sl-theme-light egw-app {
+  --application-header-text-color: var(--sl-color-neutral-100);
+}
+html[data-darkmode="1"],
+.sl-theme-dark {
+  background-color: var(--sl-color-neutral-50);
+  color: var(--sl-color-neutral-700);
+  --sl-color-primary-50: hsl(210, 43%, 10%);
+  --sl-color-primary-100: hsl(210, 43%, 15%);
+  --sl-color-primary-200: hsl(210, 43%, 20%);
+  --sl-color-primary-300: hsl(210, 43%, 26%);
+  --sl-color-primary-400: hsl(210, 40%, 33%);
+  --sl-color-primary-500: hsl(210, 40%, 42%);
+  --sl-color-primary-600: hsl(210, 38%, 53%);
+  --sl-color-primary-700: hsl(210, 36%, 63%);
+  --sl-color-primary-800: hsl(210, 33%, 73%);
+  --sl-color-primary-900: hsl(210, 30%, 84%);
+  --sl-color-primary-950: hsl(210, 25%, 94%);
+  /*** HEADER ***/
+  /*** APPLICATION ***/
+  /*** End APPLICATION ***/
+  /*** WIDGETS ***/
+  /* This should mostly go away with webcomponents */
+  /* Date widget (flatpickr dark theme)  */
+  .flatpickr-calendar {
+  background: transparent;
+  opacity: 0;
+  display: none;
+  text-align: center;
+  visibility: hidden;
+  padding: 0;
+  -webkit-animation: none;
+          animation: none;
+  direction: ltr;
+  border: 0;
+  font-size: 14px;
+  line-height: 24px;
+  border-radius: 5px;
+  position: absolute;
+  width: 307.875px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  -ms-touch-action: manipulation;
+      touch-action: manipulation;
+  background: #3f4458;
+  -webkit-box-shadow: 1px 0 0 #20222c, -1px 0 0 #20222c, 0 1px 0 #20222c, 0 -1px 0 #20222c, 0 3px 13px rgba(0,0,0,0.08);
+          box-shadow: 1px 0 0 #20222c, -1px 0 0 #20222c, 0 1px 0 #20222c, 0 -1px 0 #20222c, 0 3px 13px rgba(0,0,0,0.08);
+}
+.flatpickr-calendar.open,
+.flatpickr-calendar.inline {
+  opacity: 1;
+  max-height: 640px;
+  visibility: visible;
+}
+.flatpickr-calendar.open {
+  display: inline-block;
+  z-index: 99999;
+}
+.flatpickr-calendar.animate.open {
+  -webkit-animation: fpFadeInDown 300ms cubic-bezier(0.23, 1, 0.32, 1);
+          animation: fpFadeInDown 300ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.flatpickr-calendar.inline {
+  display: block;
+  position: relative;
+  top: 2px;
+}
+.flatpickr-calendar.static {
+  position: absolute;
+  top: calc(100% + 2px);
+}
+.flatpickr-calendar.static.open {
+  z-index: 999;
+  display: block;
+}
+.flatpickr-calendar.multiMonth .flatpickr-days .dayContainer:nth-child(n+1) .flatpickr-day.inRange:nth-child(7n+7) {
+  -webkit-box-shadow: none !important;
+          box-shadow: none !important;
+}
+.flatpickr-calendar.multiMonth .flatpickr-days .dayContainer:nth-child(n+2) .flatpickr-day.inRange:nth-child(7n+1) {
+  -webkit-box-shadow: -2px 0 0 #e6e6e6, 5px 0 0 #e6e6e6;
+          box-shadow: -2px 0 0 #e6e6e6, 5px 0 0 #e6e6e6;
+}
+.flatpickr-calendar .hasWeeks .dayContainer,
+.flatpickr-calendar .hasTime .dayContainer {
+  border-bottom: 0;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.flatpickr-calendar .hasWeeks .dayContainer {
+  border-left: 0;
+}
+.flatpickr-calendar.hasTime .flatpickr-time {
+  height: 40px;
+  border-top: 1px solid #20222c;
+}
+.flatpickr-calendar.noCalendar.hasTime .flatpickr-time {
+  height: auto;
+}
+.flatpickr-calendar:before,
+.flatpickr-calendar:after {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  border: solid transparent;
+  content: '';
+  height: 0;
+  width: 0;
+  left: 22px;
+}
+.flatpickr-calendar.rightMost:before,
+.flatpickr-calendar.arrowRight:before,
+.flatpickr-calendar.rightMost:after,
+.flatpickr-calendar.arrowRight:after {
+  left: auto;
+  right: 22px;
+}
+.flatpickr-calendar.arrowCenter:before,
+.flatpickr-calendar.arrowCenter:after {
+  left: 50%;
+  right: 50%;
+}
+.flatpickr-calendar:before {
+  border-width: 5px;
+  margin: 0 -5px;
+}
+.flatpickr-calendar:after {
+  border-width: 4px;
+  margin: 0 -4px;
+}
+.flatpickr-calendar.arrowTop:before,
+.flatpickr-calendar.arrowTop:after {
+  bottom: 100%;
+}
+.flatpickr-calendar.arrowTop:before {
+  border-bottom-color: #20222c;
+}
+.flatpickr-calendar.arrowTop:after {
+  border-bottom-color: #3f4458;
+}
+.flatpickr-calendar.arrowBottom:before,
+.flatpickr-calendar.arrowBottom:after {
+  top: 100%;
+}
+.flatpickr-calendar.arrowBottom:before {
+  border-top-color: #20222c;
+}
+.flatpickr-calendar.arrowBottom:after {
+  border-top-color: #3f4458;
+}
+.flatpickr-calendar:focus {
+  outline: 0;
+}
+.flatpickr-wrapper {
+  position: relative;
+  display: inline-block;
+}
+.flatpickr-months {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+.flatpickr-months .flatpickr-month {
+  background: #3f4458;
+  color: #fff;
+  fill: #fff;
+  height: 34px;
+  line-height: 1;
+  text-align: center;
+  position: relative;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+  overflow: hidden;
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+}
+.flatpickr-months .flatpickr-prev-month,
+.flatpickr-months .flatpickr-next-month {
+  text-decoration: none;
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  height: 34px;
+  padding: 10px;
+  z-index: 3;
+  color: #fff;
+  fill: #fff;
+}
+.flatpickr-months .flatpickr-prev-month.flatpickr-disabled,
+.flatpickr-months .flatpickr-next-month.flatpickr-disabled {
+  display: none;
+}
+.flatpickr-months .flatpickr-prev-month i,
+.flatpickr-months .flatpickr-next-month i {
+  position: relative;
+}
+.flatpickr-months .flatpickr-prev-month.flatpickr-prev-month,
+.flatpickr-months .flatpickr-next-month.flatpickr-prev-month {
+/*
+      /*rtl:begin:ignore*/
+/*
+      */
+  left: 0;
+/*
+      /*rtl:end:ignore*/
+/*
+      */
+}
+/*
+      /*rtl:begin:ignore*/
+/*
+      /*rtl:end:ignore*/
+.flatpickr-months .flatpickr-prev-month.flatpickr-next-month,
+.flatpickr-months .flatpickr-next-month.flatpickr-next-month {
+/*
+      /*rtl:begin:ignore*/
+/*
+      */
+  right: 0;
+/*
+      /*rtl:end:ignore*/
+/*
+      */
+}
+/*
+      /*rtl:begin:ignore*/
+/*
+      /*rtl:end:ignore*/
+.flatpickr-months .flatpickr-prev-month:hover,
+.flatpickr-months .flatpickr-next-month:hover {
+  color: #eee;
+}
+.flatpickr-months .flatpickr-prev-month:hover svg,
+.flatpickr-months .flatpickr-next-month:hover svg {
+  fill: #f64747;
+}
+.flatpickr-months .flatpickr-prev-month svg,
+.flatpickr-months .flatpickr-next-month svg {
+  width: 14px;
+  height: 14px;
+}
+.flatpickr-months .flatpickr-prev-month svg path,
+.flatpickr-months .flatpickr-next-month svg path {
+  -webkit-transition: fill 0.1s;
+  transition: fill 0.1s;
+  fill: inherit;
+}
+.numInputWrapper {
+  position: relative;
+  height: auto;
+}
+.numInputWrapper input,
+.numInputWrapper span {
+  display: inline-block;
+}
+.numInputWrapper input {
+  width: 100%;
+}
+.numInputWrapper input::-ms-clear {
+  display: none;
+}
+.numInputWrapper input::-webkit-outer-spin-button,
+.numInputWrapper input::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+.numInputWrapper span {
+  position: absolute;
+  right: 0;
+  width: 14px;
+  padding: 0 4px 0 2px;
+  height: 50%;
+  line-height: 50%;
+  opacity: 0;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.15);
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+.numInputWrapper span:hover {
+  background: rgba(192,187,167,0.1);
+}
+.numInputWrapper span:active {
+  background: rgba(192,187,167,0.2);
+}
+.numInputWrapper span:after {
+  display: block;
+  content: "";
+  position: absolute;
+}
+.numInputWrapper span.arrowUp {
+  top: 0;
+  border-bottom: 0;
+}
+.numInputWrapper span.arrowUp:after {
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 4px solid rgba(255,255,255,0.6);
+  top: 26%;
+}
+.numInputWrapper span.arrowDown {
+  top: 50%;
+}
+.numInputWrapper span.arrowDown:after {
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid rgba(255,255,255,0.6);
+  top: 40%;
+}
+.numInputWrapper span svg {
+  width: inherit;
+  height: auto;
+}
+.numInputWrapper span svg path {
+  fill: rgba(255,255,255,0.5);
+}
+.numInputWrapper:hover {
+  background: rgba(192,187,167,0.05);
+}
+.numInputWrapper:hover span {
+  opacity: 1;
+}
+.flatpickr-current-month {
+  font-size: 135%;
+  line-height: inherit;
+  font-weight: 300;
+  color: inherit;
+  position: absolute;
+  width: 75%;
+  left: 12.5%;
+  padding: 7.48px 0 0 0;
+  line-height: 1;
+  height: 34px;
+  display: inline-block;
+  text-align: center;
+  -webkit-transform: translate3d(0px, 0px, 0px);
+          transform: translate3d(0px, 0px, 0px);
+}
+.flatpickr-current-month span.cur-month {
+  font-family: inherit;
+  font-weight: 700;
+  color: inherit;
+  display: inline-block;
+  margin-left: 0.5ch;
+  padding: 0;
+}
+.flatpickr-current-month span.cur-month:hover {
+  background: rgba(192,187,167,0.05);
+}
+.flatpickr-current-month .numInputWrapper {
+  width: 6ch;
+  width: 7ch\0;
+  display: inline-block;
+}
+.flatpickr-current-month .numInputWrapper span.arrowUp:after {
+  border-bottom-color: #fff;
+}
+.flatpickr-current-month .numInputWrapper span.arrowDown:after {
+  border-top-color: #fff;
+}
+.flatpickr-current-month input.cur-year {
+  background: transparent;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  color: inherit;
+  cursor: text;
+  padding: 0 0 0 0.5ch;
+  margin: 0;
+  display: inline-block;
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: 300;
+  line-height: inherit;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  vertical-align: initial;
+  -webkit-appearance: textfield;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.flatpickr-current-month input.cur-year:focus {
+  outline: 0;
+}
+.flatpickr-current-month input.cur-year[disabled],
+.flatpickr-current-month input.cur-year[disabled]:hover {
+  font-size: 100%;
+  color: rgba(255,255,255,0.5);
+  background: transparent;
+  pointer-events: none;
+}
+.flatpickr-current-month .flatpickr-monthDropdown-months {
+  appearance: menulist;
+  background: #3f4458;
+  border: none;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: 300;
+  height: auto;
+  line-height: inherit;
+  margin: -1px 0 0 0;
+  outline: none;
+  padding: 0 0 0 0.5ch;
+  position: relative;
+  vertical-align: initial;
+  -webkit-box-sizing: border-box;
+  -webkit-appearance: menulist;
+  -moz-appearance: menulist;
+  width: auto;
+}
+.flatpickr-current-month .flatpickr-monthDropdown-months:focus,
+.flatpickr-current-month .flatpickr-monthDropdown-months:active {
+  outline: none;
+}
+.flatpickr-current-month .flatpickr-monthDropdown-months:hover {
+  background: rgba(192,187,167,0.05);
+}
+.flatpickr-current-month .flatpickr-monthDropdown-months .flatpickr-monthDropdown-month {
+  background-color: #3f4458;
+  outline: none;
+  padding: 0;
+}
+.flatpickr-weekdays {
+  background: transparent;
+  text-align: center;
+  overflow: hidden;
+  width: 100%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 28px;
+}
+.flatpickr-weekdays .flatpickr-weekdaycontainer {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+}
+span.flatpickr-weekday {
+  cursor: default;
+  font-size: 90%;
+  background: #3f4458;
+  color: #fff;
+  line-height: 1;
+  margin: 0;
+  text-align: center;
+  display: block;
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  font-weight: bolder;
+}
+.dayContainer,
+.flatpickr-weeks {
+  padding: 1px 0 0 0;
+}
+.flatpickr-days {
+  position: relative;
+  overflow: hidden;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+  -webkit-align-items: flex-start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  width: 307.875px;
+}
+.flatpickr-days:focus {
+  outline: 0;
+}
+.dayContainer {
+  padding: 0;
+  outline: 0;
+  text-align: left;
+  width: 307.875px;
+  min-width: 307.875px;
+  max-width: 307.875px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  display: inline-block;
+  display: -ms-flexbox;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+          flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-around;
+          justify-content: space-around;
+  -webkit-transform: translate3d(0px, 0px, 0px);
+          transform: translate3d(0px, 0px, 0px);
+  opacity: 1;
+}
+.dayContainer + .dayContainer {
+  -webkit-box-shadow: -1px 0 0 #20222c;
+          box-shadow: -1px 0 0 #20222c;
+}
+.flatpickr-day {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 150px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  color: rgba(255,255,255,0.95);
+  cursor: pointer;
+  font-weight: 400;
+  width: 14.2857143%;
+  -webkit-flex-basis: 14.2857143%;
+      -ms-flex-preferred-size: 14.2857143%;
+          flex-basis: 14.2857143%;
+  max-width: 39px;
+  height: 39px;
+  line-height: 39px;
+  margin: 0;
+  display: inline-block;
+  position: relative;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-align: center;
+}
+.flatpickr-day.inRange,
+.flatpickr-day.prevMonthDay.inRange,
+.flatpickr-day.nextMonthDay.inRange,
+.flatpickr-day.today.inRange,
+.flatpickr-day.prevMonthDay.today.inRange,
+.flatpickr-day.nextMonthDay.today.inRange,
+.flatpickr-day:hover,
+.flatpickr-day.prevMonthDay:hover,
+.flatpickr-day.nextMonthDay:hover,
+.flatpickr-day:focus,
+.flatpickr-day.prevMonthDay:focus,
+.flatpickr-day.nextMonthDay:focus {
+  cursor: pointer;
+  outline: 0;
+  background: #646c8c;
+  border-color: #646c8c;
+}
+.flatpickr-day.today {
+  border-color: #eee;
+}
+.flatpickr-day.today:hover,
+.flatpickr-day.today:focus {
+  border-color: #eee;
+  background: #eee;
+  color: #3f4458;
+}
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange,
+.flatpickr-day.selected.inRange,
+.flatpickr-day.startRange.inRange,
+.flatpickr-day.endRange.inRange,
+.flatpickr-day.selected:focus,
+.flatpickr-day.startRange:focus,
+.flatpickr-day.endRange:focus,
+.flatpickr-day.selected:hover,
+.flatpickr-day.startRange:hover,
+.flatpickr-day.endRange:hover,
+.flatpickr-day.selected.prevMonthDay,
+.flatpickr-day.startRange.prevMonthDay,
+.flatpickr-day.endRange.prevMonthDay,
+.flatpickr-day.selected.nextMonthDay,
+.flatpickr-day.startRange.nextMonthDay,
+.flatpickr-day.endRange.nextMonthDay {
+  background: #80cbc4;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  color: #fff;
+  border-color: #80cbc4;
+}
+.flatpickr-day.selected.startRange,
+.flatpickr-day.startRange.startRange,
+.flatpickr-day.endRange.startRange {
+  border-radius: 50px 0 0 50px;
+}
+.flatpickr-day.selected.endRange,
+.flatpickr-day.startRange.endRange,
+.flatpickr-day.endRange.endRange {
+  border-radius: 0 50px 50px 0;
+}
+.flatpickr-day.selected.startRange + .endRange:not(:nth-child(7n+1)),
+.flatpickr-day.startRange.startRange + .endRange:not(:nth-child(7n+1)),
+.flatpickr-day.endRange.startRange + .endRange:not(:nth-child(7n+1)) {
+  -webkit-box-shadow: -10px 0 0 #80cbc4;
+          box-shadow: -10px 0 0 #80cbc4;
+}
+.flatpickr-day.selected.startRange.endRange,
+.flatpickr-day.startRange.startRange.endRange,
+.flatpickr-day.endRange.startRange.endRange {
+  border-radius: 50px;
+}
+.flatpickr-day.inRange {
+  border-radius: 0;
+  -webkit-box-shadow: -5px 0 0 #646c8c, 5px 0 0 #646c8c;
+          box-shadow: -5px 0 0 #646c8c, 5px 0 0 #646c8c;
+}
+.flatpickr-day.flatpickr-disabled,
+.flatpickr-day.flatpickr-disabled:hover,
+.flatpickr-day.prevMonthDay,
+.flatpickr-day.nextMonthDay,
+.flatpickr-day.notAllowed,
+.flatpickr-day.notAllowed.prevMonthDay,
+.flatpickr-day.notAllowed.nextMonthDay {
+  color: rgba(255,255,255,0.3);
+  background: transparent;
+  border-color: transparent;
+  cursor: default;
+}
+.flatpickr-day.flatpickr-disabled,
+.flatpickr-day.flatpickr-disabled:hover {
+  cursor: not-allowed;
+  color: rgba(255,255,255,0.1);
+}
+.flatpickr-day.week.selected {
+  border-radius: 0;
+  -webkit-box-shadow: -5px 0 0 #80cbc4, 5px 0 0 #80cbc4;
+          box-shadow: -5px 0 0 #80cbc4, 5px 0 0 #80cbc4;
+}
+.flatpickr-day.hidden {
+  visibility: hidden;
+}
+.rangeMode .flatpickr-day {
+  margin-top: 1px;
+}
+.flatpickr-weekwrapper {
+  float: left;
+}
+.flatpickr-weekwrapper .flatpickr-weeks {
+  padding: 0 12px;
+  -webkit-box-shadow: 1px 0 0 #20222c;
+          box-shadow: 1px 0 0 #20222c;
+}
+.flatpickr-weekwrapper .flatpickr-weekday {
+  float: none;
+  width: 100%;
+  line-height: 28px;
+}
+.flatpickr-weekwrapper span.flatpickr-day,
+.flatpickr-weekwrapper span.flatpickr-day:hover {
+  display: block;
+  width: 100%;
+  max-width: none;
+  color: rgba(255,255,255,0.3);
+  background: transparent;
+  cursor: default;
+  border: none;
+}
+.flatpickr-innerContainer {
+  display: block;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  overflow: hidden;
+}
+.flatpickr-rContainer {
+  display: inline-block;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+.flatpickr-time {
+  text-align: center;
+  outline: 0;
+  display: block;
+  height: 0;
+  line-height: 40px;
+  max-height: 40px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  overflow: hidden;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+.flatpickr-time:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.flatpickr-time .numInputWrapper {
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  width: 40%;
+  height: 40px;
+  float: left;
+}
+.flatpickr-time .numInputWrapper span.arrowUp:after {
+  border-bottom-color: rgba(255,255,255,0.95);
+}
+.flatpickr-time .numInputWrapper span.arrowDown:after {
+  border-top-color: rgba(255,255,255,0.95);
+}
+.flatpickr-time.hasSeconds .numInputWrapper {
+  width: 26%;
+}
+.flatpickr-time.time24hr .numInputWrapper {
+  width: 49%;
+}
+.flatpickr-time input {
+  background: transparent;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  height: inherit;
+  line-height: inherit;
+  color: rgba(255,255,255,0.95);
+  font-size: 14px;
+  position: relative;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  -webkit-appearance: textfield;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.flatpickr-time input.flatpickr-hour {
+  font-weight: bold;
+}
+.flatpickr-time input.flatpickr-minute,
+.flatpickr-time input.flatpickr-second {
+  font-weight: 400;
+}
+.flatpickr-time input:focus {
+  outline: 0;
+  border: 0;
+}
+.flatpickr-time .flatpickr-time-separator,
+.flatpickr-time .flatpickr-am-pm {
+  height: inherit;
+  float: left;
+  line-height: inherit;
+  color: rgba(255,255,255,0.95);
+  font-weight: bold;
+  width: 2%;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+  -webkit-align-self: center;
+      -ms-flex-item-align: center;
+          align-self: center;
+}
+.flatpickr-time .flatpickr-am-pm {
+  outline: 0;
+  width: 18%;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 400;
+}
+.flatpickr-time input:hover,
+.flatpickr-time .flatpickr-am-pm:hover,
+.flatpickr-time input:focus,
+.flatpickr-time .flatpickr-am-pm:focus {
+  background: #6a7395;
+}
+.flatpickr-input[readonly] {
+  cursor: pointer;
+}
+@-webkit-keyframes fpFadeInDown {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -20px, 0);
+            transform: translate3d(0, -20px, 0);
+  }
+  to {
+    opacity: 1;
+    -webkit-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes fpFadeInDown {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -20px, 0);
+            transform: translate3d(0, -20px, 0);
+  }
+  to {
+    opacity: 1;
+    -webkit-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+  }
+}
+
+  /** End WIDGETS **/
+  /**
+  * images that look like bootstrap icons can be inverted nicely into darkmode
+  * This is deprecated, we should replace these either with et2-images or use the bootstrap icons directly
+  **/
+}
+html[data-darkmode="1"] #egw_fw_topmenu_info_items #topmenu_info_timer:before,
+.sl-theme-dark #egw_fw_topmenu_info_items #topmenu_info_timer:before {
+  filter: initial;
+}
+html[data-darkmode="1"] egw-app,
+.sl-theme-dark egw-app {
+  --application-header-text-color: var(--sl-color-neutral-900);
+}
+html[data-darkmode="1"] et2-toolbar,
+.sl-theme-dark et2-toolbar {
+  --sl-color-neutral-0: var(--sl-color-neutral-50);
+}
+html[data-darkmode="1"] .et2_container,
+.sl-theme-dark .et2_container {
+  background-color: initial;
+}
+html[data-darkmode="1"] .egw_tooltip,
+.sl-theme-dark .egw_tooltip {
+  filter: 80%;
+}
+html[data-darkmode="1"] .dialogFooterToolbar et2-button::part(base):not(:hover),
+.sl-theme-dark .dialogFooterToolbar et2-button::part(base):not(:hover),
+html[data-darkmode="1"] et2-dialog et2-button[variant='default'][slot='footer']::part(base):not(:hover),
+.sl-theme-dark et2-dialog et2-button[variant='default'][slot='footer']::part(base):not(:hover) {
+  background-color: var(--sl-input-background-color);
+}
+html[data-darkmode="1"] .flatpickr-calendar,
+.sl-theme-dark .flatpickr-calendar {
+  background: var(--sl-panel-background-color);
+  box-shadow: var(--sl-shadow-large);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-innerContainer,
+.sl-theme-dark .flatpickr-calendar .flatpickr-innerContainer {
+  background: var(--sl-panel-background-color);
+  border-bottom-color: var(--sl-panel-border-color);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-innerContainer .flatpickr-weekdays,
+.sl-theme-dark .flatpickr-calendar .flatpickr-innerContainer .flatpickr-weekdays {
+  background: var(--sl-color-neutral-200);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-months,
+.sl-theme-dark .flatpickr-calendar .flatpickr-months {
+  background-color: var(--sl-color-neutral-200);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-months .flatpickr-current-month .numInputWrapper,
+.sl-theme-dark .flatpickr-calendar .flatpickr-months .flatpickr-current-month .numInputWrapper {
+  background-color: var(--sl-color-neutral-50);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-months .flatpickr-month,
+.sl-theme-dark .flatpickr-calendar .flatpickr-months .flatpickr-month,
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-months .flatpickr-monthDropdown-months,
+.sl-theme-dark .flatpickr-calendar .flatpickr-months .flatpickr-monthDropdown-months {
+  background: none;
+  color: var(--sl-color-neutral-700);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-weeks,
+.sl-theme-dark .flatpickr-calendar .flatpickr-weeks,
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-days,
+.sl-theme-dark .flatpickr-calendar .flatpickr-days {
+  border-color: var(--sl-panel-border-color);
+  border-right: none;
+}
+html[data-darkmode="1"] .flatpickr-calendar span.flatpickr-weekday,
+.sl-theme-dark .flatpickr-calendar span.flatpickr-weekday {
+  color: var(--sl-color-neutral-700);
+  background-color: var(--sl-color-neutral-200);
+}
+html[data-darkmode="1"] .flatpickr-calendar .flatpickr-time,
+.sl-theme-dark .flatpickr-calendar .flatpickr-time {
+  background-color: transparent;
+  border-color: var(--sl-panel-border-color);
+}
+.flatpickr-calendar.hasTime html[data-darkmode="1"] .flatpickr-calendar .flatpickr-time,
+.flatpickr-calendar.hasTime .sl-theme-dark .flatpickr-calendar .flatpickr-time {
+  border-top: var(--sl-panel-border-width) solid var(--sl-panel-border-color);
+}
+html[data-darkmode="1"] img[src*='/node_modules/bootstrap-icons/icons/'],
+.sl-theme-dark img[src*='/node_modules/bootstrap-icons/icons/'] {
+  filter: invert(1);
+}
+/** End theme customisations **/

@@ -1,0 +1,958 @@
+%1 directories %2 found!	admin	bg	Намерени са %1 директории %2!
+%1 email addresses inserted	common	bg	Вмъкнати %1 e-mail адреса
+%1 email(s) added into %2	common	bg	%1 имейл(и), добавен(и) в %2
+%1 is not executable by the webserver !!!	common	bg	%1 не е изпълним за WEB сървъра!
+%1 more %2 selected ...	common	bg	%1 още %2 избрани ...
+%1choose an other directory%2<br />or make %3 writeable by webserver	common	bg	%1Изберете друга директория%2<br />или позволете в %3 запис на WEB сървъра.
+%1egroupware%2 is a multi-user, web-based groupware suite written in %3php%4.	common	bg	%1EGroupware%2 е многопотребителска, web-базирана система за работа в екип, написана на %3PHP%4.
+'%1' copied to clipboard	common	bg	'%1' е копирано в клипборда
+'%1' does not match the required pattern '%2'	common	bg	'%1' не съответства на изисквания шаблон ('%2')
+'%1' is not a valid app-name ('%2')!	common	bg	'%1' НЕ е валидно име на приложение ('%2')!
+'%1' is not a valid json file!	common	bg	'%1' не е валиден JSON файл
+'%1' must not contain (back)slashes!	common	bg	'%1' не трябва да съдържа (обратни) наклонени черти!
+(session restored in %1 seconds)	common	bg	(сесията възстановена за %1 секунди).
+00 (disable)	admin	bg	00 (забранен)
+1 day	common	bg	1 ден
+1 hour	common	bg	1 час
+1 minute	common	bg	1 минута
+1 month	common	bg	1 месец
+1 week	common	bg	1 седмица
+13 (ntp)	admin	bg	13 (ntp)
+15 minutes	common	bg	15 минути
+2-factor authentication code required	common	bg	Изисква се код за двуфакторно удостоверяване
+2-factor-authentication	common	bg	Удостоверяване с 2 фактора
+2-factor-authentication required	common	bg	Втори фактор, необходим.
+2nd factor	login	bg	2-ри фактор
+3 minutes	common	bg	3 минути
+30 minutes	common	bg	30 минути
+30 seconds	common	bg	30 секунди
+5 minutes	common	bg	5 минути
+5 seconds	common	bg	5 секунди
+80 (http)	admin	bg	80 (http)
+abcdefghijklmnopqrstuvwxyz	common	bg	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abort	common	bg	Прекъсване на
+about	common	bg	За
+about %1	common	bg	За %1
+about egroupware	common	bg	За EGroupware
+access	common	bg	Достъп
+access not permitted	common	bg	Достъпът не е позволен
+account has been created	common	bg	Акаунтът е създаден.
+account has been deleted	common	bg	Акаунтът е изтрит.
+account has been updated	common	bg	Акаунтът е обновен.
+account is expired	common	bg	Акаунтът е изтекъл.
+accounts	common	bg	Акаунти
+acl	common	bg	Списък за контрол на достъпа
+action	common	bg	Действие
+actions	common	bg	Действия
+actions...	common	bg	Действия ...
+active	common	bg	Активен
+add	common	bg	Добави
+add %1 category for	common	bg	Добави %1 категория за
+add a new contact	common	bg	Добавяне на контакт
+add category	common	bg	Добави категория
+add current	common	bg	Изглед като фаворит
+add shortcut	common	bg	Добави пряк път
+add sub	common	bg	Добави подкатегория
+add to clipboard	common	bg	Добавяне в клипборда
+add user to responsibles	groupdav	bg	Добавяне на потребител към responsibles
+add user to responsibles, removing evtl. previous category user	groupdav	bg	Добавяне на потребител към responsibles, като се премахва предишната категория потребител
+add your domain as "%1" in options to list of email providers and enable api.	common	bg	Добавете домейна си като "%1" в опциите към списъка с доставчици на електронна поща и разрешете API.
+addressbook	common	bg	Адресен указател
+addressbooks to sync in addition to personal addressbook	groupdav	bg	Синхронизиране на адресни книги в допълнение към личната адресна книга
+admin	common	bg	Админ
+admin settings	common	bg	Настройки на администратора
+admin settings for %1	common	bg	Настройки на администратора за %1
+administration	common	bg	Администрация
+advanced search	common	bg	Разширено търсене
+afghanistan	common	bg	Афганистан
+albania	common	bg	Албания
+algeria	common	bg	Алжир
+all	common	bg	Всички
+all addressbooks	groupdav	bg	Всички адресни книги
+all categories	common	bg	Всички категории
+all fields	common	bg	всички полета
+all files	common	bg	Всички файлове
+all in one	groupdav	bg	Всичко в едно
+all users	common	bg	Всички потребители
+allow editing the %1	common	bg	Разрешете редактирането на %1
+alternate style-sheet:	common	bg	Алтернативен style-sheet:
+american samoa	common	bg	Американска Самоа
+an admin required that you must change your password upon login.	common	bg	Администраторът изисква да промените паролата си при влизане в системата.
+an error happened	common	bg	Възникнала е грешка
+an existing and by the webserver readable directory enables the image browser and upload.	common	bg	Браузърът за изображения и ъплоудът се разрешават чрез съществуваща И достъпна за четене от WEB сървъра директория.
+and	common	bg	И
+andorra	common	bg	Андора
+angola	common	bg	Ангола
+anguilla	common	bg	Ангуила
+answering no will not ask you again for this browser.	common	bg	Ако отговорите с "не", този браузър повече няма да бъде изискван.
+antarctica	common	bg	Антарктика
+antigua and barbuda	common	bg	Антигуа и Барбуда
+application	common	bg	Приложение
+apply	common	bg	Приложи
+apply the action on the whole query, not only the shown entries	common	bg	Прилагайте действието върху цялата заявка, а не само върху показаните записи
+apps & license	common	bg	Приложения и лиценз
+apps &amp; license	common	bg	Приложения и лиценз
+april	common	bg	Април
+are you sure you want to delete these entries ?	common	bg	Наистина ли искате да изтриете тези записи?
+are you sure you want to delete this entry ?	common	bg	Наистина ли искате да изтриете този запис?
+are you sure you want to logout?	common	bg	Сигурни ли сте, че искате да излезете от системата?
+are you sure, you would like to delete the backup key?	common	bg	Сигурни ли сте, че искате да изтриете резервния ключ?
+argentina	common	bg	Аржентина
+armenia	common	bg	Армения
+aruba	common	bg	Аруба
+attach file	common	bg	Приложи файл
+attention: action will be applied to all rows, not only visible ones!	api	bg	Внимание: действието ще се приложи към всички редове, а не само към видимите!
+august	common	bg	Август
+australia	common	bg	Австралия
+austria	common	bg	Автсрия
+authenticate	common	bg	Удостоверяване на
+author	common	bg	Автор
+automatic update check failed, you need to check manually!	common	bg	Автоматичната проверка на актуализациите се е провалила, трябва да проверите ръчно!
+automatically refresh list	common	bg	Автоматично опресняване на списъка
+autosave default category	common	bg	Автоматично запазване на категория Default
+avatar	common	bg	Avatar
+azerbaijan	common	bg	Азербайджан
+back	common	bg	Назад
+back to user login	common	bg	Назад към входа за потребители
+background color:	common	bg	Цвят за фон:
+backupdir '%1' is not writeable by the webserver	common	bg	Директорията за архиви '%1' не достъпна за запис от WEB сървъра.
+bad login or password	common	bg	Грешно потребителско име или парола.
+bahamas	common	bg	Бахамски острови
+bahrain	common	bg	Бахрейн
+bangladesh	common	bg	Бангладеш
+barbados	common	bg	Барбадос
+bcc	common	bg	Bcc
+belarus	common	bg	Беларус
+belgium	common	bg	Белгия
+belize	common	bg	Белиз
+benin	common	bg	Бенин
+bermuda	common	bg	Бермуда
+bhutan	common	bg	Бутан
+blocked, too many attempts	common	bg	Блокирани сте заради твърде много грешни опити.
+bold	common	bg	Удебелен
+bolivia	common	bg	Боливия
+border	common	bg	Граница
+bosnia and herzegovina	common	bg	Босна и Херцеговина
+botswana	common	bg	Ботсвана
+bottom	common	bg	Долна част
+bouvet island	common	bg	Остров Буве
+brazil	common	bg	Бразилия
+british indian ocean territory	common	bg	Британски територии в Индийския океан
+browser %1 %2 is not recommended. you may experience issues and not working features. please use the latest version of chrome, firefox or edge. thank you!	common	bg	Браузърът %1 %2 не е препоръчителен. Възможно е да се появят проблеми и неработещи функции. Моля, използвайте най-новата версия на Chrome, Firefox или Edge. Благодарим ви!
+brunei darussalam	common	bg	Бруней Дарусалам
+bulgaria	common	bg	България
+burkina faso	common	bg	Буркина Фасо
+burundi	common	bg	Бурунди
+calendar	common	bg	Календар
+cambodia	common	bg	Камбоджа
+cameroon	common	bg	Камерун
+canada	common	bg	Канада
+cancel	common	bg	Отказ
+cannot replace %1 because it is a directory	common	bg	Не може да се припокрие %1, понеже е директория.
+cant open '%1' for %2	common	bg	Не може да се отвори '%1' за %2
+cape verde	common	bg	Острови Зелени Нос
+caption	common	bg	Пояснение
+categories	common	bg	Категории
+categories for	common	bg	категории за
+category	common	bg	Категория
+category %1 has been added !	common	bg	Категорията %1 беше добавена!
+category %1 has been updated !	common	bg	Категорията %1 беше обновена!
+category tree	common	bg	Дърво на категориите
+cayman islands	common	bg	Каймански острови
+cc	common	bg	Cc
+centered	common	bg	центриран
+central african republic	common	bg	Централноафриканска Републикя
+chad	common	bg	Чад
+change	common	bg	Промяна
+changes that you made may not be saved.	common	bg	Направените промени може да не бъдат запазени.
+charset	common	bg	Charset
+check all	common	bg	Маркира всички
+check for empty values in if statements.  example {{if url~empty~~website:}} - if url is not empty, writes "website:"	common	bg	Проверка за празни стойности в декларациите IF. Пример {{IF url~EMPTY~~Website:}} - Ако url не е празен, пише "Уебсайт:"
+check installation	common	bg	Проверка на инсталацията
+check now	common	bg	Провери сега
+chile	common	bg	Чили
+china	common	bg	Китай
+choose a background color	common	bg	Изберете цвят за фона
+choose a background color for the icons	common	bg	Изберете цвят за фона на иконите
+choose a background image.	common	bg	Изберете изображение за фона
+choose a background style.	common	bg	Изберете стил за фона
+choose a text color for the icons	common	bg	Изберете цвят на текста за иконите
+choose the category	common	bg	Изберете категорията
+choose the default filename for merged documents.	preferences	bg	Изберете името на файла по подразбиране за обединените документи.
+choose the parent category	common	bg	Изберете 'родителска' категория
+christmas island	common	bg	Великденски острови
+clear	common	bg	Изчистване
+clear filters	common	bg	Изчисти филтри
+clear form	common	bg	Изчистване на формата
+click	common	bg	Кликнете
+click here to create the link	common	bg	кликнете тук за създаване на връзката
+click here to resume your egroupware session.	common	bg	Кликнете за възстановяване на сесията Ви в EGroupware.
+click here to start the search	common	bg	кликнете тук за начало на търсенето
+click this image on the navbar: %1	common	bg	Кликнете това изображение на лентата за навигация: %1
+clients not explicitly stating a limit get limited to these many days. a too high limit may cause problems with some clients.	groupdav	bg	Клиентите, които не са посочили изрично лимит, се ограничават до този брой дни. Твърде висок лимит може да доведе до проблеми при някои клиенти.
+clipboard contents	common	bg	Съдържание на клипборда
+close	common	bg	Затвори
+close sidebox	common	bg	Затвори стр.кутия (sidebox)
+cocos (keeling) islands	common	bg	Кокосови острови (о-ви Кийлинг)
+code	common	bg	Код
+collection empty.	common	bg	Колекцията е празна.
+collection listing	common	bg	Списък на колекцията
+colombia	common	bg	Колумбия
+colour	common	bg	Цвят
+column filters	common	bg	Филтри за колони
+columns to print	common	bg	Колони за отпечатване
+command ⌘	common	bg	Команда ⌘
+comment	common	bg	Коментар
+common preferences	common	bg	Общи настройки
+comoros	common	bg	Коморски оствори
+company	common	bg	Фирма
+confirm	common	bg	Потвърди
+congo	common	bg	Конго
+congo, the democratic republic of the	common	bg	Демократична Република Конго
+contact	common	bg	Контакт
+contacting server...	common	bg	Свързване със сървъра ...
+contains	common	bg	съдържа
+cook islands	common	bg	Острови Кук
+copy	common	bg	Копиране
+copy "%1"	common	bg	Копиране "%1"
+copy of:	common	bg	Копие на:
+copy to	common	bg	Копие до
+copy to clipboard	common	bg	Копиране в клипборд
+costa rica	common	bg	Коста Рика
+cote d ivoire	common	bg	Бряг на Слоновата Кост
+could not contact server. operation timed out!	common	bg	Неуспех при връзка със сървъра поради таймаут!
+create	common	bg	Създаване
+create directory	common	bg	Създаване на папка
+create link	common	bg	Създаване на връзка
+created	common	bg	Създадена
+created by	common	bg	Създадено от
+created by %1	common	bg	Създаден от %1
+croatia	common	bg	Хърватска
+cuba	common	bg	Куба
+currency	common	bg	Валута
+current	common	bg	Текущ
+current users	common	bg	Включени потребители
+custom	common	bg	по избор
+custom fields	common	bg	Полета по избор
+cut	common	bg	преместен(и)
+cyprus	common	bg	Кипър
+czech republic	common	bg	Чешка Република
+dark mode	common	bg	Тъмен режим
+database error	common	bg	Грешка в базата данни
+database error!	common	bg	Грешка в базата данни!
+date	common	bg	Дата
+date + time	common	bg	Дата + час
+date due	common	bg	Краен срок
+date+time	common	bg	Дата+час
+datetime port.<br>if using port 13, please set firewall rules appropriately before submitting this page.<br>(port: 13 / host: 129.6.15.28)	admin	bg	Порт за Datetime.\nАко използвате порт 13, моля настройте правилата на firewall-а правилно преди изпращане на тази страница.\n(Port: 13 / Host: 129.6.15.28)
+days	common	bg	дни
+december	common	bg	Декември
+default	common	bg	по подразбиране
+default category	common	bg	Категория по подразбиране
+default height for the windows	common	bg	Височина на прозорците по подразбиране
+default width for the windows	common	bg	Ширина на прозорците по подразбиране
+delete	common	bg	Изтриване
+delete a single entry by passing the id.	common	bg	Изтриване на единичен запис чрез предаване на ID
+delete row	common	bg	Изтриване на ред
+delete this entry	common	bg	изтриване на този запис
+denmark	common	bg	Дания
+description	common	bg	Описание
+detail	common	bg	Детайл
+details	common	bg	Детайли
+directory	common	bg	Директория
+directory does not exist, is not readable by the webserver or is not relative to the document root!	common	bg	Директорията не съществува, не е позволено четенето и от WEB сървъра или не е даден относителният път спрямо document root!
+directory for storing merged documents	preferences	bg	Папка за съхранение на обединени документи
+directory successfully created.	common	bg	Директорията е създадена успешно.
+directory with documents to insert entries	preferences	bg	Папка с документи за въвеждане на записи
+disabled	common	bg	Забранено
+djibouti	common	bg	Джибути
+do you also want to delete all subcategories ?	common	bg	Искате ли също така да изтриете и всички подкатегории?
+doctype:	common	bg	Тип документ:
+document '%1' does not exist or is not readable for you!	preferences	bg	Документът '%1' не съществува или нямате право на достъп до него!
+document properties	common	bg	Свойства на документа
+document title:	common	bg	Заглавие на документа:
+documents	common	bg	Документи
+doesn't matter	common	bg	без значение
+domain	common	bg	Домейн
+domain name for mail-address, eg. "%1"	common	bg	Име на домейн за e-mail адреси, напр. "%1"
+domestic	common	bg	Домашен
+dominica	common	bg	Доминика
+dominican republic	common	bg	Доминиканска Република
+don't ask again!	common	bg	Не питайте отново!
+don't show this again	common	bg	Не показвайте това отново
+done	common	bg	Готово
+download	common	bg	Изтегляне
+duration	common	bg	Продължителност
+e-mail	common	bg	E-Mail
+east timor	common	bg	Източен Тимур
+ecuador	common	bg	Еквадор
+edit	common	bg	Редактиране
+edit %1 category for	common	bg	Редактиране на %1 категория за
+edit avatar	common	bg	Редактиране на avatar
+edit categories	common	bg	Редактиране на категориите
+edit category	common	bg	Редактиране на категория
+egroupware	common	bg	EGroupware
+egroupware administrators group, do not delete	common	bg	Група администратори на EGroupware, НЕ изтривайте
+egroupware all users group, do not delete	common	bg	Група EGroupware всички потребители, НЕ изтривайте
+egroupware anonymous users group, do not delete	common	bg	Група EGroupware анонимни потребители, НЕ изтривайте
+egroupware api version	common	bg	версия на EGroupware API
+egroupware maintenance update %1 available	common	bg	Налична е актуализация за поддръжка на EGroupware %1
+egroupware security update %1 needs to be installed!	common	bg	Необходимо е да се инсталира актуализация на сигурността на EGroupware %1!
+egroupware version	common	bg	Версия на EGroupware
+egroupware: login blocked for user '%1', ip %2	common	bg	EGroupware: влизането блокирано за потребител '%1' от IP-адрес %2
+egypt	common	bg	Египет
+el salvador	common	bg	Ел Салвадор
+email	common	bg	E-Mail
+email-address of the user, eg. "%1"	common	bg	e-mail адрес на потребителя, напр. "%1"
+emails	common	bg	Електронни писма
+enabled	common	bg	Разрешено
+end date	common	bg	Крайна дата
+end time	common	bg	Краен час
+enter the location of egroupware's url.<br>example: http://www.domain.com/egroupware &nbsp; or &nbsp; /egroupware<br><b>no trailing slash</b>	admin	bg	Въведете URL на EGroupware.\nПример: http://www.domain.com/egroupware или /egroupware\n<b>Да не завършва с "/"</b>
+enter your passphrase	common	bg	Въведете паролата си
+entry has been deleted sucessfully	common	bg	Записът беше изтрит успешно
+entry not found!	common	bg	Записът не е намерен!
+entry saved	common	bg	Записът е запазен
+entry updated sucessfully	common	bg	Записът беше обновен успешно
+equatorial guinea	common	bg	Екваториална Гвинея
+eritrea	common	bg	Еритрея
+error	common	bg	Грешка
+error creating %1 %2 directory	common	bg	Грешка при създаване на директория %1 %2!
+error deleting %1 %2 directory	common	bg	Грешка при изтриване на директория %1 %2!
+error renaming %1 %2 directory	common	bg	Грешка при преименуване на директория %1 %2!
+error uploading file!	filemanager	bg	Грешка при качване на файла!
+error while creating directory.	common	bg	Грешка при създаване на директория.
+estonia	common	bg	Естония
+ethiopia	common	bg	Етиопия
+everything	common	bg	Всичко
+exact	common	bg	точно
+example {{letterprefix}} - gives a letter prefix without double spaces, if the title is empty for example	preferences	bg	Пример {{LETTERPREFIX}} - Дава буквен префикс без двойни интервали, ако заглавието е празно, например
+failed to contact server or invalid response from server. try to relogin. contact admin in case of faliure.	common	bg	Грешка при връзка със сървъра или невалиден отговор от него. Опитайте да влезете отново. В случай на проблем се свържете с администратора.
+failed to create required directory "%1"!	admin	bg	Не е възможно да се създаде необходимата папка „%1“!
+falkland islands (malvinas)	common	bg	Фолклендски (Малвински) острови
+faroe islands	common	bg	Фаройски острови
+fax number	common	bg	номер на факс
+features of the editor?	common	bg	Допълнителни възможности на редактора
+february	common	bg	Февруари
+field must not be empty !!!	common	bg	Полето не може да бъде празно!
+fields	common	bg	Полета
+fiji	common	bg	Острови Фиджи
+file	common	bg	Файл
+file a file	common	bg	Съхраняване на файл
+files	common	bg	Файлове
+fileupload	common	bg	Качване на файлове
+filter	common	bg	Филтър
+finland	common	bg	Финландия
+first name	common	bg	Първо име
+first name of the user, eg. "%1"	common	bg	Първо име на потребителя, напр. "%1"
+first page	common	bg	Първа страница
+firstname	common	bg	Първо име
+fixme!	common	bg	ПОПРАВИ МЕ!
+folder already exists.	common	bg	Директорията вече съществува!
+force selectbox	common	bg	Принудително SelectBox
+forever	common	bg	Завинаги
+formatted business address	common	bg	Форматиран бизнес адрес
+formatted private address	common	bg	Форматиран частен адрес
+formatted text (html)	common	bg	Форматиран текст (HTML)
+france	common	bg	Франция
+french guiana	common	bg	Френска Гвиана
+french polynesia	common	bg	Френска Полинезия
+french southern territories	common	bg	Френски Южни Територии
+friday	common	bg	Петък
+ftp	common	bg	FTP
+fullname	common	bg	Пълно име
+fullscreen	common	bg	Пълен екран
+fullscreen mode	common	bg	Режим на цял екран
+gabon	common	bg	Габон
+gambia	common	bg	Гамбия
+general fields:	preferences	bg	Общи полета:
+general menu	common	bg	Основно меню
+georgia	common	bg	Грузия
+german	common	bg	Немски
+germany	common	bg	Германия
+ghana	common	bg	Гана
+gibraltar	common	bg	Гибралтар
+global	common	bg	Глобален
+global public	common	bg	Глобален Public (общ)
+grant access	common	bg	Разрешаване на достъп
+greece	common	bg	Гърция
+greenland	common	bg	Гренландия
+grenada	common	bg	Гренада
+group	common	bg	Група
+group access	common	bg	Достъп на групи
+group has been added	common	bg	Групата беше добавена.
+group has been deleted	common	bg	Групата беше изтрита.
+group has been updated	common	bg	Групата беше обновена.
+group name	common	bg	име на групата
+group public	common	bg	Група Общи (Public)
+groups	common	bg	Групи
+groups with permission for %1	common	bg	Групи с права за %1
+groups without permission for %1	common	bg	Групи без права за %1
+guadeloupe	common	bg	Гваделупа
+guam	common	bg	Гуам
+guatemala	common	bg	Гватемала
+guinea	common	bg	Гвинея
+guinea-bissau	common	bg	Гвинея-Бисау
+guyana	common	bg	Гвиана
+haiti	common	bg	Хаити
+heard island and mcdonald islands	common	bg	Острови Хърд и Макдоналд
+height	common	bg	Височина
+help	common	bg	Помощ
+high	common	bg	Висок
+highest	common	bg	Най-висок
+history	common	bg	История
+history log	common	bg	История на версиите
+holy see (vatican city state)	common	bg	Ватикана
+home	common	bg	Начало
+home email	common	bg	домашен e-mail
+home screen	common	bg	Основен екран
+honduras	common	bg	Хондурас
+hong kong	common	bg	Хонг-Конг
+hours	common	bg	часа
+how many days to sync in the future (default %1)	groupdav	bg	Колко дни да се синхронизира в бъдеще (по подразбиране %1)
+how many days to sync in the past (default %1)	groupdav	bg	Колко дни да се синхронизира в миналото (по подразбиране %1)
+how many icons should be shown in the navbar (top of the page). additional icons go into a kind of pulldown menu, callable by the icon on the far right side of the navbar.	common	bg	Колко икони да се покажат в лентата за навигация (горе на страницата)? Останалите икони се показват чрез падащо меню, активирано чрез иконата в крайната дясна част на лентата.
+how many rows to print	common	bg	Колко реда да се отпечатат
+html	common	bg	HTML
+html links to any entries linked to the current record, excluding attached files	common	bg	HTML връзки към всички записи, свързани с текущия запис, с изключение на прикачени файлове
+hungary	common	bg	Унгария
+iceland	common	bg	Исландия
+id	common	bg	Документ за самоличност / ID
+if there are some images in the background folder you can choose the one you would like to see.	common	bg	Ако има изображения в директорията за фон може да изберете кое да виждате.
+if you use "2-factor-authentication", please enter the code here.	common	bg	Ако използвате "2-факторно удостоверяване", моля, въведете кода тук.
+image directory relative to document root (use / !), example:	common	bg	Директория за изображенията, относително спрямо document root (използвайте / !), например:
+image url	common	bg	URL на изображението
+images	common	bg	Изображения
+import	common	bg	Импорт
+include access to any linked files (links tab)	common	bg	Включете достъп до всички свързани файлове (раздел Връзки)
+india	common	bg	Индия
+indonesia	common	bg	Индонезия
+infolog types to sync	common	bg	Типове InfoLog за синхронизиране
+insert all %1 addresses of the %2 contacts in %3	common	bg	Вмъкване на всички %1 адреси на %2 контакти в %3
+insert column after	common	bg	Вмъкни колона след
+insert column before	common	bg	Вмъкни колона преди
+insert in document	common	bg	Вмъкване в документа
+insert placeholder	common	bg	Вмъкване на заместител
+insert row after	common	bg	Вмъкни ред след
+insert row before	common	bg	Вмъкни ред преди
+insert timestamp into description field	common	bg	Вмъкване на времеви печат в полето за описание
+install	common	bg	Инсталирайте
+install egroupware as mail-handler?	common	bg	Инсталиране на EGroupware като mail-handler?
+international	common	bg	Международен
+invalid 2-factor authentication code	common	bg	Невалиден код за двуфакторно удостоверяване
+invalid email	common	bg	Невалиден имейл
+invalid filename	common	bg	Грешно име на файл
+invalid ip address	common	bg	Невалиден IP адрес
+invalid or expired 'remember me' token	common	bg	Невалиден или изтекъл токен "запомни ме
+invalid password	common	bg	Грешна парола
+iran, islamic republic of	common	bg	Ислямска Република Иран
+iraq	common	bg	Ирак
+ireland	common	bg	Ейре
+israel	common	bg	Израел
+it has been more then %1 days since you changed your password	common	bg	Изминали са повече от %1 дни, откакто сте променяли паролата си.
+it is recommended that you run setup to upgrade your tables to the current version	common	bg	Препоръчително е да преминете през "инсталация" (setup), за да обновите таблиците си до текущата версия.
+it is recommended to store your public key in addressbook, so other users can write you encrypted mails.	common	bg	Препоръчително е да съхранявате публичния си ключ в Addressbook, за да могат други потребители да ви пишат криптирани писма.
+italic	common	bg	Курсив
+italy	common	bg	Италия
+jamaica	common	bg	Ямайка
+january	common	bg	Януари
+japan	common	bg	Япония
+jordan	common	bg	Йордания
+july	common	bg	Юли
+jun	common	bg	Юни
+june	common	bg	Юни
+justify center	common	bg	Центриране
+justify full	common	bg	Подравняване от край до край
+justify left	common	bg	Ляво изравняване
+justify right	common	bg	Дясно изравняване
+kazakstan	common	bg	Казахстан
+kenya	common	bg	Кения
+keywords	common	bg	Ключови думи
+kiribati	common	bg	Кирибати
+korea, democratic peoples republic of	common	bg	Народно Демократична Република Корея
+korea, republic of	common	bg	Република Корея
+kuwait	common	bg	Кувейт
+kyrgyzstan	common	bg	Киргизстан
+label	common	bg	Етикет
+language	common	bg	Език
+lao peoples democratic republic	common	bg	Лаос
+last	common	bg	последен
+last modified	common	bg	Последно модифициран
+last name	common	bg	Фамилно име
+last name of the user, eg. "%1"	common	bg	фамилията на потребителя, например "%1"
+last page	common	bg	Последна страница
+lastname	common	bg	Фамилия
+latvia	common	bg	Латвия
+ldap-mgr	common	bg	LDAP-мениджър
+lebanon	common	bg	Ливан
+left	common	bg	Ляво
+lesotho	common	bg	Лесото
+liberia	common	bg	Либерия
+libyan arab jamahiriya	common	bg	Либийска Арабска Джамахирия
+license	common	bg	Лиценз
+liechtenstein	common	bg	Лихтенщайн
+light mode	common	bg	Светъл режим
+line %1: '%2'<br><b>csv data does contain ##last-check-run## of table %3 ==> ignored</b>	common	bg	Ред %1: '%2'\n<b>данните в csv съдържат ##last-check-run## на таблица %3 ==> игнориран</b>
+line %1: '%2'<br><b>csv data does not match column-count of table %3 ==> ignored</b>	common	bg	Ред %1: '%2'\n<b>данните в csv не съвпадат с броя на колоните в таблицата %3 ==> игнориран</b>
+link	common	bg	Връзка
+link to each entry	common	bg	Връзка към всеки запис
+list	common	bg	Списък
+list members	common	bg	Списък с членове
+lithuania	common	bg	Литва
+load more links ...	common	bg	Зареждане на още връзки...
+loading	common	bg	зареждане
+local	common	bg	Локален
+locations	common	bg	местоположения
+login	common	bg	Влизане (Login)
+login rejected by epl firewall, please contact your administrator	common	bg	Входът е отхвърлен от защитната стена на EGroupware, моля, свържете се с вашия администратор.
+loginid	common	bg	Име на потребител
+logout	common	bg	Изход
+lost login id	common	bg	Загубено име на потребител
+lost password	common	bg	Загубена парола
+low	common	bg	Нисък
+lowest	common	bg	Най-ниско
+luxembourg	common	bg	Люксембург
+macau	common	bg	Макао
+macedonia, the former yugoslav republic of	common	bg	Македония
+madagascar	common	bg	Мадагаскар
+mail domain, eg. "%1"	common	bg	пощенски домейн, например "%1"
+mailvelope addon installation failed! please try again.	common	bg	Инсталацията на добавката Mailvelope не е успешна! Моля, опитайте отново.
+mailvelope addon installation succeded. now you may configure the options.	common	bg	Инсталацията на добавката Mailvelope е успешна. Сега можете да конфигурирате опциите.
+main category	common	bg	Основна категория
+maintainer	common	bg	Поддържа се от
+malawi	common	bg	Малави
+malaysia	common	bg	Малайзия
+maldives	common	bg	Малдивски острови
+mali	common	bg	Мали
+malta	common	bg	Малта
+march	common	bg	Март
+marshall islands	common	bg	Маршалски острови
+martinique	common	bg	Мартиника
+mauritania	common	bg	Мавритания
+mauritius	common	bg	Мавриций
+maximum size for uploads	filemanager	bg	Максимален размер за качване
+may	common	bg	Май
+mayotte	common	bg	Майот
+medium	common	bg	Средно
+menu	common	bg	Меню
+merge	common	bg	Сливане
+merge & send	common	bg	Сливане и изпращане
+merge individually	common	bg	Сливане поотделно
+merge options	common	bg	Опции за сливане
+merged document filename	preferences	bg	Име на файла на обединения документ
+message	common	bg	Съобщение
+mexico	common	bg	Мексико
+micronesia, federated states of	common	bg	Микронезия
+minute	common	bg	минута
+minutes	common	bg	минути
+mode	common	bg	Режим
+moldova, republic of	common	bg	Молдовска Република
+monaco	common	bg	Монако
+monday	common	bg	Понеделник
+mongolia	common	bg	Монголия
+montenegro	common	bg	Черна гора
+montserrat	common	bg	Монтсерат
+more	common	bg	Още
+morocco	common	bg	Мароко
+move	common	bg	Преместете
+moved %1 children from directory fs_id=%2 to %3	admin	bg	Преместване на %1 деца от папка fs_id=%2 в %3
+moved unconnected %1 %2 to %3.	admin	bg	Преместена несвързана папка %1 %2 в %3.
+mozambique	common	bg	Мозамбик
+multiple	common	bg	множество
+my account	common	bg	Моят акаунт
+myanmar	common	bg	Мианмар
+name	common	bg	Име
+name of the user, eg. "%1"	common	bg	Име на потребителя, например "%1"
+namibia	common	bg	Намибия
+nauru	common	bg	Науру
+nepal	common	bg	Непал
+netherlands	common	bg	Холандия
+netherlands antilles	common	bg	Холандски Антили
+never	common	bg	Никога
+new	common	bg	Нова
+new caledonia	common	bg	Нова Каледония
+new egroupware release %1 available	common	bg	Налична е нова версия на EGroupware %1
+new entry added sucessfully	common	bg	Новият запис е добавен успешно
+new main category	common	bg	Нова основна категория
+new password	common	bg	Нова парола
+new search	common	bg	Ново търсене
+new value	common	bg	Нова стойност
+new zealand	common	bg	Нова Зеландия
+next	common	bg	Следващ
+next page	common	bg	Следваща страница
+nicaragua	common	bg	Никарагуа
+niger	common	bg	Нигер
+nigeria	common	bg	Нигерия
+niue	common	bg	Ниуе
+no	common	bg	Не
+no - cancel	common	bg	Не - Отменя
+no entries found, try again ...	common	bg	няма резултати, опитайте отново ...
+no filters	common	bg	Без филтри
+no history for this record	common	bg	Няма история за този запис
+no matches found	common	bg	Не са открити съвпаденияn.
+no response from server: your data is probably not saved	common	bg	Няма отговор от сървъра: данните ви вероятно НЕ са запазени.
+no results match	common	bg	Няма съвпадение на резултатите
+no rights to export more than %1 entries!	common	bg	Нямате право да експортирате повече от %1 записи!
+no row to swap with !!!	common	bg	Няма ред, с който да се размени!
+no savant2 template directories were found in:	common	bg	Не са намерени Savant2 template директории в:
+no subject	common	bg	Няма Относно
+none	common	bg	Няма
+norfolk island	common	bg	Остров Норфолк
+normal	common	bg	Нормален
+northern mariana islands	common	bg	Северни Мариански острови
+norway	common	bg	Норвегия
+not	common	bg	не е
+not a user yet? register now	common	bg	Все още не сте потребител? Регистрирайте се сега
+not assigned	common	bg	не е назначен
+not readable %1 entry of user %2	common	bg	Не е позволено четене на %1 от потребител %2
+note	common	bg	Бележка
+notes	common	bg	Бележки
+notifications	common	bg	известяване
+notify window	common	bg	Прозорец за известяване
+notify your administrator to correct this situation	common	bg	Съобщете на Вашия Администратор да коригира този проблем.
+november	common	bg	Ноември
+october	common	bg	Октомври
+ok	common	bg	OK
+old password	common	bg	Стара парола
+old value	common	bg	Стара стойност
+oman	common	bg	Оман
+on *nix systems please type: %1	common	bg	На *nix системи напишете: %1
+on mouse over	common	bg	При посочване с мишката
+only private	common	bg	само "лични"
+only supported by a few fully conformant clients (eg. from apple). if you have to enter a url, it will most likely not be supported!	groupdav	bg	Поддържа се само от няколко напълно съвместими клиенти (например от Apple). Ако трябва да въведете URL адрес, той най-вероятно няма да се поддържа!
+only yours	common	bg	Cамо Вашите
+oops! you caught us in the middle of system maintainance.	common	bg	Съжалаваме, в момента се извършва профилактика на системата.
+open	common	bg	отвори
+open existing contact	common	bg	Отваряне на съществуващ контакт
+open notify window	common	bg	Отваряне на прозореца за известяване
+open popup window	common	bg	Отваряне на "изскачащ" прозорец
+open the online help.	common	bg	Отваряне на онлайн помощ
+openidconnect login successful, but user '%1' does not exist in egroupware, and automatic user creating is disabled!	common	bg	Входът в OpenID Connect е успешен, но потребител '%1' НЕ съществува в EGroupware, а автоматичното създаване на потребители е деактивирано!
+operator	common	bg	Оператор
+optional note about the link	common	bg	Незадължителна бележка за връзката
+options	common	bg	Опции
+or	common	bg	или
+order to navigating by tab key through the form	common	bg	Ред за навигиране чрез клавиша tab през формуляра
+ordered list	common	bg	Подреден списък
+original	common	bg	Оригинал
+other	common	bg	Други
+overview	common	bg	Преглед
+owner	common	bg	Собственик
+ownership	common	bg	Собственост
+page	common	bg	Страница
+page was generated in %1 seconds	common	bg	Страницата беше създадена за %1 секунди
+pakistan	common	bg	Пакистан
+palau	common	bg	Палау
+palestinian territory, occupied	common	bg	Окупирани Палестински Територии
+panama	common	bg	Панама
+papua new guinea	common	bg	Папуа Нова Гвинея
+paraguay	common	bg	Парагвай
+parcel	common	bg	Колет
+parent category	common	bg	Родителска категория
+password	common	bg	Парола
+password could not be changed	common	bg	Паролата не може да бъде сменена!
+password has been updated	common	bg	Паролата беше обновена.
+password must contain at least %1 lowercase letters	common	bg	Паролата трябва да съдържа поне %1 малки букви.
+password must contain at least %1 numbers	common	bg	Паролата трябва да съдържа поне %1 цифри.
+password must contain at least %1 special characters	common	bg	Паролата трябва да съдържа поне %1 специални символа.
+password must contain at least %1 uppercase letters	common	bg	Паролата трябва да съдържа поне %1 главни букви.
+password must have at least %1 characters	common	bg	Паролата трябва да съдържа поне %1 символа.
+path to user and group files has to be outside of the webservers document-root!!!	common	bg	Пътят до файловете на потребители и групи ТРЯБВА ДА БЪДЕ ИЗВЪН Document Root на WEB сървъра!
+permission denied!	common	bg	Нямате право на достъп!
+permission denied! this is an administration only feature.	common	bg	Разрешението е отказано! Това е функция само за администрацията.
+permissions to the files/users directory	common	bg	Права на файловете / потребителите на директория
+permisson denied!	common	bg	Нямате право на достъп!
+personal	common	bg	Личен
+peru	common	bg	Перу
+pg down	common	bg	Lehekülg alla
+pg up	common	bg	Lehekülg üles
+pgp encryption	common	bg	PGP krüpteerimine
+pgp encryption installation	common	bg	PGP krüpteerimise paigaldamine
+philippines	common	bg	Филипини
+phone number	common	bg	телефонен номер
+pitcairn	common	bg	Острови Питкерн
+placeholders	common	bg	Заместващи символи
+play/pause	common	bg	Възпроизвеждане/пауза
+please %1 by hand	common	bg	Моля %1 ръчно
+please enter a name	common	bg	Моля въведете име!
+please remember to use '%1' as username for local login's from now on!	common	bg	Моля, не забравяйте да използвате '%1' като потребителско име за локално влизане от сега нататък!
+please run setup to become current	common	bg	Моля минете през "инсталация", за да обновите
+please select	common	bg	Моля изберете
+please set your global preferences	common	bg	Моля задайте общите си настройки!
+please set your preferences for this application	common	bg	Моля задайте настройките си за това приложение!
+please type %1 more characters	common	bg	Palun sisestage veel %1 tähemärk(id)
+please type 1 more character	common	bg	Palun sisestage veel 1 tähemärk
+please wait...	common	bg	Моля изчакайте ...
+please, check back with us shortly.	common	bg	Моля, опитайте след малко.
+poland	common	bg	Полша
+portugal	common	bg	Португалия
+postal	common	bg	Пощенски
+powered by	common	bg	Работи с
+preference	common	bg	Предпочитания
+preferences	common	bg	Настройки
+preferences for the %1 template set	preferences	bg	Предпочитания за набор от шаблони %1
+preview with entry	common	bg	Предварителен преглед с въвеждане
+previous page	common	bg	Предишна страница
+primary style-sheet:	common	bg	Основен набор стилове (style-sheet):
+print	common	bg	Печат
+print orientation	common	bg	Ориентация
+priority	common	bg	Приоритет
+private	common	bg	Личен
+programs	common	bg	Програми
+project	common	bg	Проект
+properties	common	bg	Свойства
+public	common	bg	общ
+puerto rico	common	bg	Пуерто Рико
+qatar	common	bg	Катар
+quick add	common	bg	Бързо добавяне
+radiobutton	common	bg	Радио бутон
+read	common	bg	Четене
+read a single entry by passing the id and fieldlist.	common	bg	Четене на единичен запис чрез подаване на ID и списък с полета.
+read this list of methods.	common	bg	Четене на списъкът с методи
+reading	common	bg	четене
+register	common	bg	Регистрация
+regular	common	bg	Стандартен
+reject	common	bg	Отхвърляне
+remember me	common	bg	Запомни ме
+remove selected accounts	common	bg	премахване на избраните акаунти
+remove shortcut	common	bg	Премахване на Shortcut-и
+remove this link (not the entry itself)	common	bg	Премахване на връзката (не и на записа)
+rename	common	bg	Преименуване
+repeat password	common	bg	Повтаряне на паролата
+replace	common	bg	Замяна
+replace with	common	bg	Замяна с
+reset	common	bg	Нулиране
+resources	common	bg	Ресурси
+returns a full list of accounts on the system.  warning: this is return can be quite large	common	bg	Пълен списък на потребителите на системата. Внимание: списъкът може да бъде много дълъг.
+returns an array of todo items	common	bg	Връща масив с Предстоящи
+returns struct of users application access	common	bg	Връща структура с достъпа на потребителите до приложенията
+reunion	common	bg	Реюнион
+right	common	bg	Дясно
+romania	common	bg	Румъния
+russian federation	common	bg	Руска Федерация
+rwanda	common	bg	Руанда
+saint helena	common	bg	Света Елена
+saint kitts and nevis	common	bg	Сейнт Китс и Невис
+saint lucia	common	bg	Санта Лучия
+saint pierre and miquelon	common	bg	Сейнт Пиер и Микелон
+saint vincent and the grenadines	common	bg	Сейнт Винсент и Гренадини
+samoa	common	bg	Самоа
+san marino	common	bg	Сан Марино
+sao tome and principe	common	bg	Сао Томе и Принсипе
+saturday	common	bg	Събота
+saudi arabia	common	bg	Саудитска Арабия
+save	common	bg	Запис
+save as pdf	common	bg	Записване като PDF
+save as zip	common	bg	Записване като ZIP
+saved column sizes to preferences.	common	bg	Запазете размерите на колоните в предпочитанията.
+search	common	bg	Търсене
+search %1 '%2'	common	bg	Търсене на %1 '%2'
+search accounts	common	bg	Търсене в акаунтите
+search for '%1'	common	bg	Търсене на '%1'
+search or select accounts	common	bg	търсене или избор на акаунти
+second	common	bg	секунда
+section	common	bg	Секция
+select	common	bg	Изберете
+select all	common	bg	Избиране на всичко
+select all %1 %2 for %3	common	bg	Избор на всички %1 %2 за %3
+select an app to search in	common	bg	Изберете приложение, в което да се търси
+select an entry to link with	common	bg	Изберете запис, с който да се свърже
+select category	common	bg	Изберете категория
+select date	common	bg	Изберете дата
+select group	common	bg	Изберете група
+select home email address	common	bg	Изберете домашен e-mail адрес
+select multiple accounts	common	bg	изберете няколко акаунта
+select one	common	bg	Моля, изберете
+select the default height for the application windows	common	bg	Изберете височина по подразбиране за прозорците на приложението.
+select the default width for the application windows	common	bg	Изберете ширина по подразбиране за прозорците на приложението.
+select user	common	bg	Изберете потребител
+select work email address	common	bg	Изберете служебен e-mail адрес
+selection	common	bg	Избор
+selection of files can only be done in one folder.  %1 files unselected.	common	bg	Избирането на файлове може да се извърши само в една папка. %1 файлове не са избрани.
+send	common	bg	Изпращане
+senegal	common	bg	Сенегал
+september	common	bg	Септември
+serbia	common	bg	Сърбия
+server %1 has been added	common	bg	Сървърът %1 е добавен.
+server answered. processing response...	common	bg	Получен отговор от сървъра. Обработка ...
+server contacted. waiting for response...	common	bg	Установена връзка със сървъра. Очакваме отговор ...
+server name	common	bg	Име на сървър
+session has been killed	common	bg	Сесията е премахната.
+set as default	common	bg	По подразбиране
+setup	common	bg	Настройка
+setup main menu	common	bg	Главно меню за настройка
+seychelles	common	bg	Сейшелски острови
+show	common	bg	Покажи
+show all	common	bg	показване на всички
+show all categorys	common	bg	Показване на всички категории
+show page generation time	common	bg	Показване на времето за създаване на страниците
+show page generation time on the bottom of the page?	common	bg	Да се показва ли най-отдолу времето за създаване на страниците.
+show page generation time?	common	bg	Да се показва ли времето за генериране на страниците
+show password	common	bg	Показване на парола
+show/hide	common	bg	показване/скриване на страничната лента
+showing %1	common	bg	показване на %1
+showing %1 - %2 of %3	common	bg	показване на %1 до %2 от %3
+sierra leone	common	bg	Сиера Леоне
+sign up	common	bg	Регистрирайте се
+simple	common	bg	Опростен
+singapore	common	bg	Сингапур
+site configuration	common	bg	Конфигурация
+size	common	bg	Размер
+slovakia	common	bg	Словакия
+slovenia	common	bg	Словения
+solomon islands	common	bg	Соломонови острови
+somalia	common	bg	Сомалия
+sorry, your login has expired	login	bg	Съжаляваме, сесията Ви е изтекла.
+south africa	common	bg	Южна Африка
+south georgia and the south sandwich islands	common	bg	Южна Джорджия и Южни Сандвичеви острови
+spain	common	bg	Испания
+spreadsheets	common	bg	Електронни таблици
+sri lanka	common	bg	Шри-Ланка
+start a new search, cancel this link	common	bg	Започва ново търсене, отказва тази връзка
+start date	common	bg	Начална дата
+start time	common	bg	Начален час
+start with	common	bg	започва с
+starting up...	common	bg	Стартиране ...
+status	common	bg	Състояние
+stretched	common	bg	разтегнат
+subject	common	bg	Относно
+submit	common	bg	Изпращане
+substitutions and their meanings:	common	bg	Замествания и тяхното значение:
+sudan	common	bg	Судан
+sunday	common	bg	Неделя
+suriname	common	bg	Суринам
+svalbard and jan mayen	common	bg	Шпицберген и Ян Майен
+swaziland	common	bg	Свазиленд
+sweden	common	bg	Швеция
+switzerland	common	bg	Швейцария
+syrian arab republic	common	bg	Сирия
+table properties	common	bg	Свойства на таблицата
+taiwan	common	bg	Тайван/Тайпе
+tajikistan	common	bg	Таджикистан
+tanzania, united republic of	common	bg	Обединена Република Танзания
+template	common	bg	Шаблон
+templates	common	bg	Шаблони
+text color:	common	bg	Цвят на текста:
+thailand	common	bg	Тайланд
+the following applications require upgrades	common	bg	Следните приложения имат нужда от обновяване
+the mail server returned	common	bg	Пощенският сървър върна следното съобщение
+this name has been used already	common	bg	Това име вече е използвано!
+this will reset toolbar preferences for all users and set them to configured default prefs.	common	bg	Това ще нулира настройките на лентата с инструменти за всички потребители и ще ги зададе на конфигурираните по подразбиране настройки.
+thursday	common	bg	Четвъртък
+time	common	bg	Време
+time zone	common	bg	Часови пояс
+time zone offset	common	bg	Отместване на часовия пояс
+title	common	bg	Заглавие
+to	common	bg	До
+to correct this error for the future you will need to properly set the	common	bg	За да отстраните тази грешка е необходимо правилно да настроите
+to go back to the msg list, click <a href= %1 >here</a>	common	bg	За връщане към списъка със съобщения, натиснете <a href="%1">тук</a>
+to start the db-tools	common	bg	Стартиране на инструментите на DB
+to start the etemplate editor	common	bg	Стартиране на редактора на eTemplate
+to start the search	common	bg	Стартиране на търсене
+today	common	bg	Днес
+todays date, eg. "%1"	common	bg	днешна дата, напр. "%1"
+togo	common	bg	Того
+tokelau	common	bg	Токелау
+tonga	common	bg	Тонга
+too many rows selected.<br />select all, or less than %1 rows	common	bg	Избрани са твърде много редове.\nИзберете всички или по-малко от %1 редове
+too many unsucessful attempts to login: %1 for the user '%2', %3 for the ip %4	common	bg	Твърде много неуспешни опита за влизане: %1 за потребител '%2', %3 от IP адрес %4
+toolbar settings	common	bg	Настройки на лентата с инструменти
+top	common	bg	Горе
+total	common	bg	общо
+total: %1 successful: %2 failed: %3 skipped: %4	common	bg	Общо: %1 Успешно: %2 Неуспешно: %3 Пропуснато: %4
+tree	common	bg	Дърво
+trinidad and tobago	common	bg	Тринидад и Тобаго
+tu	common	bg	Tu
+tuesday	common	bg	Вторник
+tunisia	common	bg	Тунис
+turkey	common	bg	Турция
+turkmenistan	common	bg	Туркменистан
+turks and caicos islands	common	bg	Острови Търкс и Кайкос
+tuvalu	common	bg	Тувалу
+type	common	bg	Тип
+type of the column	common	bg	Вид на колоната
+uganda	common	bg	Уганда
+ukraine	common	bg	Украйна
+underline	common	bg	Подчертаване
+united arab emirates	common	bg	Обединени Арабски Емирства
+united kingdom	common	bg	Великобритания
+united states	common	bg	Съединени Американски Щати
+united states minor outlying islands	common	bg	Малки далечни острови на САЩ
+unknown	common	bg	Неизвестен
+unlink	common	bg	Премахва връзка
+update	common	bg	Обновяване
+update a single entry by passing the fields.	common	bg	Актуализация на единичен запис чрез предаване на полетата
+upload	common	bg	Качване
+upload directory does not exist, or is not writeable by webserver	common	bg	Директорията за Upload не съществува или не е позволен запис за WEB сървъра.
+upload requires the directory to be writable by the webserver!	common	bg	За Upload е необходим достъп за запис от WEB сървъра!
+url	common	bg	WEB адр.
+uruguay	common	bg	Уругвай
+use button to search for	common	bg	Използвайте бутона за търсене на
+use button to search for address	common	bg	Използвайте бутона за търсене на адрес
+use button to search for calendarevent	common	bg	Използвайте бутона за търсене на събитие в календара
+use button to search for project	common	bg	Използвайте бутона за търсене на Проект
+user	common	bg	Потребител
+user accounts	common	bg	потребителски акаунти
+user groups	common	bg	групи
+username	common	bg	Потребителско име
+users	common	bg	потребители
+users choice	common	bg	По избор на потребителя
+uzbekistan	common	bg	Узбекистан
+vanuatu	common	bg	Вануату
+venezuela	common	bg	Венецуела
+version	common	bg	Версия
+videos	common	bg	Видеоклипове
+viet nam	common	bg	Виетнам
+view	common	bg	Преглед
+view this linked entry in its application	common	bg	показва свързания запис в съотв. приложение
+virgin islands, british	common	bg	Британски Вирджински острови
+virgin islands, u.s.	common	bg	Американски Вирджински острови
+wallis and futuna	common	bg	Уолис и Футуна
+wednesday	common	bg	Сряда
+welcome	common	bg	Добре дошли
+western sahara	common	bg	Западна Сахара
+when you merge entries into documents, they will be stored here. if no directory is provided, they will be stored in your home directory (%1)	preferences	bg	Когато обединявате записи в документи, те ще се съхраняват тук. Ако не е предоставена папка, те ще се съхраняват в домашната ви директория (%1)
+when you say yes the home and logout buttons are presented as applications in the main top applcation bar.	common	bg	Ако отговорите ДА бутоните Home и Logout ще се появят като приложения в горната главна лента на приложенията.
+which groups	common	bg	Кои групи
+whole query	common	bg	всички резултати
+width	common	bg	Ширина
+wk	common	bg	Седм.
+work email	common	bg	служебен e-mail
+would you like to display the page generation time at the bottom of every window?	common	bg	Желаете ли да се изобразява времето за генериране на страницата в долната част на всеки прозорец
+writing	common	bg	запис
+written by:	common	bg	Написано от:
+year	common	bg	Година
+yemen	common	bg	Йемен
+yes	common	bg	Да
+yes - delete	common	bg	Да - Изтриване
+yes - delete including sub-entries	common	bg	Да - Изтриване с под-записите
+you are required to change your password during your first login	common	bg	Трябва да смените паролата си при първото влизане
+you can respond by visiting:	common	bg	За преглед посетете
+you have been successfully logged out	login	bg	Излизането ви от системата приключи успешно.
+you have not entered a title	common	bg	Не сте въвели заглавие.
+you have not entered a valid date	common	bg	Не сте въвели валидна дата.
+you have not entered a valid time of day	common	bg	Не сте въвели валидно часово време.
+you have not entered participants	common	bg	Не сте въвели участници.
+you have selected an invalid date	common	bg	Избрали сте невалидна дата!
+you have selected an invalid main category	common	bg	Избрали сте невалидна основна категория!
+you have successfully logged out	common	bg	Излязохте успешно.
+you need to add the webserver user '%1' to the group '%2'.	common	bg	Необходимо е да добавите потребителя на WEB сървъра '%1' към групата '%2'.
+you need to be an egroupware administrator to access this functionality!	common	bg	Необходимо е да сте администратор в EGroupware за достъп до тези функции!
+you've tried to open the egroupware application: %1, but you have no permission to access this application.	common	bg	Опитахте да отворите приложение на EGroupware: %1, но нямате права за достъп до него.
+your account has been updated with new data from your identity provider.	common	bg	Teie kontot on uuendatud teie identiteedipakkuja uute andmetega.
+your browser is not up-to-date (javascript es6 compatible), you may experience some of the features not working.	common	bg	Teie brauser ei ole ajakohane (JavaScript ES6-ga ühilduv), mõned funktsioonid ei pruugi toimida.
+your key has been restored successfully.	common	bg	Teie võti on edukalt taastatud.
+your message could <b>not</b> be sent!<br>	common	bg	Писмото ви <b>не може</b> да бъде изпратено!\n
+your message has been sent	common	bg	Писмото ви беше изпратено.
+your password does not have required strength of %1 character classes and minimum length of %2 characters.	common	bg	Вашата парола няма необходимата сила от класове символи %1 и минимална дължина от %2 символа.
+your password does not have required strength:	common	bg	Вашата парола не притежава необходимата сила:
+your password failed the following criteria:	common	bg	Вашата парола не отговаря на следните критерии:
+your password is about to expire in %1 days, you may change your password now	common	bg	Вашата парола изтича след %1 дни, можете да смените паролата си сега.
+your password might not match the password policy.	common	bg	Вашата парола изтича след %1 дни, можете да смените паролата си сега.
+your search returned %1 matchs	common	bg	търсенето ви върна %1 съвпадения
+your search returned 1 match	common	bg	търсенето ви върна 1 съвпадение
+your session timed out, please log in again	login	bg	Сесията ви е прекратена, моля, влезте отново.
+your settings have been updated	common	bg	Настройките ви са обновени.
+zambia	common	bg	Замбия
+zimbabwe	common	bg	Зимбабве
+zoom	common	bg	Увеличаване/намаляне

@@ -1,0 +1,534 @@
+%1 %2 rights for %3 on %4 to %5	admin	no	%1 %2 rettigheter for %3 på %4 til %5
+%1 access to other data	admin	no	%1 tilgang til andre data
+%1 accounts being activated	admin	no	%1 kontoer som aktiveres
+%1 acl entries deleted.	admin	no	%1 ACL-oppføringer slettet.
+%1 acl records of not (longer) existing accounts deleted.	admin	no	%1 ACL-oppføringer for ikke lenger eksisterende kontoer slettet.
+%1 categories of not (longer) existing accounts deleted.	admin	no	%1 kategorier av ikke (lenger) eksisterende kontoer slettet.
+%1 category '%2' %3	admin	no	%1 kategori '%2' %3
+%1 category(s) %2	admin	no	%1 kategori(er) %2
+%1 category(s) %2, %3 failed because of insufficent rights !!!	admin	no	%1 kategori(er) %2, %3 mislyktes på grunn av utilstrekkelige rettigheter!
+%1 class not instanciated	admin	no	%1 klasse ikke installert
+%1 entries deleted	admin	no	%1 oppføringer slettet
+%1 group %2	admin	no	%1 gruppe %2
+%1 is no command!	admin	no	%1 er ingen kommando!
+%1 log entries deleted.	admin	no	%1 loggoppføringer slettet.
+%1 mail credentials deleted	admin	no	%1 e-post-legitimasjon slettet
+%1 not found or not executable !!!	admin	no	Fant ikke %1, eller den er ikke kjørbar!
+%1 phrases saved.	admin	no	%1 setninger lagret.
+%1 rights for %2 and applications %3	admin	no	%1 rettigheter for %2 og applikasjon(er) %3 .
+%1 run rights for applications	admin	no	%1 kjørerettigheter for applikasjoner
+%1 sessions killed	admin	no	%1 økter avsluttet.
+%1 successful	admin	no	%1 vellykket
+%1 token %2.	admin	no	%1 token %2.
+%1 user %2	admin	no	%1 bruker %2
+(de)activate mail accounts	admin	no	(de)aktivere e-postkontoer
+(no subject)	admin	no	(uten emne)
+access token revoked.	admin	no	Tilgangstoken tilbakekalt.
+account	admin	no	Konto
+account active	admin	no	Aktiv konto
+account has been created	common	no	Konto er opprettet
+account has been deleted	common	no	Konto er slettet
+account has been updated	common	no	Konto er oppdatert
+account list	admin	no	Kontoliste
+account permissions	admin	no	Kontotillatelser
+account preferences	admin	no	Kontopreferanser
+acl csv export	admin	no	ACL CSV-eksport
+acl manager	admin	no	ACL leder
+acl rights	common	no	ACL rettigheter
+activate	admin	no	Aktiviser
+active this token again	admin	no	Aktiver dette tokenet igjen
+add a category	admin	no	Legg til kategori
+add a group	admin	no	Legg til gruppe
+add a new account.	admin	no	Legg til ny konto
+add a subcategory	admin	no	Legg til underkategori
+add a user	admin	no	Legg til bruker
+add account	admin	no	Legg til konto
+add application	admin	no	Legg til applikasjon
+add auto-created users to this group ('default' will be attempted if this is empty.)	admin	no	Legg til auto-opprettede brukere til denne gruppen ('Default' er standard hvis tom.)
+add global category	admin	no	Legg til global kategori
+add global category for %1	admin	no	Legg til global kategori for %1
+add group	admin	no	Legg til gruppe
+add new account	admin	no	Legg til ny konto
+add new application	admin	no	Legg til ny applikasjon
+add peer server	admin	no	Legg til Peer Tjener
+add profile	admin	no	Legg til profil
+add sub-category	admin	no	Legg til underkategori
+add to group	admin	no	Legg til i gruppe
+add user	admin	no	Legg til bruker
+add user or group	admin	no	Legg til bruker eller gruppe
+admin dn	admin	no	Admin DN
+admin email	admin	no	Admin E-post
+admin email addresses (comma-separated) to be notified about the blocking (empty for no notify)	admin	no	Admin e-post adresser (komma-separert) som blir varslet om blokkering (ingen varsler hvis tom)
+admin name	admin	no	Admin Navn
+admin password	admin	no	Admin passord
+admin queue and history	admin	no	Administratorkø og historikk
+admins	admin	no	Administratorer
+advanced options	admin	no	Avanserte valg
+after how many unsuccessful attempts to login, an account should be blocked (default 3) ?	admin	no	Etter hvor mange mislykkede forsøk på å logge inn skal en konto blokkeres. Standard = 3
+after how many unsuccessful attempts to login, an ip should be blocked (default 15) ?	admin	no	Etter hvor mange mislykkede forsøk på å logge inn en IP blir sperret (standard 3)?
+aliases	admin	no	Alias
+all applications	admin	no	Samtlige programmer
+all records and account information will be lost!	admin	no	All historie og brukerinformasjon vil gå tapt!
+all users	admin	no	Alle brukere
+allow anonymous access to this app	admin	no	Tillat anonym tilgang til denne applikasjonen
+allow the user to store his password under 'security & passwords' for singlesignon.	admin	no	Tillat brukeren å lagre passordet sitt under «Sikkerhet og passord» for SingleSignOn.
+allow user to set 'remember me' token	admin	no	Tillat brukeren å angi «Husk meg»-token
+alternate email address	admin	no	Alternativ e-mailadresse
+anonymous user	admin	no	Anonym bruker
+anonymous user (not shown in list sessions)	admin	no	Anonym Bruker (vises ikke i sesjonsliste)
+anonymous user. not shown in list sessions.	admin	no	Anonym bruker. Vises ikke i listeøkter
+appearance	admin	no	Visning
+application	admin	no	Applikasjon
+application name	admin	no	Applikasjonsnavn
+application title	admin	no	Applikasjonstittel
+applications	admin	no	Applikasjoner
+applications list	admin	no	Applikasjoneliste
+apply the changes	admin	no	Oppdater endringene
+are you sure you want to delete the application %1 ?	admin	no	Er du sikker på at du vil slette applikasjon %1 ?
+are you sure you want to delete this account ?	admin	no	Er du sikker på at du vil slette denne kontoen?
+are you sure you want to delete this application ?	admin	no	Er du sikker på at du vil slette denne applikasjonen?
+are you sure you want to delete this category ?	common	no	Er du sikker på at du vil slette denne kategorien?
+are you sure you want to delete this global category ?	admin	no	Er du sikker på at du vil slette denne globale kategorien?
+are you sure you want to delete this group ?	admin	no	Er du sikker på du vil slette denne gruppen?
+are you sure you want to delete this server?	admin	no	Er du sikker på at du vil slette denne tjeneren?
+are you sure you want to kill this session ?	admin	no	Er du sikker på at du vil avslutte denne sesjonen?
+async services last executed	admin	no	Asynkron tjeneste sist utført
+asynchronous timed services	admin	no	Asynkrone tidsinnstilte tjenester
+asyncservices not yet installed or other error (%1) !!!	admin	no	Asynkrone tjenester er ikke installert, eller annen feil er oppstått (%1)!
+attempt to use correct mimetype for ftp instead of default 'application/octet-stream'	admin	no	Forsøk å bruke korrekt MIMEtype for FTP istedenfor standard 'application/octet-stream'
+authentication / accounts	admin	no	Autorisasjon / Kontoer
+auto create account records for authenticated users	admin	no	Opprett kontoer for autoriserte brukere automatisk
+bi-dir passthrough	admin	no	bi-mappe gjennomgang
+bi-directional	admin	no	bi-direksjon
+blocking after wrong password	admin	no	Blokkering etter feil passord
+bottom	admin	no	Bunn
+bulk changes	admin	no	Masseendringer
+bulk password reset	admin	no	Masse tilbakestilling av passord
+calculate next run	admin	no	Kalkuler neste gjennomgang
+can be used to show groups by container, if enabled	admin	no	Kan brukes til å vise grupper etter container, hvis aktivert
+can change password	admin	no	Kan endre passord
+cancel testjob!	admin	no	Avbryt TestJob!
+categories list	admin	no	Kategoriliste
+category %1 has been saved !	admin	no	Kategori %1 er lagret
+category list	admin	no	Kategoriliste
+certificate	admin	no	Sertifikat
+certificate details	admin	no	Detaljer om sertifikatet
+certificate validation in days	admin	no	Sertifikatvalidering i dager
+change access	admin	no	Endre tilgangsrettigheter
+change acl rights	admin	no	Endre ACL rettigheter
+change config settings	admin	no	Endre innstillinger for konfigurasjon
+change domain of email address and aliases	admin	no	Endre domenet til e-postadressen og aliasene
+change login screen message	admin	no	Endre melding på hovedside
+check ip address of all sessions	admin	no	Sjekk alle sesjoners IP-adresse
+check items to <b>%1</b> to %2 for %3	admin	no	Sjekk oppføringene til <b>%1</b> til %2 for %3
+clear security tokens	admin	no	Tøm sikkerhetstokener
+click to select a color	admin	no	Trykk for å velge farge
+color	admin	no	Farge
+comma-separated ip addresses white-listed from above blocking (:optional number of attempts)	admin	no	Kommaseparerte IP-adresser som er hvitlistet fra ovennevnte blokkering (:valgfritt antall forsøk)
+container	admin	no	Beholder
+continue	admin	no	Fortsette
+country	admin	no	Land
+country selection	admin	no	Velg land
+create group	admin	no	Lag Gruppe
+created	admin	no	Opprettet
+creates a new field	admin	no	Lager nytt felt
+crontab only (recomended)	admin	no	Kun crontab (anbefalt)
+current certificate	admin	no	Gjeldende sertifikat
+custom 1	admin	no	Egendefinert 1
+custom 2	admin	no	Egendefinert 2
+custom 3	admin	no	Egendefinert 3
+custom fields	admin	no	Egendefinerte Felter
+cyrus imap server	admin	no	Cyrus IMAP tjener
+data	admin	no	Data
+day	admin	no	Dag
+day of week<br>(0-6, 0=sun)	admin	no	Ukedag\n(0-6, 0=Søn)
+db backup and restore	admin	no	DB backup og restore
+default	admin	no	Standard
+default file system space per user	admin	no	Standard størrelse på filsystem per bruker
+default file system space per user/group ?	admin	no	Standrad størrelse på filsystem per bruker/gruppe?
+deinstall crontab	admin	no	Avinstaller crontab
+delete account	admin	no	Slett konto
+delete all records	admin	no	Slett alle instanser
+delete application	admin	no	Slett applikasjon
+delete category	admin	no	Slett kategori
+delete certificate	admin	no	Slett sertifikat
+delete group	admin	no	Slett gruppe
+delete peer server	admin	no	Slett peer tjener
+delete the category	admin	no	Slett denne kategorien
+delete the group	admin	no	Slett denne gruppen
+delete this category	admin	no	Slett denne kategorien
+delete this group	admin	no	Slett denne gruppen
+delete this user	admin	no	Slett denne brukere
+deleted	admin	no	slettet
+deletes this field	admin	no	Sletter dette feltet
+deliver extern	admin	no	Lever eksternt
+deny access	admin	no	Nekte adgang
+deny access to access log	admin	no	Nekt tilgang til tilgangslogg
+deny access to application registery	admin	no	Nekt tilgang til applikasjonsregister
+deny access to applications	admin	no	Nekt tilgang til applikasjoner
+deny access to asynchronous timed services	admin	no	Nekt tilgang til asynkrone tidsstyrte tjenester
+deny access to current sessions	admin	no	Nekt tilgang til nåværende sesjoner
+deny access to db backup and restore	admin	no	Nekt tilgang til DB backup og restore
+deny access to error log	admin	no	Nekt tilgang til feillogg
+deny access to global categories	admin	no	Nekt tilgang til globale kategorier
+deny access to groups	admin	no	Nekt tilgang til grupper
+deny access to home screen message	admin	no	Nekt tilgang til melding på hovedside
+deny access to peer servers	admin	no	Nekt tilgang til peer tjenere
+deny access to phpinfo	admin	no	Nekt tilgang til phpinfo
+deny access to site configuration	admin	no	Nekt tilgang til site konfigurasjon
+deny access to user accounts	admin	no	Nekt tilgang til brukerkontoer
+deny all users access to grant other users access to their entries ?	admin	no	Nekt alle brukere tilgang til å tillate andre brukere tilgang til deres innlegg
+description can not exceed 255 characters in length !	admin	no	Beskrivelse kan ikke overgå 255 karakterer!
+determines the order the fields are displayed	admin	no	Avgjør rekkefølge feltene vises i
+disable	admin	no	Deaktiver
+disable "auto completion" of the login form	admin	no	Deaktiver "autofullfør" i login vindu
+disabled (not recomended)	admin	no	Deaktivert (ikke anbefalt)
+display	admin	no	Vis
+do not delete the category and return back to the list	admin	no	IKKE slett denne kategorien og returner til listen
+domainname	admin	no	Domenenavn
+down	admin	no	Ned
+edit account	admin	no	Rediger konto
+edit application	admin	no	Rediger applikasjon
+edit email settings	admin	no	Rediger e-mail oppsett
+edit global category	admin	no	Rediger global kategori
+edit global category for %1	admin	no	Rediger global kategori for %1
+edit group	admin	no	Rediger gruppe
+edit group acl's	admin	no	Rediger gruppe ACL'er
+edit peer server	admin	no	Rediger peer tjener
+edit table format	admin	no	Rediger tabell format
+edit this category	admin	no	Rediger denne kategorien
+edit this group	admin	no	Rediger denne gruppen
+edit this user	admin	no	Rediger denne brukeren
+edit user	admin	no	Rediger bruker
+edit user account	admin	no	Rediger brukerkonto
+email account active	admin	no	E-mailkonto aktiv
+email address	admin	no	E-mailadresse
+enable	admin	no	Muliggjør
+enable debug-messages	admin	no	Aktiver debug-meldinger
+enable sieve	admin	no	Tillat Sieve
+enter a description for the category	admin	no	Angi en beskrivelse for kategorien
+enter some random text for app_session <br>encryption (requires mcrypt)	admin	no	Angi noe tilfeldig tekst for app_session \nkryptering (krever mcrypt)
+enter the background color for the login page	admin	no	Angi bakrunnsfarge for loginside
+enter the background color for the site title	admin	no	Angi bakgrunnsfarge for sidetittel
+enter the full path for temporary files.<br>examples: /tmp, c:\temp	admin	no	Angi full sti for midlertidige filer. \nEksempler: /tmp, C:\TEMP
+enter the full path for users and group files.<br>examples: /files, e:\files	admin	no	Angi full sti for bruker- og gruppefiler. \nEksempler: /filer, E:\FILER
+enter the hostname of the machine on which this server is running	admin	no	Angi maskinnavnet til maskinen denne serveren kjører på
+enter the location of egroupware's url.<br>example: http://www.domain.com/egroupware &nbsp; or &nbsp; /egroupware<br><b>no trailing slash</b>	admin	no	Angi URL'en for EGroupware. \nEksempel: https://egw.domene.com/egroupware   eller   /egroupware\n<b>Ingen avsluttende skråstrek</b>
+enter the search string. to show all entries, empty this field and press the submit button again	admin	no	Skriv inn søkestrengen. For å vise alle innlegg, tøm dette feltet og trykk på SEND knappen igjen
+enter the site password for peer servers	admin	no	Skriv inn site passord for peer tjenere
+enter the site username for peer servers	admin	no	Skriv inn sitens brukernavn for peer tjenere
+enter the title for your site	admin	no	Skriv inn sitens tittel
+enter the title of your logo	admin	no	Skriv inn logoens tittel
+enter the url where your logo should link to	admin	no	Skriv inn URL'en logoen skal linke til
+enter your default mail domain ( from: user@domain )	admin	no	Skriv inn ditt standard epost domene ( Fra: bruker@domene )
+enter your default mail domain (from: user@domain)	admin	no	Registrer ditt standard Emaildomene (fra: bruker@domene)
+enter your http proxy server	admin	no	Skriv inn HTTP proxy tjener
+enter your http proxy server port	admin	no	Skriv inn HTTP proxy tjener port
+enter your smtp server hostname or ip address	admin	no	Skriv inn din SMTP tjeners navn eller IP adresse
+enter your smtp server port	admin	no	Skriv inn din SMTP tjeners portnummer
+entry saved	admin	no	Registrering lagret
+error canceling timer, maybe there's none set !!!	admin	no	En feil oppstod ved kansellering av tidsur, kanskje ingen er angitt!
+error revoking token!	admin	no	Feil ved tilbakekalling av token!
+error saving the entry!!!	admin	no	Feil ved lagring av forekomst!
+error setting timer, wrong syntax or maybe there's one already running !!!	admin	no	En feil oppstod ved tidsinnstilling, feil syntaks eller kanskje en allerede kjører!
+error storing token!	admin	no	Feil ved lagring av token!
+error: %1 not found or other error !!!	admin	no	Feil: Fant ikke %1, eller annen feil
+event details follow	admin	no	Hendelses Detaljer Følger
+expires	admin	no	Går ut
+export certificate as p12	admin	no	Eksporter sertifikat som p12
+failed to change password.	admin	no	Passordet kunne ikke endres.
+fallback (after each pageview)	admin	no	Tilbakefall (etter hver sidevisning)
+false	admin	no	Falsk
+file space	admin	no	Filstørrelse
+file space must be an integer	admin	no	Filstørrelse på være en integer
+for the times above	admin	no	for tiden over
+for the times below (empty values count as '*', all empty = every minute)	admin	no	For tiden under (tomme verdier teller som '*', alle tomme = hvert minutt)
+force selectbox	admin	no	Tving frem selectbox
+forward also to	admin	no	Videresend også til
+forward email's to	admin	no	Videresend e-mailer til
+forward only	admin	no	Bare videresending
+full name	admin	no	Fullt Navn
+general	admin	no	Generell
+generate certificate	admin	no	Generer sertifikat
+generate new token and display it once after saving	admin	no	Generer nytt token og vis det én gang etter lagring
+global categories	common	no	Globale kategorier
+group ?	admin	no	Gruppe?
+group has been added	common	no	Gruppen er lagt til
+group has been deleted	common	no	Gruppen er slettet
+group has been updated	common	no	Gruppen er oppdatert
+group hidden from non-admins	admin	no	Gruppe skjult for ikke-admins
+group hierarchy	admin	no	Gruppehierarki
+group list	admin	no	Gruppeliste
+group manager	admin	no	Gruppeleder
+group name	admin	no	Gruppe Navn
+hide php information	admin	no	Gjem php informasjon
+home directory	admin	no	Startmappe
+home screen message	admin	no	Melding på hovedside
+host information	admin	no	Vertsinformasjon
+hour<br>(0-23)	admin	no	Time \n(0-23)
+how many days should entries stay in the access log, before they get deleted (default 90) ?	admin	no	Hvor mange dager skal innhold være i tilgangsloggen før de blir slettet (standard 90)?
+how many entries should non-admins be able to export (empty = no limit, no = no export)	admin	no	Hvor mange oppføringer skal ikke-administratorer kunne eksportere? Tom = ingen grense, Nei = ingen eksport
+how many minutes should an account or ip be blocked (default 1) ?	admin	no	Hvor mange minutter skal en konto eller IP være sperret(standard 30)?
+icon	admin	no	Ikon
+idle	admin	no	Idle
+if different from email address	admin	no	Hvis forskjellig fra e-postadressen
+if disabled existing tokens immediatly stop working.	admin	no	Hvis deaktiverte eksisterende tokens slutter umiddelbart å fungere.
+if no acl records for user or any group the user is a member of	admin	no	Dersom ingen ACL post for bruker eller noen gruppe bruker medlem av
+if using ldap, do you want to manage homedirectory and loginshell attributes?	admin	no	Om LDAP används, vill du hantera attribut för hemktalog och programskal?
+imap admin password	admin	no	IMAP Administrasjonspassord
+imap admin user	admin	no	IMAP Administrasjonsbruker
+imap server	admin	no	IMAP Tjener
+imap server hostname or ip address	admin	no	Tjenernavn eller IP-adresse for IMAP tjener
+imap server logintyp	admin	no	IMAP Tjener påloggingstype
+imap server port	admin	no	IMAP Tjenerport
+in mbyte	admin	no	i MByte
+install crontab	admin	no	Installer crontab
+installed applications	common	no	Installerte program
+installed crontab	admin	no	Installert crontab
+interface	admin	no	Brukergrensesnitt
+ip	admin	no	IP
+jobs	admin	no	Jobber
+kill	admin	no	Avslutt
+kill session	admin	no	Drep sesjon
+last %1 logins	admin	no	Siste %1 innlogginger
+last %1 logins for %2	admin	no	Siste %1 innlogginger for %2
+last login	admin	no	Siste login
+last login from	admin	no	Siste login fra
+last time read	admin	no	Lest siste gang
+last updated	admin	no	Sist oppdatert
+ldap accounts context	admin	no	LDAP konto kontekst
+ldap basedn	admin	no	LDAP base DN
+ldap default homedirectory prefix (e.g. /home for /home/username)	admin	no	LDAP Prefiks for standard hjemmekatalog (f.eks /home for /home/username)
+ldap default shell (e.g. /bin/bash)	admin	no	LDAP Standard skall (f.eks.  /bin/bash)
+ldap encryption type	admin	no	LDAP krypteringstype
+ldap groups context	admin	no	LDAP gruppe kontekst
+ldap host	admin	no	LDAP vert
+ldap root password	admin	no	LDAP rot-passord
+ldap rootdn	admin	no	LDAP root DN
+ldap server	admin	no	LDAP Tjener
+ldap server accounts dn	admin	no	LDAP Tjenerkonti DN
+ldap server admin dn	admin	no	LDAP Tjeneradmin. DN
+ldap server admin password	admin	no	LDAP Tjeneradmin. passord
+ldap server hostname or ip address	admin	no	Tjenernavn eller IP-adresse for LDAP tjener
+ldap settings	admin	no	LDAP Instillinger
+leave empty for no quota	admin	no	La stå tomt for ingen begrensning.
+leave empty to use oauth, if supported	admin	no	La det stå tomt for å bruke OAuth, hvis dette støttes
+leave the category untouched and return back to the list	admin	no	Forlat kategorien uberørt og returner tilbake til listen
+leave the group untouched and return back to the list	admin	no	Forlat gruppen uberørt og returner tilbake til listen
+leave without saveing the entry	admin	no	Avslutt uten å lagre innslaget
+leaves without saveing	admin	no	Avslutt uten å lagre
+length<br>rows	admin	no	Lengde\nKolonner
+lifetime of 'remember me' token	admin	no	Levetid for «Husk meg»-token
+list config settings	admin	no	Vis konfigurasjonsinnstillinger
+list current sessions	admin	no	Vis nåverende sesjoner
+list of current users	admin	no	Liste over brukere
+log user-agent and action of changes in history-log of entries	admin	no	Logg brukeragent og endringer i historikkloggen for oppføringer
+login history	admin	no	Login historie
+login message	admin	no	Login melding
+login screen	admin	no	Login side
+login shell	admin	no	Login skall
+login time	admin	no	Login Tid
+loginid	admin	no	LoginID
+mail settings	admin	no	E-post innstillinger
+main email-address	admin	no	E-mailadresse på forsiden
+manager	admin	no	Manager
+maximum account id (e.g. 65535 or 1000000)	admin	no	Maksimal kontoID (f.eks. 65535 eller 100000)
+members	admin	no	Medlemmer
+message has been updated	admin	no	Meldingen er oppdatert
+method	admin	no	Metode
+minimum account id (e.g. 500 or 100, etc.)	admin	no	Minimum kontoident (f.eks. 100, 500 osv.)
+minute	admin	no	Minutt
+mode	admin	no	Modus
+modified	admin	no	Endret
+month	admin	no	Måned
+name must not be empty !!!	admin	no	Navn kan ikke være tomt!
+name of organisation	admin	no	Navn på organisasjon
+new group name	admin	no	Nytt gruppe navn
+new name	admin	no	Nytt navn
+new password [ leave blank for no change ]	admin	no	Nytt passord [ Ingenting hvis ingen forandring ]
+next run	admin	no	Neste kjøring
+no algorithms available	admin	no	Ingen algoritmer tilgjengelig
+no alternate email address	admin	no	Ingen alternativ e-mailadresse
+no forwarding email address	admin	no	Ingen e-mailadresse for videresending
+no jobs in the database !!!	admin	no	Ingen jobber i databasen
+no limit	admin	no	Ingen grense
+no matches found	admin	no	Ingen treff funnet
+no modes available	admin	no	Ingen modus tilgjengelig
+no permission to add groups	admin	no	Ikke tilgang til å legge til grupper
+no permission to add users	admin	no	Ikke tilgang til å legge til brukere
+no permission to create groups	admin	no	Ikke tilgang til å opprette grupper
+note: ssl available only if php is compiled with curl support	admin	no	Note: SSL tilgjengelig bare dersom PHP er kompilert med Curl-support.
+number of row for a multiline inputfield or line of a multi-select-box	admin	no	Antall rekker i multi-linje felter eller linjer i multi-valg bokser
+one month	admin	no	En måned
+one week	admin	no	En uke
+order	admin	no	Ordre
+organisation	admin	no	Organisasjon
+passthrough	admin	no	Passer gjennom
+password for smtp-authentication	admin	no	Passord for SMTP-autentisering
+path information	admin	no	Sti informasjon
+peer server list	admin	no	Peer tjenerliste
+peer servers	admin	no	Peer tjenere
+percent of users that logged out	admin	no	Prosent av brukere som logget ut
+permission denied	admin	no	Ingen tilgang
+permission denied !!!	admin	no	Adgang nektet!
+permission denied!!!	admin	no	Adgang nektes!
+permissions	admin	no	Tillatelser
+permissions this group has	admin	no	Tillatelser denne gruppen har
+phpinfo	admin	no	PHP informasjon
+please enter a name	admin	no	Vennligst angi en navn
+please enter a name for that server !	admin	no	Vennligst angi et navn for den tjeneren!
+please run setup to become current	admin	no	Vennligst kjør setup for å bli oppdatert
+please select	admin	no	Vennligst velg
+postfix with ldap	admin	no	Postfix med LDAP
+preferences	admin	no	Preferanser
+primary group	admin	no	Primærgruppe
+profile list	admin	no	Profilliste
+profile name	admin	no	Profilnavn
+qmaildotmode	admin	no	qmaildotmodus
+quota settings	admin	no	Grenseinstillinger
+quota size in mbyte	admin	no	Grense Str. i Mbyte
+re-enter password	admin	no	Skriv inn passord igjen
+read this list of methods.	admin	no	Les denne listen av metoder.
+register application hooks	admin	no	Registrer program hooks
+regular expression to find part to use as container	admin	no	Regulært uttrykk for å finne en del som skal brukes som container
+remove	admin	no	Fjern
+retention period for history-log (in years)	admin	no	Oppbevaringsperiode for historikkloggen (i år)
+revoke this token	admin	no	Tilbakekall dette token
+rows	admin	no	Rader
+run asynchronous services	admin	no	Kjør asonkrone serviser
+save the category	admin	no	Lagre kategorien
+save the category and return back to the list	admin	no	Lagre kategorien og returner til listen
+saves the changes made and leaves	admin	no	Lagrer endringene og lukker
+saves this entry	admin	no	Lagrer innslaget
+search categories	admin	no	Søk kategorier
+search groups	admin	no	Søk grupper
+search peer servers	admin	no	Søk peer servere
+security	admin	no	Sikkerhet
+select group managers	admin	no	Velg gruppeleder
+select permissions this group will have	admin	no	Velg tillatelser for denne gruppen
+select the applications you want the token to be limited to, or leave the default of all applications.	admin	no	Velg hvilke applikasjoner du vil at tokenet skal være begrenset til, eller la standardinnstillingen være alle applikasjoner.
+select the parent category. if this is a main category select no category	admin	no	Velg overordnet kategori.  Dersom dette er hovedkategori velg NO CATEGORY
+select type of smtp server	admin	no	Velg type SMTP Tjener
+select users for inclusion	admin	no	Velg brukere som skal inkluderes
+select where you want to store/retrieve filesystem information	admin	no	Velg hvor du ønsker å lagre / hente informasjon om filsystemet.
+select where you want to store/retrieve user accounts	admin	no	Velg hvor du ønsker å lagre / hente brukerkonti.
+select which location this app should appear on the navbar, lowest (left) to highest (right)	admin	no	Velg hvilken plass dette prorgrammet skal ha på navigeringslinje, lavest til høyest (fra venstre)
+selectbox	admin	no	Valgboks
+server %1 has been updated	admin	no	Server %1 ble oppdatert
+server list	admin	no	Server liste
+server password	admin	no	Server passord
+server type(mode)	admin	no	Server type (mode)
+server url	admin	no	Tjener URL
+server username	admin	no	Tjener brukernavn
+set a random password	admin	no	Angi et tilfeldig passord
+set preference values.	admin	no	Sett referanseverdier
+should the login page include a language selectbox (useful for demo-sites) ?	admin	no	Skal login siden inneholde valg av språk (fint for demo-site)?
+show access log	admin	no	Tilgangslogg
+show current action	admin	no	Vis gjeldende aksjon
+show error log	admin	no	Vis feillogg
+show groups in container based on	admin	no	Vis grupper i beholderen basert på
+show phpinfo()	admin	no	Vis phpinfo()
+show session ip address	admin	no	Vis IP adresse for session
+sieve server hostname or ip address	admin	no	Tjenernavn eller IP-adresse for Sieve-tjener
+sieve server port	admin	no	Sieve tjenerport
+sieve settings	admin	no	Sieve innstillinger
+site	admin	no	Nettsted
+smtp only: to create only an smtp account	admin	no	Opprett SMTP-konto uten IMAP
+smtp server name	admin	no	SMTP Tjenernavn
+smtp settings	admin	no	SMTP innstillinger
+smtp-server hostname or ip address	admin	no	Tjenernavn eller IP-Adresse for SMTP-Tjener
+smtp-server port	admin	no	SMTP Tjenerport
+soap	admin	no	SOAP
+sorry, that group name has already been taken.	admin	no	Desverre, det gruppenavnet er allerede i bruk
+sorry, the above users are still a member of the group %1	admin	no	Beklager, ovenstående bruker er fortsatt medlem av gruppe %1
+sorry, the follow users are still a member of the group %1	admin	no	Beklager, følgende brukere er fortsatt medlemmer av gruppe %1
+sort the entries	admin	no	Sorter forekomstene
+ssl	admin	no	SSL
+standard	admin	no	Standard
+standard imap server	admin	no	Standard IMAP tjener
+standard smtp-server	admin	no	Standard SMTP tjener
+start	admin	no	Start
+start testjob!	admin	no	Start testjobb!
+submit changes	admin	no	Bekreft endringene
+submit the search string	admin	no	Bekreft søkestrengen
+that loginid has already been taken	admin	no	Den loginID er opptatt
+the api is current	admin	no	API er gjeldende
+the api requires an upgrade	admin	no	API trenger en oppgradering
+the groups must include the primary group	admin	no	Gruppen må inkludere primærgruppen
+the login and password can not be the same	admin	no	Loging og passord kan ikke være det samme
+the loginid can not be more then 8 characters	admin	no	Brukernavn kan ikke være mer enn 8 karakterer
+the testjob sends you a mail everytime it is called.	admin	no	Testjobben sender deg en mail hver gang den kalles.
+the text displayed to the user	admin	no	Teksten som vises til bruker
+the two passwords are not the same	admin	no	Passordene er ikke de sammme
+the users bellow are still members of group %1	admin	no	Brukerne nedenfor er fortsatt medlemmer av gruppe %1
+there already is a group with this name. userid's can not have the same name as a groupid	admin	no	Det er allerede en gruppe med dette navnet.  Brukerident kan ikke ha samme navn som en gruppeident.
+they must be removed before you can continue	admin	no	Disse må fjernes før du kan fortsette
+this application is current	admin	no	Programmet er gjeldende
+this application requires an upgrade	admin	no	Dette programmet trenger en oppdatering
+this category is currently being used by applications as a parent category	admin	no	Denne kategorien benyttes nå av programmer som en overordnet kategori.
+this php has no imap support compiled in!!	admin	no	PHP versjonen har ingen IMAP-støtte kompilert inn
+timeout for application session data in seconds (default 86400 = 1 day)	admin	no	Utløpstid for program session data i sekunder (standrad 86400 = 1 dag)
+timeout for sessions in seconds (default 14400 = 4 hours)	admin	no	Utløpstid for sessions i sekunder (standard 14400 = 4 timer)
+times	admin	no	Ant. ganger
+token created.	admin	no	Token opprettet.
+token not found!	admin	no	Token ikke funnet!
+token revoked.	admin	no	Token tilbakekalt.
+token saved.	admin	no	Token lagret.
+top	admin	no	Topp
+total records	admin	no	Total historie
+translation	admin	no	Oversetting
+true	admin	no	Sant
+trust level	admin	no	Trust nivå
+trust relationship	admin	no	Trust relasjoner
+two weeks	admin	no	To uker
+up	admin	no	Opp
+updated	admin	no	Oppdatert
+upload your certificate .p12/.pfx file	admin	no	Last opp sertifikatets .p12/.pfx-fil
+use cookies to pass sessionid	admin	no	Anvend cookies for å lagre sessionID
+use default	admin	no	Bruk standard
+use ldap defaults	admin	no	Bruk LDAP standaroppsett
+use pure html compliant code (not fully working yet)	admin	no	Bruke ren HTML standard kode (ennå ikke helt funksjonelt)
+use save or apply to store the received oauth token!	admin	no	Bruk save eller apply for å lagre det mottatte OAuth-tokenet!
+use smtp auth	admin	no	Bruk SMTP autentisering
+use theme	admin	no	Bruk tema
+use tls authentication	admin	no	Bruk TLS autentisering
+use tls encryption	admin	no	Bruk TLS kryptering
+user accounts	admin	no	Brukerkontoer
+user choice	admin	no	Valg av bruker
+user csv export	admin	no	CSV-eksport av bruker
+user csv import	admin	no	CSV-import av bruker
+user data	common	no	Brukerdata
+user for smtp-authentication (leave it empty if no auth required)	admin	no	Brukes for SMTP autentisering (la det stå tomt dersom aut. ikke er nødvendig)
+user groups	admin	no	Brukergrupper
+user hidden from non-admins.	admin	no	Bruker skjult for ikke-admins
+user-agent	admin	no	User-Agent
+userdata	admin	no	Brukerdata
+users can define their own emailaccounts	admin	no	Brukere kan definere egne e-post kontoer
+users can define their own identities	admin	no	Brukere kan definere sine egne identiteter
+users can define their own signatures	admin	no	Brukere kan definere sine egne signaturer
+users choice	admin	no	Brukers valg
+vacation messages with start- and end-date require an admin account to be set	admin	no	Feriemeldinger med start- og sluttdato krever en administratorkonto for å kunne settes opp!
+vacation notice	admin	no	Varsel om ferie
+view access log	admin	no	Tilgangslogg
+view account	admin	no	Vis konto
+view category	admin	no	Vis kategori
+view error log	admin	no	Vis feillogg
+view sessions	admin	no	Sessions
+view this user	admin	no	Vis denne bruker
+view user account	admin	no	Vis brukerkonto
+who would you like to transfer all records owned by the deleted user to?	admin	no	Til hvem ønsker du å overføre alle poster tilhørende den slettede bruker?
+who would you like to transfer records owned by the deleted user to?	admin	no	Hvem ønsker du å overføre poster som eies av den slettede brukeren til?
+xml-rpc	admin	no	XML-RPC
+you can only change the hash, if you set a random password or currently use plaintext passwords!	admin	no	Du kan bare endre hashen hvis du har angitt et tilfeldig passord eller bruker passord i klartekst!
+you can use wizard to fix account settings or delete account.	admin	no	Du kan bruke veiviseren til å fikse kontoinnstillinger eller slette kontoen.
+you have entered an invalid expiration date	admin	no	Du har registrert en ugyldig utløpsdato?
+you must add at least 1 permission or group to this account	admin	no	Du må legge til minst 1 tillatelse eller gruppe for denne kontoen.
+you must enter a group name.	admin	no	Du må registrere et gruppenavn
+you must enter a lastname	admin	no	Du må registrere et etternavn
+you must enter a loginid	admin	no	Du må registrere et påloggingsident
+you must enter an application name.	admin	no	Du må registrere et programnavn
+you must enter an application title.	admin	no	Du må registrere et programtittel
+you need to select some users first!	admin	no	Du må velge noen brukere først!
+you will need to remove the subcategories before you can delete this category	admin	no	Du må først fjerne underkategorier før du kan slette denne kategorien!
+your name	admin	no	Ditt navn
+your session could not be verified.	admin	no	Din sesjon kunne ikke bekreftes

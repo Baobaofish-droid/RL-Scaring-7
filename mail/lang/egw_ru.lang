@@ -1,0 +1,488 @@
+%1 attachments	mail	ru	%1 вложение
+%1 for all users	mail	ru	%1 для всех пользователей
+%1 is not writable by you!	mail	ru	%1 недоступно для записи!
+%1 mails selected	mail	ru	%1 выбранных писем
+%1 requires sieve extension %2, maybe try %1 or higher number of days.	mail	ru	Для %1 требуется расширение Sieve %2, возможно, попробуйте %1 или большее количество дней.
+(leave empty for no quota)	mail	ru	(Оставьте пустым для отсутствия квоты)
+(no subject)	mail	ru	(без темы)
+acl rights retrieve failed, seems there are no rights set!	mail	ru	Не удалось получить права ACL, похоже, права не установлены!
+activating by date requires a start- and end-date!	mail	ru	Активация по дате требует наличия начальной и конечной даты!
+add all my aliases	mail	ru	Добавить все мои псевдонимы
+add as new	mail	ru	Новая запись
+add files as %1	mail	ru	Добавить файлы как %1
+add folder	mail	ru	Добавить папку
+add raw message, ignore mail attachments	mail	ru	Преобразование почты в элемент, добавление необработанного сообщения (игнорирование вложений почты)
+add this certificate into contact	mail	ru	Добавить этот сертификат в контакт
+add to addressbook	mail	ru	добавить в адресную книгу
+adding %1 to blacklisted email addresses failed because of %2	mail	ru	Добавление %1 в черный список адресов электронной почты не удалось из-за %2
+adding %1 to whiltelisted email addresses failed because of %2	mail	ru	Добавление %1 к адресам электронной почты, занесенным в белый список, не удалось из-за %2
+after reply, visible during compose	mail	ru	После ответа, видно во время составления
+aliases+forwards	mail	ru	Псевдонимы+Пересылки
+all available info	admin	ru	Вся доступная информация
+all my email addresses	mail	ru	все мои адреса
+all of	mail	ru	Все из
+all subfolders will be deleted too, and all messages in all affected folders will be lost	mail	ru	Все вложенные папки также будут удалены, а все сообщения во всех затронутых папках будут потеряны
+allow external images	mail	ru	Разрешить внешние изображения
+allow images from external sources in html emails	mail	ru	Разрешать изображения из внешних источников в письмах формата HTML.
+allows a user to read, write and create folders and mails, post to it, append messages to it and delete messages.	mail	ru	Позволяет пользователю читать, писать и создавать папки и письма, отправлять в них сообщения, добавлять в них сообщения и удалять их
+always respond / auto-responder	mail	ru	Всегда отвечать / автоответчик
+always show html emails	mail	ru	Всегда показывать письма формата HTML
+always show notifiction	mail	ru	Всегда показывать уведомление
+answered	mail	ru	ответил
+any of	mail	ru	Любой из
+any status	mail	ru	Любое состояние
+append	mail	ru	Дополнить
+archive folder	mail	ru	Архивная папка
+are you sure you want to delete all selected folders?	mail	ru	Вы уверены, что хотите удалить все выбранные папки?
+attach files	mail	ru	Прикрепить файлы
+attach users vcard at compose to every new mail	mail	ru	Вкладывать визитку пользователя в каждое новое письмо.
+attach vcard	mail	ru	Вложить vCard (визитку)
+attachment	mail	ru	Вложение
+attachment has been saved successfully.	mail	ru	Вложение успешно сохранено.
+attachments	mail	ru	Вложения
+attachments, ...	mail	ru	Вложения, ...
+available personal email-accounts/profiles	mail	ru	доступные личные адреса эл.почты/Профили
+be aware by adding all selected files as %1 mode, it will also change all existing attachments in the list to %2 mode as well. would you like to proceed?	mail	ru	Имейте в виду, что если добавить все выбранные файлы в режиме %1, то все существующие вложения в списке также перейдут в режим %2.\nВы хотите продолжить?
+be aware that all attachments will be sent as %1!	mail	ru	Имейте в виду, что все вложения будут отправлены в режиме %1!
+but check shared folders	mail	ru	Не проверены папки, к которым дан доступ
+by date	mail	ru	По дате
+by default 'http://' is just replaced with 'https://'. feel free to configure 'https://proxy.egroupware.org/' to also load images only available via http.	mail	ru	По умолчанию 'http://' просто заменяется на 'https://'. Вы можете настроить 'https://proxy.egroupware.org/' так, чтобы он также загружал изображения, доступные только по http.
+caching of flags	mail	ru	Etichetă de contact
+can not open imap connection	mail	ru	Невозможно установить подключение IMAP
+can not resolve the winmail.dat attachment!	mail	ru	Не удается разрешить вложение winmail.dat!
+certificate details	mail	ru	Детали сертификата
+certificate in text	mail	ru	Сертификат в тексте
+certificate info for email %1	mail	ru	Информация о сертификате для письма %1
+certificate issued by	mail	ru	Сертификат выдан
+changing subject failed because of %1	mail	ru	Не удалось изменить тему из-за %1
+changing subject failed folder %1 does not exist	mail	ru	Изменение темы не удалось, папка %1 не существует
+check message against next rule also	mail	ru	Проверить сообщение также на соответствие следующему правилу
+common acl	mail	ru	Права общего доступа
+compose	mail	ru	Новое письмо
+compose as new	mail	ru	Создать как новое
+compress folder	mail	ru	Сжать папку
+condition	mail	ru	Условия
+configuration settings	mail	ru	Установки конфигурации
+configured values will be set automatically on compose dialog for respected field when composing a new email.	mail	ru	Настроенные значения будут автоматически устанавливаться в диалоге составления для уважаемого поля при составлении нового письма.
+confirm attach message	mail	ru	Подтвердить вложение сообщения
+confirm move to folder	mail	ru	Подтвердить перемещение в каталог
+connection status	mail	ru	Статус соединения
+contact label	mail	ru	Метка контакта
+contains	mail	ru	Содержит
+continue	mail	ru	Продолжить
+convert mail to item and attach its attachments to this item (standard)	mail	ru	Конвертировать сообщение как отдельное сообщение и прикрепить к этой части (стандартное)
+convert mail to item, attach its attachments and add raw message (message/rfc822 (.eml)) as attachment	mail	ru	конвертировать сообщение как отдельное сообщение,прикрепить и добавить raw message (.eml) как вложение
+copied %1 message(s) from %2 to %3	mail	ru	Скопировано %1 сообщение(я) из %2 в %3.
+copy to	mail	ru	Копировать в
+could not append message:	mail	ru	Не могу добавить сообщение
+create new account	mail	ru	Создать учётную запись
+cross account forward attachment is not allowed!	mail	ru	Крестообразное прикрепление счета вперед запрещено!
+current subject	mail	ru	Текущая тема
+default sorting order	mail	ru	Порядок сортировки по умолчанию
+default toolbar actions shown in mail's html editor	mail	ru	Функции, включаемые на панели инструментов HTML-редактора при составлении письма
+default value for remembering s/mime passphrase in minutes	mail	ru	Значение по умолчанию для запоминания парольной фразы S/MIME в минутах
+defines what to show as contact label for added contact into to/cc/bcc when composing an email. default is firstname lastname and empty means include eveything available.	mail	ru	Определяет, что показывать в качестве метки контакта для добавленного контакта в To/Copy/Blind copy при составлении письма. По умолчанию это firstname lastname, а пустое значение означает включать все доступное.
+defines what to show as identity label on mail folder header	common	ru	Определяет, что показывать в качестве идентификационной метки в заголовке почтовой папки.
+delete folder	mail	ru	Удалить папку
+delete selected folders	mail	ru	Удалить выбранные папки
+deleted	mail	ru	Удалено
+disable	mail	ru	Запретить
+disable caching of flags	mail	ru	Отключить кэширование флагов
+disable horizontal rule for separation of mail body from signature	mail	ru	Отключить правила разделения текста письма и подписи. Если используются шаблоны, эта опция применяется только к текстовой части сообщения
+discard	mail	ru	Отклонить
+discard message	mail	ru	Отклонить сообщение
+display of html emails	mail	ru	Показывать письма в формате HTML
+display of identities	admin	ru	Отображать идентификаторы
+display only when no plain text is available	mail	ru	Показывать только если не доступен обычный текст
+displaying html messages is disabled	mail	ru	Показ сообщений как HTML отключен
+displaying plain messages is disabled	mail	ru	Показ сообщений как текст отключен.
+do not auto create folders	mail	ru	Не создавать заголовки автоматически
+do you really want to toggle flag %1 for all messages in the current view?	mail	ru	Вы действительно хотите переключить флаг %1 для ВСЕХ сообщений в текущем представлении?
+do you really want to toggle label %1 for all messages in the current view?	mail	ru	Вы действительно хотите переключить метку %1 для ВСЕХ сообщений в текущем представлении?
+do you want to be asked for confirmation before attaching selected messages to new mail?	mail	ru	Вы хотите получать запрос на подтверждение о вложении выбранных сообщений в новое письмо?
+do you want to be asked for confirmation before moving selected messages to another folder?	mail	ru	Вы хотите получать запрос на подтверждение перемещения выбранных сообщений в другую папку?
+do you want to prevent the editing/setup of filter rules (, even if sieve is enabled)?	mail	ru	Вы хотите предотвратить редактирование/установку правил фильтрации, даже если Sieve включен?
+do you want to prevent the editing/setup of notification by mail to other emailadresses if emails arrive (, even if sieve is enabled)?	mail	ru	Вы хотите предотвратить редактирование/установку уведомлений по эл.почте на другие адреса эл.почты когда приходят сообщения, даже если Sieve включен?
+do you want to prevent the editing/setup of the absent/vacation notice (, even if sieve is enabled)?	mail	ru	Вы хотите предотвратить редактирование/установку автоответчика,даже если Sieve включен?
+do you want to prevent the managing of folders (creation, accessrights and subscribtion)?	mail	ru	Вы хотите предотвратить управление папками-создание, права доступа и подписки?
+does not contain	mail	ru	Не содержит
+does not exist on imap server.	mail	ru	Не существует на сервере IMAP.
+does not match	mail	ru	Не совпадает
+does not match regexp	mail	ru	Не совпадает регулярное выражение
+don't use draft folder	mail	ru	Не использовать папку Draft (Черновики)
+don't use sent	mail	ru	Не использовать папку Sent (Отправленные)
+don't use template folder	mail	ru	Не использовать папку шаблонов
+don't use trash	mail	ru	Не использовать Trash (Корзина)
+draft	mail	ru	Каталог
+draft folder	mail	ru	Каталог черновиков
+drafts	mail	ru	Черновики
+drafts folder	mail	ru	Папка «Черновики»
+edit account	mail	ru	Редактировать учётную запись
+edit vacation settings	mail	ru	Редактировать настройки на случай отсутствия
+effective only if server supports acl at all	admin	ru	Действует, если сервер поддерживает ACL
+email address	mail	ru	Адрес электронной почты
+email notification update failed	mail	ru	Неудачное обновление уведомления по почте
+email notification update failed! you need to set an email address!	mail	ru	Обновление уведомлений по электронной почте не удалось! Вам необходимо задать адрес электронной почты!
+emailaddress	admin	ru	Адрес электронной почты
+emailadmin: profilemanagement	mail	ru	Администрирование почты: управление профилем
+emails in whitelisted domains are not marked as spam	mail	ru	Письма в белых списках доменов не помечаются как спам
+empty trash	mail	ru	Очистить корзину
+enable	mail	ru	Разрешить
+enabled	mail	ru	Включено
+encrypt your message with smime certificate	mail	ru	Шифрование сообщения с помощью сертификата S/MIME
+error saving %1!	mail	ru	Ошибка сохранения %1!
+error:	mail	ru	Ошибка:
+error: could not save message as draft	mail	ru	Ошибка: Не могу сохранить Сообщение как Черновик
+error: could not save rule	mail	ru	Ошибка: Не могу сохранить правило
+error: could not send message.	mail	ru	Ошибка: Не могу послать сообщение.
+error: message could not be displayed.	mail	ru	ОШИБКА: Сообщение не может быть показано.
+esync will fail without a working email configuration!	mail	ru	eSync не работает без действующей настройки eMail!
+event details follow	mail	ru	Детали события следуют
+every %1. day	mail	ru	Каждый %1. день
+everyone	mail	ru	Все
+examine namespace to retrieve folders in others and shared	mail	ru	Исследование пространства имен для получения папок в других и общих папках
+exclude attachments greater than given size from automatic saving as draft (in mb)	admin	ru	Исключить вложения, размер которых превышает заданный (в МБ), из автоматического сохранения в черновики
+extended	mail	ru	Расширено.
+extra sent folders	mail	ru	Дополнительные каталоги отправленных
+failed to delete %1	mail	ru	Не удалось удалить %1
+failed to delete %1 ! reason: %2	mail	ru	Не удалось удалить %1! Причина: %2
+failed to delete %1. server responded:	mail	ru	Не удалось удалить %1! Сервер ответил:
+failed to subscribe folder %1!	mail	ru	Не удалось подписаться на папку %1!
+failed to unsubscribe folder %1!	mail	ru	Не удалось отменить подписку на папку %1!
+file into	mail	ru	Переход к
+file into:	mail	ru	Переход к:
+file rejected, no %2. is:%1	mail	ru	Файл отвергнут, no %2. Is: %1
+filemanager	mail	ru	ФайлМенеджер
+filemode has been switched to %1	mail	ru	Режим файла был переключен на: %1
+flag / unflag	mail	ru	Флаг / Снять флаг
+flag or unflag a mail	mail	ru	Отметить/Cнять отметку сообщения
+flagged	mail	ru	Отмечено
+flagged %1 messages as %2 in %3	mail	ru	Отмечено %1 сообщение(я) как "%2" в %3.
+flagged %1 messages as flagged in %2	mail	ru	Отмечено %1 сообщение(я) как отмеченное в %2
+flagged %1 messages as unflagged in %2	mail	ru	Отмечено %1 сообщение(я) как не отмеченное в %2
+folder	mail	ru	Папка
+folder %1 %2 failed because of %3!	mail	ru	Папка %1 %2 не удалась из-за %3!
+folder %1 has been created successfully, although the subscription failed because of %2	mail	ru	Папка %1 была создана успешно, хотя подписка не удалась из-за %2
+folder settings	mail	ru	Установки папки
+force html	mail	ru	Выводить как HTML
+force plain text	mail	ru	Выводить как текст
+forward	mail	ru	Переслать
+forward as attachment	mail	ru	Переслать как вложение
+forward inline	mail	ru	Переслать как есть
+forward to	mail	ru	Переслать
+from	mail	ru	От
+general	admin	ru	Общие
+general settings	mail	ru	Основные установки
+get acl rights failed from imap server!	mail	ru	Не удалось получить права ACL с сервера IMAP!
+greater than	mail	ru	Больше чем
+ham folder	mail	ru	Папка Ham
+handling of external http images / mixed content in mails	mail	ru	Обработка внешних http-изображений / смешанного содержимого в электронных письмах
+header	mail	ru	Заголовок
+header lines	mail	ru	Строки заголовка
+hide from	mail	ru	Скрыть От
+high priority	mail	ru	Высокий приоритет
+home page folders	mail	ru	Заголовки домашней страницы
+how often to check with the server for new mail	mail	ru	Интервал проверки почты на сервере
+how to forward messages	mail	ru	Как перенаправлять сообщения
+html	mail	ru	HTML
+ident name	mail	ru	Идентификационное имя
+ident name email	mail	ru	Идентификационное имя [Email]
+ident name organization email	mail	ru	Идентификационное имя Организация [Email]
+identity	mail	ru	Идентификация
+identity label	mail	ru	Метка идентификатора
+if	mail	ru	ЕСЛИ
+if different from email address	mail	ru	Если адрес электронной почты отличается от адреса
+if mail header	mail	ru	eсли заголовок письма
+if message size	mail	ru	Если размер сообщения
+if shown, which folders should appear on the home page	mail	ru	Если указано, какие каталоги отображать на домашней странице
+if you want to see a preview of a mail by single clicking onto the subject, enable this.	mail	ru	Если вы хотите видеть предварительный просмотр письма при однократном щелчке на теме, включите эту функцию.
+imap	mail	ru	IMAP
+imap server	mail	ru	Сервер IMAP
+imap timeout	mail	ru	Тайм-аут IMAP
+import message	mail	ru	Импортировать сообщение
+import of message %1 failed. could not save message to folder %2 due to: %3	mail	ru	Не удалось импортировать сообщенияe %1. Невозможно сохранить сообщение в папку %2 по причине: %3
+import of message %1 failed. destination folder %2 does not exist.	mail	ru	Невозможно импортировать сообщение %1. Папка назначения %2 не существует.
+import of message %1 failed. destination folder not set.	mail	ru	Невозможно импортировать %1 сообщение. Папка назначения не установлена.
+import of message %1 failed. no contacts to merge and send to specified.	mail	ru	Невозможно импортировать сообщение %1. Не указаны контакты для объединения и отправления.
+importance	mail	ru	Значение
+important	mail	ru	Важное
+in mailbox: %1, with id: %2, and partid: %3	mail	ru	В почтовом ящике: %1, с ID: %2 и PartID: %3
+in order to protect your privacy all external sources within this email are blocked.	mail	ru	В целях защиты конфиденциальности все внешние источники в этом письме заблокированы.
+inbox	mail	ru	Входящие (INBOX)
+information to show on email tag	mail	ru	Информация для отображения в теге электронной почты
+initialization of mail failed. please use the wizard to cope with the problem.	mail	ru	Не удалось выполнить инициализацию почтового модуля. Для исправления конфигурации воспользуйтесь мастером настройки.
+inline	mail	ru	Переслать
+insert the signature at top of the new (or reply) message when opening compose dialog (you may not be able to switch signatures)	mail	ru	Вставить подпись в начало нового сообщения при открытии диалогового окна "создать"(или "ответить")
+job	mail	ru	Работа
+junk	mail	ru	Спам
+junk folder	mail	ru	Папка нежелательной почты
+keep a copy	mail	ru	Сохранить копию
+keep a copy of the message in your inbox	mail	ru	Хранить копию сообщений в вашей папке Входящие (inbox)
+kilobytes	mail	ru	Килобайт
+later	mail	ru	Отложить
+learning as ham (not spam) failed because of %1	mail	ru	Обучение как ham (не спам) не удалось из-за %1
+learning as spam failed because of %1	mail	ru	Обучение как спам не удалось из-за %1
+less than	mail	ru	Меньше чем
+limit mailing list results when searching for addresses	mail	ru	Ограничение результатов списка рассылки при поиске адресов
+list of actions to be switched/activated on by default (eg. mail compose save as infolog action)	mail	ru	Список действий, которые должны включаться/активироваться по умолчанию (например, действие Mail compose сохранить как InfoLog).
+low priority	mail	ru	Низкий приоритет
+mail	common	ru	Почта
+mail acl	mail	ru	Права доступа
+mail filter	mail	ru	Почтовый фильтр
+mail filter rule	mail	ru	Правило почтового фильтра
+mail settings	mail	ru	Установки почты
+mail source	mail	ru	Источник почты
+mail-address	mail	ru	Почтовый адрес
+mailaccount	mail	ru	Почтовый аккаунт
+mailinglist	mail	ru	Список рассылки
+mails	common	ru	Почта
+mails can be copied to that folder via context menu, if folder is configured.	mail	ru	Если папка настроена, письма могут быть скопированы в эту папку через контекстное меню.
+mailserver reported:\n%1 \ndo you want to proceed by deleting the selected messages immediately (click ok)?\nif not, please try to empty your trashfolder before continuing. (click cancel)	mail	ru	Mailserver сообщает:\n\n%1\n\nХотите ли вы продолжить удаление выбранных сообщений немедленно (нажмите OK)?\nЕсли нет, попробуйте очистить папку для мусора, прежде чем продолжить. (нажмите кнопку отмена)
+mark all as read	mail	ru	Пометить всё как прочитанное
+mark all messages in folder as read	mail	ru	Пометить всю папку как прочитанное
+mark as deleted	mail	ru	Пометить как удалённое
+matches	mail	ru	Совпадения
+matches regexp	mail	ru	Совпадает с регулярным выражением
+message body	mail	ru	Текст сообщения
+message learned as spam and moved to spam folder	mail	ru	Сообщение распознается как спам и перемещается в папку спама
+message preview area	mail	ru	Область предпросмотра сообщения
+message saved successfully.	mail	ru	Сообщение сохранено.
+modify subject	mail	ru	Изменить тему
+modify subject of this message	mail	ru	Изменить тему этого сообщения
+move selected mails to archive	mail	ru	Переместить выбранные электронные письма в архив
+move selected to	mail	ru	Переместить выбранное в
+move to	mail	ru	Переместить в
+move to archive	mail	ru	Переместить в архивную папку
+move to trash	mail	ru	Переместить в корзину
+moved %1 message(s) from %2 to %3	mail	ru	Переместил %1 сообщение(я) из %2 в %3.
+name and domain	mail	ru	Имя и домен
+name and email	mail	ru	Имя и email
+name of account	mail	ru	Имя учетной записи
+name of header, only letters, numbers and dash (-) allowed	mail	ru	Название заголовка, допускаются только буквы, цифры и дефис (-)
+name of imap servers (space separated host or host:port)	mail	ru	Имя IMAP-серверов (хост через пробел или хост:порт)
+never display html emails	mail	ru	Никогда не показывать эл. письма в формате HTML
+never show	mail	ru	Никогда не показывать
+never show notification	mail	ru	Никогда не показывать уведомление
+new mail from %1	mail	ru	Новое письмо от %1
+new mail notification	mail	ru	Новое оповещение о поступлении сообщений
+new message type	mail	ru	новый тип сообщения
+new subject	mail	ru	Новая тема
+no (valid) send folder set in preferences	mail	ru	Не установлена папка Send(отправленные) в настройках
+no access	mail	ru	Нет доступа
+no action defined!	mail	ru	Действие не определено!
+no address to/cc/bcc supplied, and no folder to save message to provided.	mail	ru	нет адреса в поле кому/копия/скрытая копия/ и нет папки для сохранения сообщения.
+no adress, to send this mail to, supplied	mail	ru	Не указан адрес, на который следует отправить это письмо
+no folder destination supplied, and no folder to save message or other measure to store the mail (save to infolog/tracker) provided, but required.	mail	ru	не установлена папка назначения,нет папки для сохранения сообщений,не заданы эти или другие обязательные действия для хранения почты(сохранить в инфолог/трекер).
+no folders	mail	ru	Нет папок
+no plain text part found	mail	ru	Не найдена текстовая часть
+no recipient address given!	mail	ru	Не указан адрес получателя!
+no send folder set in preferences	mail	ru	В настройках не указана папка Отправленные
+no signature	mail	ru	Без подписи
+no sneak preview in list	mail	ru	Без предварительного просмотра в списке
+no subject given!	mail	ru	Тема не указана!
+no text body supplied, check attachments for message text	mail	ru	Отсутствует текст сообщения, проверьте вложения для текста сообщения.
+no valid %1 folder configured!	mail	ru	Не настроен правильный каталог %1!
+non	mail	ru	Не
+none, create all	mail	ru	Нет, создать всё
+nothing to change.	mail	ru	Нечего менять.
+notify when new mails arrive in these folders	mail	ru	Оповещать, когда в эти ящики приходят новые письма
+on	mail	ru	На
+once per day	mail	ru	Один раз в день
+one address is not valid	mail	ru	Один из адресов неверен
+only email	mail	ru	Только электронная почта
+only makes sense, if you transport password through a different channel / outside of this mail to recipients!	mail	ru	Имеет смысл только в том случае, если пароль передается получателям по другому каналу / вне этой почты!
+only name	mail	ru	Только имя
+only needed for some servers, that do not return all folders on root level queries to retrieve all folders for that level	mail	ru	Необходим только для некоторых серверов, которые не возвращают все папки на корневом уровне запросов для получения всех папок для этого уровня
+only one window	mail	ru	Только одно окно
+only send message, do not copy a version of the message to the configured sent folder	mail	ru	Только отправить сообщение, не копировать в папку отправленные
+open in html mode	mail	ru	Открыть как HTML
+open in text mode	mail	ru	Открыть как текст
+open with collabora office	mail	ru	Открывать с помощью Collabora Online
+organisation	admin	ru	Организация
+organization	mail	ru	Организация
+organization | real name email	mail	ru	Организация | Реальное имя [Email]
+original message	mail	ru	Оригинальное сообщение
+outbox	mail	ru	Исходящие
+permission denied	mail	ru	Доступ запрещён
+please configure access to an existing individual imap account.	mail	ru	Настроить доступ к существующей учетной записи IMAP.
+please configure your s/mime certificate in encryption tab located at edit account dialog.	mail	ru	Пожалуйста, настройте сертификат S/MIME на вкладке Шифрование в диалоге Редактирование учетной записи.
+please contact your administrator to validate if your server supports serverside filterrules, and how to enable them in egroupware for your active account (%1) with id:%2.	mail	ru	Уточните у администратора, поддерживает ли ваш сервер правила фильтрации на стороне сервера, и как включить их в EGroupware для вашей активной учетной записи (%1) с ID: %2.
+please contact your administrator to validate if your server supports serverside vacationmessages, and how to enable them in egroupware for your active account (%1) with id:%2.	mail	ru	Обратитесь к администратору, чтобы уточнить, поддерживает ли ваш сервер отпускные сообщения, и как их включить в EGroupware для вашей активной учетной записи (%1) с ID: %2.
+please enter password	mail	ru	Пожалуйста, введите пароль
+please select a address	mail	ru	Пожалуйста выберите адрес
+please select the number of days to wait between responses	mail	ru	Пожалуйста выберите количество дней ожидания между ответами
+please supply the message to send with auto-responses	mail	ru	Пожалуйста введите сообщение для отправки автоответа
+post	mail	ru	отправить
+predefined addresses for compose	mail	ru	Предопределенные адреса для составления
+prevent managing filters	mail	ru	Ограничить управление файлами
+prevent managing folders	mail	ru	Ограничить управление каталогами
+prevent managing notifications	mail	ru	Ограничить управление уведомлениями
+prevent managing vacation notice	mail	ru	Ограничить управление сообщениями об отпусках
+preview pane	mail	ru	Оформление окна
+printing	mail	ru	Печать
+printview	mail	ru	Предварительный просмотр
+processing of file %1 failed. failed to meet basic restrictions.	mail	ru	Обработка файла %1 прервана. Не удалось удовлетворить основные ограничения.
+provide a default vacation text, (used on new vacation messages when there was no message set up previously)	admin	ru	Введите текст по умолчанию на случай отсутствия (используется для новых сообщений об отсутствии, когда нет предварительно установленных сообщений)
+push notifications	mail	ru	Push-уведомления
+quicksearch	mail	ru	Быстрый поиск
+quicksearch (with cc)	mail	ru	Быстрый поиск (включая 'Копия')
+read / unread	mail	ru	Прочитано / Непрочитано
+real name	mail	ru	Настоящее имя
+real name email	mail	ru	Реальное имя [Email]
+real name organization email	mail	ru	Реальное имя Организация [Email]
+refresh time in minutes	mail	ru	Время обновления в минутах
+reject with	mail	ru	Отклонить с
+reloaded folder %1	mail	ru	Перезагруженная папка %1
+remember the password for	mail	ru	Запомнить пароль для
+remove all	mail	ru	Удалить все
+remove immediately	mail	ru	Удалить немедленно
+removing %1 from blacklisted email addresses failed because of %2	mail	ru	Удаление %1 из черного списка адресов электронной почты не удалось из-за %2
+removing %1 from whiltelisted email addresses failed because of %2	mail	ru	Удаление %1 из почтовых адресов, занесенных в белый список, не удалось из-за %2
+rename folder	mail	ru	Переименовать папку
+replace 'http://' in image urls with (trailing / required!)	mail	ru	Замените 'http://' в URL-адресах изображений на (в конце / обязательно!)
+replied	mail	ru	Был ответ
+reply	mail	ru	Ответить
+reply all	mail	ru	Ответить всем
+reply message type	mail	ru	Тип сообщения-ответа
+reply to	mail	ru	Ответить
+replying to this message failed because the content of this message seems to be encrypted and can not be decrypted properly. if you still wish to include content of this encrypted message, you may try to use forward as attachment instead.	mail	ru	Ответить на это сообщение не удалось, поскольку содержимое этого сообщения, по-видимому, зашифровано и не может быть расшифровано должным образом. Если вы все еще хотите включить содержимое этого зашифрованного сообщения, вы можете попробовать использовать пересылку как вложение.
+replyto	mail	ru	Ответить
+report as ham	mail	ru	Пометить как не-спам
+report as spam	mail	ru	Пометить как спам
+report this email content as ham (not spam) - spam solutions like spamtitan will learn	mail	ru	Сообщите об этом содержимом электронной почты как о хаме (не спаме) - решения для борьбы со спамом, подобные spamTitan, будут изучены
+report this email content as spam - spam solutions like spamtitan will learn	mail	ru	Сообщить об этом сообщении как о спаме - решения для борьбы со спамом, такие как spamTitan, будут изучены
+request for passphrase	mail	ru	Запрос парольной фразы
+required pear class mail/mimedecode.php not found.	mail	ru	Необходимый PEAR class Mail/mimeDecode.php не найден.
+required to disable if you use dovecot with private seen flags on shared or user folder!	mail	ru	Требуется отключить, если вы используете Dovecot с флагами private seen на общей или пользовательской папке!
+restrict acl management	admin	ru	Ограничение управления правами ACL
+s/mime encryption failed because no certificate has been found for sender address: %1	mail	ru	S/MIME Encryption failed because no certificate has been found for sender address: %1
+save all	mail	ru	Сохранить всё
+save all attachments to filemanager	mail	ru	Сохранить все вложения в файловом менеджере
+save as calendar	mail	ru	Сохранить как событие Календаря
+save as draft	mail	ru	Сохранить как черновик
+save as draft and print	mail	ru	Сохранить как черновик и распечатать
+save as infolog	mail	ru	Сохранить в ИнфоЖурнале
+save as infolog on send	mail	ru	Сохранение в формате Infolog при отправке
+save as ticket	mail	ru	Сохранить как запись Трекера
+save message to disk	mail	ru	Сохранить сообщение на диск
+save of message %1 failed. could not save message to folder %2 due to: %3	mail	ru	Невозможно сохранить сообщение %1. Не могу сохранить сообщение в папку %2 по причине: %3
+save the drafted message as eml file into vfs	mail	ru	Сохранение подготовленного сообщения в виде eml-файла в файловом менеджере
+save to disk	mail	ru	Сохранить на диск
+save to filemanager	mail	ru	Сохранить с помощью файл-менеджера
+save:	mail	ru	Сохранить
+saving of message %1 failed. destination folder %2 does not exist.	mail	ru	Сохранение сообщения %1 не удалось. Папка назначения %2 не существует.
+saving of message %1 succeeded. check folder %2.	mail	ru	Сохранение сообщения %1 прошло успешно. Проверьте папку %2.
+saving the rule failed:	mail	ru	Сохранение правила не удалось:
+security	mail	ru	Безопасность .
+select all	mail	ru	Выбрать все
+select an existing entry in order to append mail content to it	mail	ru	Выберите существующую запись для добавления в неё содержимого письма
+select an item to read	mail	ru	Выберите сообщение для просмотра
+select mail addresses from addressbook	mail	ru	Выберите адрес(ы) электронной почты из адресной книги
+select or insert email address	mail	ru	Выберите или вставьте адрес электронной почты
+selected	mail	ru	выбрано.
+selected date range (with quicksearch)	mail	ru	Выбранный диапазон дат (с быстрым поиском)
+send message and move to send folder (if configured)	mail	ru	Отправить сообщение и переместить в папку Отправленные
+send message pgp encrypted: requires keys from all recipients!	mail	ru	Отправка сообщения в PGP-шифровании: требуются ключи от всех получателей!
+sender	mail	ru	Отправитель
+sent	mail	ru	Отправленные
+sent folder	mail	ru	Отправленные
+server supports special-use folders	mail	ru	Сервер поддерживает папки специального назначения
+set flags	mail	ru	Пометить электронную почту как
+set predefined values for compose...	mail	ru	Установите предопределенные значения для составления ...
+should new messages show up on the home page	mail	ru	отображать новые сообщения на домашней странице
+should signature be inserted after (standard) or before a reply or inline forward, and should signature be visible and changeable during compose.	mail	ru	Должна ли подпись вставляться после (стандартно) или перед ответом или пересылкой, а также должна ли подпись быть видимой и изменяемой при составлении сообщения.
+show all addresses	mail	ru	Показать все адреса
+show all folders	mail	ru	Отображать все каталоги
+show all folders, (subscribed and unsubscribed) in main screen folder pane	mail	ru	Отображать в панели команд главной страницы все каталоги, как подписные, так и те, на которые пользователь не подписан
+show horizontal, hide if none selected	mail	ru	Показать горизонтально, скрыть, если ни один не выбран
+show new messages on home page	mail	ru	отображать новые сообщения на домашней странице
+show notification for new arriving mails	mail	ru	Показывать уведомления о новых пришедших письмах
+show test connection section and control the level of info displayed?	mail	ru	показать пункт меню "Проверка подключения"?
+show test connection section and control the level of info displayed??	mail	ru	Показывать раздел тестовых подключений и контролировать уровень отображаемой информации?
+show them this time only	mail	ru	Показывать их только в этот раз
+show vertical	mail	ru	Показать вертикаль (3-колоночный вид)
+show vertical with all columns	mail	ru	Показывать вертикально со всеми колонками
+show/hide preview pane in mail list view	mail	ru	Показать/скрыть панель предварительного просмотра в списке писем.
+sieve	mail	ru	Sieve
+sieve connection status	mail	ru	Статус соединения Sieve
+sign your message with smime certificate	mail	ru	Подпишите свое сообщение с помощью сертификата S/MIME
+signature	mail	ru	Подпись
+signature at top	mail	ru	Подпись сверху
+signature position and visibility	mail	ru	Положение и видимость подписи
+signed by	mail	ru	Подписано
+smime encrypted message	mail	ru	Зашифрованное сообщение S/MIME
+smime signed message	mail	ru	S/MIME подписанное сообщение
+smtp	mail	ru	SMTP
+sneak preview in list	mail	ru	Предварительный просмотр в списке
+some clients fail to detect correct charset, if flowed lines are enabled.	mail	ru	Некоторые клиенты не могут определить правильную кодировку, если включены обтекаемые строки
+sort order	mail	ru	Порядок сортировки
+source	mail	ru	Исходный код
+sources	mail	ru	Исходные коды
+spamtitan api url	mail	ru	SpamTitan API URL
+spamtitan integration requires epl version	mail	ru	Для интеграции SpamTitan требуется версия EPL
+start new messages with mime type plain/text or html?	mail	ru	новые сообщения начинать как текст или HTML?
+start reply messages with mime type plain/text or html or try to use the displayed format (default)?	mail	ru	Создать ответ на сообщение как текст (или HTML), или использовать формат сообщения по умолчанию?
+template folder	mail	ru	Папка шаблонов
+test connection	mail	ru	Проверка подключения
+text	mail	ru	Текст
+text/plain	mail	ru	Простой текст
+the %1 's acl removed from the %2	mail	ru	ACL папки %1 удален из папки %2.
+the %1 's acl, including its subfolders, removed from the %2	mail	ru	ACL папки %1, включая ее подпапки, удален из папки %2.
+the folder <b>%1</b> will be used, if there is nothing set here, and no valid predefine given.	mail	ru	Каталог <b>%1</b> будет использоваться, если здесь не задано ничего иного, а также отсутствуют другие предварительные установки.
+the message sender has requested a response to indicate that you have read this message. would you like to send a receipt?	mail	ru	Отправитель сообщения затребовал уведомление о прочтении сообщения. Вы хотите послать подтверждение о прочтении?
+the mimeparser can not parse this message.	mail	ru	Обработчик MIME не может обработать это сообщение.
+the rule with priority %1 successfully saved!	mail	ru	Правило с приоритетом %1 успешно сохранено!
+then	mail	ru	Тогда
+there is no imap server configured.	mail	ru	Нет настроенного сервера IMAP.
+there is no space left to store sieve script, please check sieve_maxscriptsize option on your mailserver's config.	mail	ru	Не осталось места для хранения скрипта sieve, пожалуйста, проверьте опцию sieve_maxscriptsize в конфигурации почтового сервера.
+this mail contains external images served via insecure http protocol. be aware showing or allowing them can compromise your security!	mail	ru	Это письмо содержит внешние изображения, передаваемые по небезопасному протоколу HTTP. Помните, что их показ или разрешение могут нарушить вашу безопасность!
+this message is smime encrypted and password protected.	mail	ru	Это письмо зашифровано по протоколу S/MIME и защищено паролем.
+timeout on connections to your imap server	mail	ru	Истекло время соединения с IMAP сервером
+to do	mail	ru	Сделать
+toggled on actions	mail	ru	Переключение на действия
+trash	mail	ru	Корзина
+trash folder	mail	ru	Папка Корзина
+trust servers seen / unseen info	mail	ru	Доверять информации серверов SEEN/UNSEEN
+trust the server when retrieving the folder status. if you select no, we will search for the unseen messages and count them ourselves	mail	ru	Доверять информации серверов SEEN/UNSEEN при восстановлении состояния каталога. При выборе "Нет", происходит независимая инициализация поиска UNSEEN-сообщений и их анализ на предмет доверия соответствующим серверам.
+trying to recover from session data	mail	ru	Попытаться восстановить данные сессии
+turn off horizontal line between signature and composed message (this is not according to rfc).<br>if you use templates, this option is only applied to the text part of the message.	mail	ru	Отключить вставку горизонтальной черты между текстом сообщения и подписью (не относится к RFC).\nЕсли используются шаблоны, данная опция применяется только к создаваемой пользователем текстовой части сообщения.
+unconditional	mail	ru	Всегда
+undelete	mail	ru	Отменить удаление
+unflagged	mail	ru	Не отмечено флажком
+unread	mail	ru	Не прочитано
+use default timeout (20 seconds)	mail	ru	Использовать время истечения по умолчанию (20 сек)
+use source as displayed, if applicable	mail	ru	Если возможно, использовать исходник как показано
+vacation notice	mail	ru	Автоответчик
+vacation notice is active	mail	ru	Автоответчик активен
+vacation notice is not saved yet! (but we filled in some defaults to cover some of the above errors. please correct and check your settings and save again.)	mail	ru	Автоответчик ещё не сохранен! (Но мы заполнили некоторые значения по умолчанию, чтобы исправить некоторые ошибки.Проверьте и исправьте настройки и сохраните снова.)
+vacation notice update failed	mail	ru	Обновить уведомление об отпуске не удалось
+vacation start-date must be before the end-date!	mail	ru	Дата начала действия автоответчика должно быть РАНЬШЕ даты окончания!
+validate addresses on submit:	mail	ru	Проверка адресов при отправке:
+validate selected addresses on submit:	mail	ru	Проверить выбранные адреса при отправке:
+view full mail source	mail	ru	Показать полный исходный код сообщения
+view header lines	mail	ru	Просмотр строк заголовка
+what do do with html email	mail	ru	Что делать с почтой в формате HTML
+what order the list columns are in	mail	ru	Порядок расположения столбцов в списке сообщений
+what to do when you delete a message	mail	ru	Что делать при удалении сообщения.
+what to do when you send a message	mail	ru	Что делать при отправке сообщения.
+when deleting messages	mail	ru	При удалении сообщений
+when displaying messages in a popup, re-use the same popup for all or open a new popup for each message	mail	ru	При использовании для отображения сообщений всплывающего окна: открывать следующее сообщение в том же окне, или в новом
+when saving messages as item of a different app	mail	ru	При сохранении сообщений как материалов другого приложения (если приложение поддерживает требуемую опцию).
+when sending messages	mail	ru	При отправлении сообщений
+which folders (additional to the sent folder) should be displayed using the sent folder view schema	mail	ru	Какие дополнительные папки должны быть показаны при использовании схемы "Просмотр папки отправленные"
+which folders - in general - should not be automatically created, if not existing	mail	ru	Какие папки не должны автоматически создаваться, если не существуют
+which method to use when forwarding a message	mail	ru	Метод, используемый при пересылке
+write	mail	ru	Записать
+write & delete	mail	ru	написать и удалить
+wrote	mail	ru	Записано
+yes, offer copy option	mail	ru	Да, предложить вариант копирования
+you can select what info to be displayed on email tag	mail	ru	Вы можете выбрать, какая информация будет отображаться в теге email.
+you can use $$start$$ for the above start date and $$end$$ for the end date.	mail	ru	Вы можете использовать $$start$$ для указанной даты начала и $$end$$ для даты окончания.
+you may add this certificate into your contact, if you trust this signature.	mail	ru	Вы можете добавить этот сертификат в свой контакт, если доверяете этой подписи.
+you need to enter your s/mime passphrase to send this message.	mail	ru	Для отправки этого сообщения необходимо ввести парольную фразу S/MIME.
+you need to install mailvelope plugin available for chrome and firefox from %1.	mail	ru	Для этого необходимо установить плагин Mailvelope, доступный для Chrome и Firefox с сайта %1.
+you need to save the message as draft first before to be able to save it into vfs	mail	ru	Для сохранения сообщения в VFS необходимо сначала сохранить его как черновик
+you need to select some folders first (by clicking on them)!	mail	ru	Сначала нужно выбрать несколько папок (щелкнуть по ним)!
+you will loose current message body, unless you save it to your clipboard!	mail	ru	Текущее тело сообщения будет потеряно, если не сохранить его в буфер обмена!
+you've got new mail	mail	ru	Вы получили новое письмо
+your remaining quota %1 is too low, you may not be able to send/receive further emails.\n although cleaning up emails in trash or junk folder might help you to get some free space back.\n if that didn't help, please ask your administrator for more quota.	mail	ru	Ваша оставшаяся квота %1 слишком мала, вы не сможете отправлять/получать дальнейшие сообщения.\nХотя очистка сообщений в корзине или нежелательной папке может помочь вам вернуть немного свободного места.\nЕсли это не помогло, пожалуйста, попросите вашего администратора увеличить квоту.

@@ -1,0 +1,131 @@
+%1 directories and %2 files copied.	filemanager	tr	%1 dizinleri ve %2 dosyaları kopyalandı.
+%1 directories and %2 files deleted.	filemanager	tr	%1 dizinler ve %2 dosyalar silindi.
+%1 errors copying (%2 diretories and %3 files copied)!	filemanager	tr	%1 kopyalama hatası, %2 dizin ve %3 dosya kopyalandı!
+%1 errors deleteting (%2 directories and %3 files deleted)!	filemanager	tr	%1 silme hatası, %2 dizin ve %3 dosya silindi!
+%1 failed, %2 succeded	filemanager	tr	%1 başarısız, %2 başarılı.
+%1 files unlocked.	filemanager	tr	%1 dosyanın kilidi açıldı.
+applications	common	tr	Uygulamalar
+classic	filemanager	tr	Standart Araç Çubuğu
+could not install async job	filemanager	tr	Asenkron iş yüklenemedi
+creationdate of file	filemanager	tr	Dosyanın oluşturulma tarihi
+custom fields	filemanager	tr	Özel Alanlar
+default action on double-click	filemanager	tr	Çift tıklamada varsayılan eylem
+default behavior is no. the link will not be shown, but you are still able to navigate to this location, or configure this paricular location as startfolder or folderlink.	filemanager	tr	Varsayılan = Hayır. Bağlantı gösterilmez, ancak yine de bu konuma gidebilir veya bu belirli konumu başlangıç klasörü veya klasör bağlantısı olarak yapılandırabilirsiniz.
+defines how to handle double click action on a document file. images are always opened in the expose-view and emails with email application. all other mime-types are handled by the browser itself.	filemanager	tr	Bir belge dosyası üzerinde çift tıklama eyleminin nasıl işleneceğini tanımlar. Görüntüler her zaman expose-view'da ve e-postalar e-posta uygulamasıyla açılır. Diğer tüm MIME türleri tarayıcının kendisi tarafından ele alınır.
+defines how to open a merge print document	filemanager	tr	Belgeler doldurulduktan sonra ne yapılmalıdır?\n\n<b>Collabora Online kullanılabilir durumdaysa</b>, bu belgeler Collabora Online ile doğrudan tarayıcıda açılabilir (ve daha fazla işlenebilir). \n\n <b>Collabora Online yoksa</b>, doldurulmuş belge indirilmek üzere sunulur.\n\nCollabora Online hakkında daha fazla bilgi:\n <a href="https://www.egroupware.org/online-office" target="_blank">EGroupware'de Collabora Online Office</a>
+disable	filemanager	tr	Engelle
+download	filemanager	tr	İndir
+download documents	filemanager	tr	Belgeleri indirin
+edit share	filemanager	tr	Paylaşımı düzenle
+enable	filemanager	tr	Etkinleştir
+enter a file size, e.g. 100k, 200m or 2g	filemanager	tr	Bir dosya boyutu girin, örneğin 100K, 200M veya 2G
+enter the complete vfs path to specify your desired start folder.	filemanager	tr	Başlangıç klasörünüzü belirtmek için VFS yolunun tamamını girin
+enter your file name	filemanager	tr	Dosya adınızı girin
+error adding the acl!	filemanager	tr	ACL eklenirken hata oluştu!
+error creating symlink to target %1!	filemanager	tr	Hedef %1'e sembolik bağlantı oluşturulurken hata oluştu!
+error deleting the acl entry!	filemanager	tr	ACL girişi silinirken hata oluştu!
+error mounting %1 on %2!	filemanager	tr	%1'i %2'ye bağlarken hata oluştu!
+error running job	filemanager	tr	İş yürütülürken hata oluştu
+error unmounting %1!	filemanager	tr	%1'in montajı kaldırılırken hata oluştu!
+error uploading file!	filemanager	tr	Dosya yüklenirken hata oluştu!
+error while creating directory.	filemanager	tr	Klasör oluşturulurken hata oluştu
+everyone	filemanager	tr	Herkes
+example {{if n_prefix~mr~hello mr.~hello ms.}} - search the field "n_prefix", for "mr", if found, write hello mr., else write hello ms.	filemanager	tr	Örnek {{IF n_prefix~Mr~Hello Mr.~Hello Ms.}} - "n_prefix" alanında "Mr" için arama yapın, bulunursa Merhaba Mr. yazın, aksi takdirde Merhaba Ms. yazın.
+example {{letterprefixcustom n_prefix title n_family}} - example: mr dr. james miller	filemanager	tr	Örnek {{LETTERPREFIXCUSTOM n_prefix title n_family}} - Örnek: Bay Dr. James Miller
+example {{nelf role}} - if field role is not empty, you will get a new line with the value of field role	filemanager	tr	Örnek {{NELF rolü}} - eğer rol alanı boş değilse, rol alanının değerini içeren yeni bir satır alırsınız
+example {{nenvlf role}} - if field role is not empty, set a lf without any value of the field	filemanager	tr	Örnek {{nenvlf role}} - alan rolü boş değilse, alanın herhangi bir değeri olmadan bir LF ayarlayın
+excludes selected mime types	filemanager	tr	Seçili MIME türlerini hariç tutar
+excludes selected mime types from being opened by editor	filemanager	tr	Seçili MIME türlerinin Collabora Online tarafından açılmasını engeller.\nBu belge türleri ya tarayıcıda açılır ya da indirilir.
+executable	filemanager	tr	Yürütülebilir
+expires	filemanager	tr	Sona Eriyor
+export definition to use for nextmatch export	filemanager	tr	Nextmatch dışa aktarımı için kullanılacak dışa aktarım tanımı
+extended access control list	filemanager	tr	Genişletilmiş erişim kontrol listesi
+extended acl	filemanager	tr	Genişletilmiş ACL
+failed to change permissions of %1!	filemanager	tr	%1'in izinleri değiştirilemedi!
+failed to create directory!	filemanager	tr	Klasör oluşturulamadı!
+file	common	tr	Dosya
+file %1 already exists	filemanager	tr	%1 dosyası zaten mevcut
+file %1 could not be created.	filemanager	tr	%1 dosyası oluşturulamadı.
+file %1 may be too big. contact your systemadministrator for further info	filemanager	tr	%1 dosyası çok büyük olabilir.
+file a file is only available with an epl subscription.	filemanager	tr	Bir dosya yalnızca EPL aboneliği ile kullanılabilir.
+file deleted.	filemanager	tr	Dosya silindi.
+file names cannot contain "%1"	filemanager	tr	Dosya adları "%1" içeremez
+file or directory not found!	filemanager	tr	Dosya veya klasör bulunamadı!
+file successful uploaded.	filemanager	tr	Dosya başarıyla yüklendi.
+files	common	tr	Dosyalar
+filesystem	filemanager	tr	Dosya Sistemi
+filesystem check reported no problems.	filemanager	tr	Dosya sistemi kontrolü herhangi bir sorun bildirmedi.
+filesystem: mount directory (inside /var/lib/egroupware!) from host filesystem	filemanager	tr	Dosya sistemi: ana dosya sisteminden dizin bağlama (/var/lib/egroupware içinde!)
+finally delete	filemanager	tr	Son olarak sil
+finally delete all older versions and deleted files under given directory.\n\nthis can not be undone!	filemanager	tr	Son olarak verilen klasör altındaki tüm eski sürümleri ve silinmiş dosyaları silin? Bu geri alınamaz!
+finally delete this version	filemanager	tr	Son olarak bu sürümü silin
+fix reported problems	filemanager	tr	Bildirilen sorunları düzeltin
+folder up	filemanager	tr	Klasör yukarı
+for files linked to an application entry (inside /apps/appname/id/) the placeholders for that application are also available.  see the specific application for a list of available placeholders.	filemanager	tr	Bir uygulama girişine bağlı dosyalar için (/apps/appname/id/ içinde) o uygulamaya ait yer tutucular da kullanılabilir. Kullanılabilir yer tutucuların listesi için ilgili uygulamaya bakın.
+for files linked to an application entry (inside /apps/appname/id/) the placeholders for that application are also available. see the specific application for a list of placeholders	filemanager	tr	Bir uygulama girişine (/apps/appname/id/ içinde) bağlı dosyalar için o uygulamaya ait yer tutucular da kullanılabilir. Yer tutucuların listesi için ilgili uygulamaya bakın.
+go home	filemanager	tr	Evine git.
+go up	filemanager	tr	Yukarı çık.
+group home quota	filemanager	tr	Grup ev kotası
+hidden upload	filemanager	tr	Gizli yükleme
+hidden uploads	filemanager	tr	Gizli yüklemeler
+hostname/ip for webdav and smb	filemanager	tr	WebDAV ve SMB için Ana Bilgisayar Adı/IP
+if you specify a directory (full vfs path) here, %1 displays an action for each document. that action allows to download the specified document with the %1 data inserted.	filemanager	tr	Burada bir klasör (tam VFS yolu) belirtirseniz, %1 her belge için bir eylem görüntüler. Bu eylem, belirtilen belgenin %1 veri eklenmiş olarak indirilmesini sağlar.
+if you specify a document (full vfs path) here, %1 displays an extra document icon for each entry. that icon allows to download the specified document with the data inserted.	filemanager	tr	Burada bir klasör (tam VFS yolu) belirtirseniz, %1 her giriş için ekstra bir belge simgesi görüntüler. Bu simge, belirtilen belgenin eklenen verilerle birlikte indirilmesini sağlar.
+job deleted.	filemanager	tr	İş silindi.
+job folder %1 does not exist or is not writable	filemanager	tr	İş klasörü %1 mevcut değil veya yazılabilir değil.
+job saved.	filemanager	tr	İş kaydedildi.
+jobs	filemanager	tr	İşler
+leave empty to delete the file after attaching	filemanager	tr	Ekledikten sonra dosyayı silmek için boş bırakın
+link	filemanager	tr	Link
+list view	filemanager	tr	Liste görünümü
+location	filemanager	tr	Konum
+lock	filemanager	tr	Kilit
+log out as superuser	filemanager	tr	Süper kullanıcı olarak çıkış yapın.
+mail paste	filemanager	tr	Posta yapıştırma
+merge print open handler	filemanager	tr	Baskı açma işleyicisini birleştirme
+modified	filemanager	tr	Değiştirilmiş
+modified between	filemanager	tr	Değiştirilmiş değiştirildi
+mount permanently	filemanager	tr	Kalıcı olarak monte edin
+mountpoints	filemanager	tr	Mountpoints
+move file to	filemanager	tr	Dosyayı şuraya taşıyın
+new directory	common	tr	Yeni klasör
+no preview available	filemanager	tr	Önizleme mevcut değil.
+notebookbar	filemanager	tr	Sekmeli
+open documents with collabora, if permissions are given	filemanager	tr	İzinler verilmişse Collabora Online ile belgeleri açın
+password for webdav and smb, use $pass for password of logged in user	filemanager	tr	WebDAV ve SMB için şifre, oturum açmış kullanıcının şifresi için $pass kullanın
+path and query-parameters, smb: share and optional path (with /)	filemanager	tr	Yol ve sorgu parametreleri, SMB: paylaşım ve isteğe bağlı yol (/ ile)
+permission denied!	filemanager	tr	İzin reddedildi!
+permissions	filemanager	tr	Ayarlar
+properties saved.	filemanager	tr	Özellikler kaydedildi.
+protocol to use	filemanager	tr	Kullanılacak Protokol
+protocols	filemanager	tr	Protokoller
+quota	filemanager	tr	Kota
+quota exceeded	filemanager	tr	Kota aşıldı
+read & write access	filemanager	tr	Okuma ve yazma erişimi
+read access only	filemanager	tr	Yalnızca okuma erişimi
+readonly share link	filemanager	tr	Salt okunur Paylaşım bağlantısı
+recalculate	filemanager	tr	Yeniden hesapla
+recalculate directory sizes	filemanager	tr	Dizin boyutlarını yeniden hesaplama
+recalculated %1 directories in %2 iterations and %3 seconds	filemanager	tr	1 dizinleri %2 yineleme ve %3 saniye içinde yeniden hesapladı
+reload	filemanager	tr	Yeniden Yükle
+rename of %1 to %2 failed!	filemanager	tr	%1'in %2 olarak yeniden adlandırılması başarısız oldu!
+rename, change permissions or ownership	filemanager	tr	Yeniden adlandır, izinleri veya sahipliği değiştir
+renamed %1 to %2	filemanager	tr	%1'in adı %2 olarak değiştirildi
+renamed %1 to %2.	filemanager	tr	%1'in adı %2 olarak değiştirildi
+replacements for inserting entries into documents	filemanager	tr	Belgelere giriş eklemek için değiştirmeler
+root access granted.	filemanager	tr	Süper kullanıcı erişimi verildi.
+root access stopped.	filemanager	tr	Süper kullanıcı erişimi durduruldu.
+save as zip	filemanager	tr	ZIP olarak kaydet
+save job to clear error and restart it	filemanager	tr	Hatayı gidermek için işi kaydedin ve yeniden başlatın
+select custom field	filemanager	tr	Özel alan seçin
+smb, webdavs and vfs require a username!	filemanager	tr	SMB, WebDAV ve VFS bir kullanıcı adı gerektirir!
+smb: mount samba or windows fileserver shares	filemanager	tr	SMB: Samba veya Windows dosya sunucusu paylaşımlarını bağlayın
+some functionalities require superuser permissions, please login here as filemanager superuser - allowed users are defined in setup.	filemanager	tr	Bazı işlevler süper kullanıcı izinleri gerektirir, lütfen buraya dosya yöneticisi süper kullanıcısı olarak giriş yapın - izin verilen kullanıcılar kurulumda tanımlanmıştır.
+superuser	filemanager	tr	Süper kullanıcı
+superuser (root)	filemanager	tr	Süper kullanıcı (root)
+the document can contain placeholder like {{%3}}, to be replaced with the data (%1full list of placeholder names%2).	filemanager	tr	Belge, verilerle değiştirilecek {{%3}} gibi yer tutucu içerebilir (%1yer tutucu adlarının tam listesi%2).
+username for webdav and smb, use $user for name of logged in user	filemanager	tr	WebDAV ve SMB için kullanıcı adı, oturum açan kullanıcının adı için $user kullanın
+vfs mounts and versioning	common	tr	VFS bağlama ve sürüm oluşturma
+webdavs: mount egroupware or *cloud shares	filemanager	tr	WebDAV: EGroupware veya *Cloud paylaşımlarını bağlama
+you do not have access to %1	filemanager	tr	%1'e erişiminiz yok
+you need to become root, to enable or disable versioning on a directory!	filemanager	tr	Bir klasörde sürüm oluşturmayı etkinleştirmek veya devre dışı bırakmak için süper kullanıcı olmanız gerekir!

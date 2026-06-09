@@ -1,0 +1,35 @@
+/**
+ * These are utility classes used throughout egroupware, but aren't in etemplate.css
+ * Most of this kind of thing will probably migrate from etemplate.css into here as webcomponents take over widget styles
+ */
+
+/*
+	Printing
+*/
+@media screen {	.onlyPrint { display: none !important; } }
+@media print {
+  .noPrint { display: none !important; }
+  body { height: auto;}
+}
+
+/**
+ * allow to use Api\Framework::bodyClass('scrollVertical'); to enable scrolling of body
+ */
+body.scrollVertical {
+  overflow-y: auto;
+}
+
+/** Show / hide content based on mobile / screen size **/
+.onlyMobile {
+  display: none;
+}
+
+@media (max-width: 799px) {
+  .noMobile {
+	display: none;
+  }
+
+  .onlyMobile {
+	display: initial;
+  }
+}

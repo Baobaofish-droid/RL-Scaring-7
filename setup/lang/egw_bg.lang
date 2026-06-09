@@ -1,0 +1,165 @@
+%1 does not exist !!!	setup	bg	%1 не съществува!
+actions	setup	bg	Действия
+additional settings	setup	bg	Допълнителни настройки
+admin first name	setup	bg	Име на администратора
+admin last name	setup	bg	Фамилия на администратора
+admin password	setup	bg	Парола на администратора
+admin username	setup	bg	Потребителско име на администратора
+admins	setup	bg	Администратори
+all applications	setup	bg	всички приложения
+all users	setup	bg	Всички потребители
+application data	setup	bg	Данни на приложенията
+application list	setup	bg	Списък на приложенията
+application management	setup	bg	Управление на приложенията
+application name and status	setup	bg	Имена и състояния на приложенията
+application title	setup	bg	Заглавия на приложенията
+are you sure you want to delete your existing tables and data?	setup	bg	Наистина ли искте да изтриете съществуващите таблици и данни?
+are you sure?	setup	bg	СИГУРНИ ЛИ СТЕ?
+available version	setup	bg	Налични версии
+back to the previous screen	setup	bg	Предишен екран
+back to user login	setup	bg	Потребителския вход
+backup '%1' deleted	setup	bg	Резервно копие „%1“ изтрито.
+backup '%1' renamed to '%2'	setup	bg	Резервно копие „%1“ преименувано на „%2“.
+backup '%1' restored	setup	bg	Резервно копие „%1“ възстановено.
+backup directory %1 mounted as %2	setup	bg	Архивна директория %1 монтирана като %2
+backup failed	setup	bg	Резервното копиране се провали.
+backup files (needs ziparchive)	setup	bg	Архивиране на данни на файловете на EGroupware (директория с файлове) \n(изисква PHP ZipArchive)
+backup finished	setup	bg	Резервното копиране приключи.
+backup housekeeping	setup	bg	Архивите със стандартно име могат да бъдат изтривани автоматично. Преименувайте архивите, за да ги изключите от изтриването.
+backup min count	setup	bg	Минимален брой архиви
+backup started, this might take a few minutes ...	setup	bg	Резервното копиране започна, това може да отнеме няколко минути...
+because an application it depends upon was upgraded	setup	bg	защото приложение, от което зависи, е обновено
+because it depends upon	setup	bg	защото зависи от
+because it was manually disabled	setup	bg	защото е ръчно отменено
+because of a failed upgrade or install	setup	bg	заради провалено обновяване или инсталация
+bottom	setup	bg	отдолу
+cancel	setup	bg	Отказ
+charset	setup	bg	utf-8
+check installation	setup	bg	Проверка на инсталацията
+check to backup and restore the files directory (may use a lot of space, make sure to configure housekeeping accordingly)	setup	bg	Включете файлове (директория с файлове) в резервното копие на данните.\n(Може да генерира големи количества данни и да прекъсне с много файлове, документация: <a href='https://help.egroupware.org/t/backup-of-egroupware/76071' target='_blank'>Backup of an EGroupware</a>)
+checking for gd support...	setup	bg	Проверка за поддръжка на GD
+checking php.ini	setup	bg	Проверка на php.ini
+checking the egroupware installation	setup	bg	Проверка на инсталацията на EGroupware
+click here	setup	bg	Натиснете тук
+completed	setup	bg	Готово
+configuration	setup	bg	Настройка
+configuration completed	setup	bg	Настройката привърши
+continue	setup	bg	Продължаване
+could not open header.inc.php for writing!	setup	bg	Не можах да отворя header.inc.php за запис!
+country selection	setup	bg	Избор на държава
+create	setup	bg	Създаване
+create admin account	setup	bg	Създаване на администраторски акаунт
+create database	setup	bg	Създаване на база данни
+create demo accounts	setup	bg	Създаване на примерни потребители
+created	setup	bg	Създаден
+creating tables	setup	bg	Създаване на таблиците
+current version	setup	bg	Текуща версия
+default	setup	bg	по подразбиране
+delete	setup	bg	Изтриване
+deleting tables	setup	bg	Изтриване на таблици
+details for admin account	setup	bg	Подробности за администраторския акаунт
+disable only if your ad has problems with vlv controls and can return all users in a single query!	setup	bg	Деактивирайте само ако AD има проблеми с контрола на VLV И може да върне всички потребители с една заявка!
+disable vlv controls	setup	bg	Деактивиране на VLV контролите
+download	setup	bg	Изтегляне
+error searching "dn=%1" for "%2"!	setup	bg	Грешка при търсенето на "DN=%1" за "%2"!
+error uploading your backup!	setup	bg	Грешка при качване на резервно копие!
+every	setup	bg	Всеки
+export has been completed!	setup	bg	Експортът е завършен!
+failed to mount backup directory!	setup	bg	Неуспешно монтиране на директорията за архивиране!
+failed updating user "%1" dn="%2"!	setup	bg	Неуспешно актуализиране на потребител "%1" DN="%2"!
+failed writing configuration file header.inc.php, check the permissions !!!	setup	bg	Неуспешно записване на конфигурационния файл header.inc.php, проверете разрешенията!
+fallback authentication	setup	bg	Резервна автентификация
+file	setup	bg	Файл
+filename	setup	bg	Име на файл
+folders: sent,trash,drafts,templates,junk	setup	bg	Папки: Изпратени, Кошче, Чернови, Шаблони, Нежелана поща
+go back	setup	bg	Назад
+go to	setup	bg	промени в текущ
+import has been completed!	setup	bg	Внасянето привърши!
+install	setup	bg	Инсталиране
+install all	setup	bg	Инсталиране на всички
+install applications	setup	bg	Инсталиране на приложения
+install language	setup	bg	Инсталиране на език
+installed	setup	bg	инсталирано
+invalid ip address	setup	bg	Невалиден IP адрес
+invalid password	setup	bg	Грешна парола
+login to mysql -	setup	bg	Свързване към MySQL -
+logout	setup	bg	Изход
+mail account of %1 migrated	setup	bg	Пощенският акаунт на %1 е мигриран.
+mail server login type	setup	bg	Тип на влизане (login) в Mail сървъра
+manage applications	setup	bg	Управление на приложенията
+manage languages	setup	bg	Управление на езиците
+may be broken	setup	bg	може да е повредено
+min backup count	setup	bg	Максимален брой запазени резервни копия (нула: всички)
+modified	setup	bg	Редактирано
+modify	setup	bg	Промяна
+mount backup directory to %1	setup	bg	Монтирайте директорията за архивиране в %1
+name of database	setup	bg	Име на базата данни
+never	setup	bg	никога
+new	setup	bg	Нов
+no	setup	bg	Не
+not set	setup	bg	не е зададено
+one month	setup	bg	един месец
+one week	setup	bg	една седмица
+openidconnect login	setup	bg	Вход с OpenIDConnect
+or	setup	bg	или
+or leave empty and select openidconnect as authentication type above for single sign on	setup	bg	или оставете празно място и изберете OpenID Connect като тип удостоверяване по-горе за единично влизане
+or leave empty and select saml as authentication type above for single sign on	setup	bg	или оставете празно място и изберете SAML като тип удостоверяване по-горе за единично влизане
+password	setup	bg	Парола
+password needed for domain configuration.	setup	bg	Парола, необходима за конфигуриране на домейна.
+passwords --> sql	setup	bg	Пароли --> SQL
+please wait...	setup	bg	Моля изчакайте...
+possible reasons	setup	bg	Възможни причини
+possible solutions	setup	bg	Възможни решения
+post request with size %1 detected, larger than post_max_size=%2, and therefore not processed by php!	setup	bg	Открита е POST заявка с размер %1, който е по-голям от post_max_size=%2 и поради това не се обработва от PHP!
+re-check my database	setup	bg	Проверка отново на базата данни
+re-check my installation	setup	bg	Проверка отново на инсталацията
+re-enter password	setup	bg	Въведете отново паролата
+refusing to delete dn "%1"!	setup	bg	Отказвам да изтрия DN "%1"!
+registered	setup	bg	регистрирано
+regular expression to filter by dn	setup	bg	Редовен израз за филтриране по DN
+rejected lines	setup	bg	Отхвърлени редове
+remove	setup	bg	Премахване
+remove all	setup	bg	Премахване на всички
+rename	setup	bg	Преименуване на
+replace username and email	setup	bg	Замяна на потребителско име и имейл
+replace username and keep email	setup	bg	Заменете потребителското име и запазете имейла
+required to change passwords	setup	bg	изисква се промяна на паролите
+requires "reset password" privilege, to change passwords!	setup	bg	Изисква се привилегия "Reset Password", за да се променят паролите!
+requires reinstall or manual repair	setup	bg	Изисква преинсталиране или ръчен ремонт
+requires saml optional on login page and user to specify username and password	setup	bg	Изисква SAML по избор на страницата за вход и потребителят да посочи потребителско име и парола
+requires upgrade	setup	bg	Има нужда от обновяване
+save	setup	bg	Запис
+select one...	setup	bg	изберете едно...
+setup main menu	setup	bg	Главно меню
+size	setup	bg	Размер
+some or all of its tables are missing	setup	bg	Някои или всички таблици липсват
+status	setup	bg	Състояние
+step %1 - admin account	setup	bg	Стъпка %1 - Администраторски акаунт
+step %1 - advanced application management	setup	bg	Стъпка %1 - Подробно управление на приложенията
+step %1 - configuration	setup	bg	Стъпка %1 - Настройка
+step %1 - language management	setup	bg	Стъпка %1 - Управление на езиците
+step %1 - simple application management	setup	bg	Стъпка %1 - Просто управление на приложенията
+tables dropped	setup	bg	таблиците са изтрити
+tables upgraded	setup	bg	таблиците са обновени
+top	setup	bg	отгоре
+two weeks	setup	bg	две седмици
+uninstalled	setup	bg	деинсталирано
+upgrade	setup	bg	Обновяване
+upgrade all	setup	bg	Обновяване на всички
+upgraded	setup	bg	обновено
+upgrading tables	setup	bg	Обновяване на таблиците
+usernames (comma-separated) which can get vfs root access (beside setup user)	setup	bg	Потребителски имена (разделени със запетаи), на които може да бъде разрешен достъп на суперпотребител до файловата система на EGroupware.
+users choice	setup	bg	По избор на потребителя
+utf-8 (unicode)	setup	bg	utf-8 (Уникод)
+version	setup	bg	версия
+version mismatch	setup	bg	Разминаване във версиите
+view	setup	bg	Преглед
+warning!	setup	bg	Внимание
+we strongly recommend to run a db backup before running the import!	setup	bg	Препоръчваме да направите архивиране на базата данни ПРЕДИ да стартирате импорта!
+welcome to the egroupware installation	setup	bg	Добре дошли в инсталацията на EGroupware
+writable by the webserver	setup	bg	с права за запис от уеб-сървъра
+yes	setup	bg	Да
+you can work around that limit, by mounting the backup directory into egroupware filemanager and upload from there.	setup	bg	Можете да заобиколите това ограничение, като монтирате директорията за резервно копие във файловия мениджър на EGroupware и я качите оттам.
+you need to select your current charset!	setup	bg	Трябва да изберете текущия си charset!
+your database does not exist	setup	bg	Базата ви данни не съществува
+your database is not working!	setup	bg	Базата ви данни не работи!
